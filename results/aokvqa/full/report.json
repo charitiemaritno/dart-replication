@@ -1,0 +1,66 @@
+{
+  "dataset": "aokvqa",
+  "n": 1145,
+  "systems": {
+    "single ovis (r0)": {
+      "acc": 56.244541484716144,
+      "acc_exact_match": 52.45997088791849
+    },
+    "single minicpm (r0)": {
+      "acc": 50.334788937409044,
+      "acc_exact_match": 46.78311499272195
+    },
+    "single qwenvl (r0)": {
+      "acc": 61.60116448326053,
+      "acc_exact_match": 56.04075691411936
+    },
+    "r0 majority vote": {
+      "acc": 58.31149927219794,
+      "acc_exact_match": 54.206695778748184
+    },
+    "r1 majority vote": {
+      "acc": 53.15866084425037,
+      "acc_exact_match": 48.791848617176136
+    },
+    "DART (aggregator)": {
+      "acc": 51.52838427947598,
+      "acc_exact_match": 47.10334788937409
+    },
+    "DART + early exit on unanimous r0 [R]": {
+      "acc": 52.19796215429403,
+      "acc_exact_match": 47.77292576419214
+    }
+  },
+  "diagnostics": {
+    "unanimous_r0_%": 34.06113537117904,
+    "items_with_tools_%": 65.93886462882097,
+    "planner_called_%": 65.93886462882097,
+    "tool_counts": {
+      "reasoning": 507,
+      "grounder": 225,
+      "attribute": 159,
+      "spatial": 35,
+      "ocr": 53,
+      "captioning": 9,
+      "detector": 23
+    },
+    "unknown_tool_names": {},
+    "parse_fail_%": {
+      "r0_ovis": 0.0,
+      "r0_minicpm": 0.0,
+      "r0_qwenvl": 0.0,
+      "r1_ovis": 0.0,
+      "r1_minicpm": 0.8733624454148472,
+      "r1_qwenvl": 0.0
+    },
+    "answer_fallback_parse_%": {
+      "r0_ovis": 0.0,
+      "r0_minicpm": 0.17467248908296942,
+      "r0_qwenvl": 0.0,
+      "r1_ovis": 0.0,
+      "r1_minicpm": 10.305676855895197,
+      "r1_qwenvl": 0.0
+    },
+    "aggregator_fallback_%": 0.0
+  }
+}

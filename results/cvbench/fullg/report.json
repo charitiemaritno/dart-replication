@@ -1,0 +1,120 @@
+{
+  "dataset": "cvbench",
+  "n": 2638,
+  "systems": {
+    "single ovis (r0)": {
+      "overall(official)": 75.51770505234857,
+      "2D": 74.61874343803048,
+      "3D": 76.41666666666667,
+      "task:Count": 71.7005076142132,
+      "task:Depth": 85.0,
+      "task:Distance": 67.83333333333333,
+      "task:Relation": 78.92307692307692
+    },
+    "single minicpm (r0)": {
+      "overall(official)": 74.67470661250283,
+      "2D": 71.26607989167232,
+      "3D": 78.08333333333333,
+      "task:Count": 65.86294416243655,
+      "task:Depth": 83.5,
+      "task:Distance": 72.66666666666667,
+      "task:Relation": 78.61538461538461
+    },
+    "single qwenvl (r0)": {
+      "overall(official)": 79.34262925240157,
+      "2D": 75.93525850480312,
+      "3D": 82.75,
+      "task:Count": 66.37055837563452,
+      "task:Depth": 86.5,
+      "task:Distance": 79.0,
+      "task:Relation": 89.23076923076923
+    },
+    "r0 majority vote": {
+      "overall(official)": 78.90265839490547,
+      "2D": 75.88865012314426,
+      "3D": 81.91666666666667,
+      "task:Count": 70.43147208121827,
+      "task:Depth": 87.0,
+      "task:Distance": 76.83333333333333,
+      "task:Relation": 83.23076923076923
+    },
+    "r1 majority vote": {
+      "overall(official)": 77.56479791586942,
+      "2D": 75.96292916507217,
+      "3D": 79.16666666666667,
+      "task:Count": 69.41624365482234,
+      "task:Depth": 83.5,
+      "task:Distance": 74.83333333333333,
+      "task:Relation": 85.23076923076923
+    },
+    "DART (aggregator)": {
+      "overall(official)": 77.99486694533573,
+      "2D": 76.23973389067146,
+      "3D": 79.75,
+      "task:Count": 69.28934010152284,
+      "task:Depth": 82.83333333333333,
+      "task:Distance": 76.66666666666667,
+      "task:Relation": 86.15384615384616
+    },
+    "DART + early exit on unanimous r0 [R]": {
+      "overall(official)": 78.0738558868839,
+      "2D": 76.39771177376782,
+      "3D": 79.75,
+      "task:Count": 69.28934010152284,
+      "task:Depth": 82.83333333333333,
+      "task:Distance": 76.66666666666667,
+      "task:Relation": 86.46153846153847
+    }
+  },
+  "diagnostics": {
+    "unanimous_r0_%": 69.48445792266868,
+    "items_with_tools_%": 30.51554207733131,
+    "planner_called_%": 30.51554207733131,
+    "tool_counts": {
+      "detector": 239,
+      "grounder": 16,
+      "spatial": 555,
+      "reasoning": 24
+    },
+    "unknown_tool_names": {},
+    "parse_fail_%": {
+      "r0_ovis": 0.0,
+      "r0_minicpm": 0.0,
+      "r0_qwenvl": 0.0,
+      "r1_ovis": 0.0,
+      "r1_minicpm": 1.8953752843062925,
+      "r1_qwenvl": 0.0
+    },
+    "answer_fallback_parse_%": {
+      "r0_ovis": 0.0,
+      "r0_minicpm": 15.238817285822593,
+      "r0_qwenvl": 0.0,
+      "r1_ovis": 0.0,
+      "r1_minicpm": 20.962850644427597,
+      "r1_qwenvl": 0.0
+    },
+    "aggregator_fallback_%": 0.0,
+    "tools_by_task": {
+      "Count": {
+        "(none)": 516,
+        "detector": 239,
+        "grounder": 16,
+        "spatial": 22,
+        "reasoning": 21
+      },
+      "Relation": {
+        "(none)": 479,
+        "spatial": 171
+      },
+      "Depth": {
+        "(none)": 468,
+        "spatial": 132,
+        "reasoning": 3
+      },
+      "Distance": {
+        "(none)": 370,
+        "spatial": 230
+      }
+    }
+  }
+}

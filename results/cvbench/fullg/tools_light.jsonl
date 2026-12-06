@@ -1,0 +1,802 @@
+{"qid": "cvb_00001", "results": {"detector": "The object detector found 1 bed (boxes [x1, y1, x2, y2], normalised: [0.0, 0.52, 0.72, 0.99])."}}
+{"qid": "cvb_00003", "results": {"detector": "The object detector found 1 bed (boxes [x1, y1, x2, y2], normalised: [0.0, 0.22, 0.75, 0.98]).", "grounder": "The grounding expert found a curtains with score 0.66. "}}
+{"qid": "cvb_00006", "results": {"spatial": "1", "detector": "The object detector found 1 chair (boxes [x1, y1, x2, y2], normalised: [0.49, 0.75, 0.9, 1.0])."}}
+{"qid": "cvb_00009", "results": {"spatial": "2"}}
+{"qid": "cvb_00011", "results": {"detector": "The object detector found 2 persons (boxes [x1, y1, x2, y2], normalised: [0.63, 0.25, 0.72, 0.65]; [0.7, 0.23, 0.76, 0.63])."}}
+{"qid": "cvb_00012", "results": {"detector": "The object detector found 1 chair (boxes [x1, y1, x2, y2], normalised: [0.58, 0.5, 1.0, 0.99])."}}
+{"qid": "cvb_00015", "results": {"detector": "The object detector found 7 chairs (boxes [x1, y1, x2, y2], normalised: [0.47, 0.67, 0.79, 0.99]; [0.15, 0.46, 0.48, 0.99]; [0.23, 0.35, 0.33, 0.47]; [0.46, 0.37, 0.54, 0.54]; [0.43, 0.28, 0.5, 0.42]; [0.56, 0.44, 0.67, 0.64]; [0.53, 0.32, 0.58, 0.37]), 5 wine glasss (boxes [x1, y1, x2, y2], normalised: [0.41, 0.61, 0.43, 0.69]; [0.43, 0.6, 0.46, 0.73]; [0.56, 0.59, 0.58, 0.68]; [0.58, 0.59, 0.61, 0.68]; [0.27, 0.42, 0.3, 0.51]), 4 vases (boxes [x1, y1, x2, y2], normalised: [0.39, 0.49, 0.42, 0.57]; [0.75, 0.38, 0.81, 0.49]; [0.16, 0.28, 0.2, 0.38]; [0.1, 0.3, 0.15, 0.39]), 3 potted plants (boxes [x1, y1, x2, y2], normalised: [0.13, 0.22, 0.21, 0.38]; [0.68, 0.16, 0.74, 0.27]; [0.34, 0.39, 0.46, 0.57]), 2 dining tables (boxes [x1, y1, x2, y2], normalised: [0.21, 0.43, 0.72, 0.91]; [0.5, 0.36, 0.84, 0.75]), 2 cups (boxes [x1, y1, x2, y2], normalised: [0.43, 0.61, 0.46, 0.73]; [0.27, 0.42, 0.3, 0.5]), 1 bottle (boxes [x1, y1, x2, y2], normalised: [0.46, 0.53, 0.49, 0.66]), 1 knife (boxes [x1, y1, x2, y2], normalised: [0.33, 0.68, 0.41, 0.71])."}}
+{"qid": "cvb_00019", "results": {"detector": "The object detector found 2 dining tables (boxes [x1, y1, x2, y2], normalised: [0.4, 0.65, 0.59, 0.93]; [0.67, 0.49, 0.93, 0.73]), 2 chairs (boxes [x1, y1, x2, y2], normalised: [0.54, 0.71, 0.63, 0.95]; [0.3, 0.68, 0.4, 0.93]), 1 cup (boxes [x1, y1, x2, y2], normalised: [0.49, 0.62, 0.52, 0.68])."}}
+{"qid": "cvb_00020", "results": {"detector": "The object detector found 1 suitcase (boxes [x1, y1, x2, y2], normalised: [0.05, 0.64, 0.12, 0.78]), 1 motorcycle (boxes [x1, y1, x2, y2], normalised: [0.25, 0.53, 0.59, 1.0]), 1 backpack (boxes [x1, y1, x2, y2], normalised: [0.4, 0.58, 0.6, 0.78])."}}
+{"qid": "cvb_00021", "results": {"grounder": "The grounding expert found a blinds with score 0.51. The grounding expert found a blinds with score 0.41. ", "detector": "The object detector found 1 chair (boxes [x1, y1, x2, y2], normalised: [0.42, 0.69, 0.69, 1.0]), 1 laptop (boxes [x1, y1, x2, y2], normalised: [0.41, 0.54, 0.56, 0.72]), 1 clock (boxes [x1, y1, x2, y2], normalised: [0.29, 0.09, 0.43, 0.33])."}}
+{"qid": "cvb_00022", "results": {"spatial": "3"}}
+{"qid": "cvb_00025", "results": {"detector": "The object detector found 2 chairs (boxes [x1, y1, x2, y2], normalised: [0.23, 0.42, 0.57, 1.0]; [0.5, 0.31, 0.66, 0.46]), 1 dining table (boxes [x1, y1, x2, y2], normalised: [0.24, 0.4, 0.78, 0.99]), 1 book (boxes [x1, y1, x2, y2], normalised: [0.41, 0.4, 0.55, 0.48])."}}
+{"qid": "cvb_00026", "results": {"spatial": "1", "detector": "The object detector found no objects."}}
+{"qid": "cvb_00027", "results": {"detector": "The object detector found 1 oven (boxes [x1, y1, x2, y2], normalised: [0.26, 0.43, 0.42, 0.65]), 1 refrigerator (boxes [x1, y1, x2, y2], normalised: [0.0, 0.17, 0.19, 0.86]), 1 microwave (boxes [x1, y1, x2, y2], normalised: [0.28, 0.21, 0.43, 0.26]), 1 sink (boxes [x1, y1, x2, y2], normalised: [0.58, 0.5, 0.79, 0.54])."}}
+{"qid": "cvb_00032", "results": {"detector": "The object detector found 2 potted plants (boxes [x1, y1, x2, y2], normalised: [0.28, 0.4, 0.43, 0.61]; [0.56, 0.46, 0.66, 0.6]), 2 sinks (boxes [x1, y1, x2, y2], normalised: [0.08, 0.81, 0.91, 1.0]; [0.13, 0.59, 0.87, 0.68]), 1 vase (boxes [x1, y1, x2, y2], normalised: [0.57, 0.53, 0.65, 0.61])."}}
+{"qid": "cvb_00034", "results": {"detector": "The object detector found 4 potted plants (boxes [x1, y1, x2, y2], normalised: [0.52, 0.4, 0.67, 0.51]; [0.1, 0.46, 0.18, 0.55]; [0.23, 0.42, 0.31, 0.51]; [0.8, 0.45, 0.91, 0.54]), 1 oven (boxes [x1, y1, x2, y2], normalised: [0.23, 0.56, 0.42, 0.88]), 1 sink (boxes [x1, y1, x2, y2], normalised: [0.47, 0.51, 0.72, 0.54])."}}
+{"qid": "cvb_00038", "results": {"detector": "The object detector found 3 vases (boxes [x1, y1, x2, y2], normalised: [0.54, 0.49, 0.59, 0.55]; [0.83, 0.74, 0.94, 0.9]; [0.81, 0.27, 0.89, 0.37]), 2 potted plants (boxes [x1, y1, x2, y2], normalised: [0.76, 0.51, 1.0, 0.91]; [0.51, 0.4, 0.61, 0.55]), 2 books (boxes [x1, y1, x2, y2], normalised: [0.39, 0.68, 0.49, 0.71]; [0.37, 0.69, 0.53, 0.74]), 1 bowl (boxes [x1, y1, x2, y2], normalised: [0.14, 0.74, 0.24, 0.79]), 1 dining table (boxes [x1, y1, x2, y2], normalised: [0.06, 0.67, 0.62, 0.99])."}}
+{"qid": "cvb_00039", "results": {"detector": "The object detector found 2 chairs (boxes [x1, y1, x2, y2], normalised: [0.09, 0.65, 0.43, 0.89]; [0.63, 0.61, 1.0, 0.88]), 1 couch (boxes [x1, y1, x2, y2], normalised: [0.26, 0.58, 0.76, 0.65]), 1 vase (boxes [x1, y1, x2, y2], normalised: [0.81, 0.39, 0.84, 0.43]), 1 bowl (boxes [x1, y1, x2, y2], normalised: [0.63, 0.65, 0.68, 0.68])."}}
+{"qid": "cvb_00040", "results": {"detector": "The object detector found 2 couchs (boxes [x1, y1, x2, y2], normalised: [0.01, 0.54, 0.36, 1.0]; [0.76, 0.64, 1.0, 0.99]), 2 chairs (boxes [x1, y1, x2, y2], normalised: [0.64, 0.59, 0.76, 0.79]; [0.62, 0.86, 1.0, 0.99]), 1 potted plant (boxes [x1, y1, x2, y2], normalised: [0.43, 0.56, 0.57, 0.76]), 1 clock (boxes [x1, y1, x2, y2], normalised: [0.72, 0.47, 0.76, 0.53]), 1 vase (boxes [x1, y1, x2, y2], normalised: [0.46, 0.69, 0.51, 0.78]), 1 bottle (boxes [x1, y1, x2, y2], normalised: [0.77, 0.55, 0.81, 0.68])."}}
+{"qid": "cvb_00042", "results": {"detector": "The object detector found 4 chairs (boxes [x1, y1, x2, y2], normalised: [0.59, 0.47, 0.75, 0.64]; [0.31, 0.47, 0.47, 0.63]; [0.1, 0.53, 0.34, 0.74]; [0.49, 0.53, 0.57, 0.63]), 2 couchs (boxes [x1, y1, x2, y2], normalised: [0.01, 0.63, 0.95, 1.0]; [0.11, 0.54, 0.34, 0.74]), 2 potted plants (boxes [x1, y1, x2, y2], normalised: [0.85, 0.31, 0.99, 0.55]; [0.12, 0.25, 0.28, 0.57]), 1 orange (boxes [x1, y1, x2, y2], normalised: [0.49, 0.84, 0.54, 0.88]), 1 tv (boxes [x1, y1, x2, y2], normalised: [0.42, 0.35, 0.66, 0.52])."}}
+{"qid": "cvb_00046", "results": {"detector": "The object detector found 2 potted plants (boxes [x1, y1, x2, y2], normalised: [0.67, 0.47, 0.87, 0.72]; [0.07, 0.47, 0.26, 0.62]), 1 couch (boxes [x1, y1, x2, y2], normalised: [0.0, 0.6, 0.6, 0.92])."}}
+{"qid": "cvb_00048", "results": {"detector": "The object detector found 2 chairs (boxes [x1, y1, x2, y2], normalised: [0.54, 0.58, 0.77, 1.0]; [0.2, 0.56, 0.41, 1.0])."}}
+{"qid": "cvb_00050", "results": {"spatial": "1"}}
+{"qid": "cvb_00051", "results": {"detector": "The object detector found 6 persons (boxes [x1, y1, x2, y2], normalised: [0.48, 0.39, 0.67, 0.66]; [0.83, 0.28, 1.0, 0.6]; [0.03, 0.35, 0.16, 0.57]; [0.14, 0.34, 0.29, 0.6]; [0.27, 0.37, 0.47, 0.66]; [0.46, 0.27, 0.62, 0.6]), 2 chairs (boxes [x1, y1, x2, y2], normalised: [0.67, 0.45, 0.82, 0.62]; [0.28, 0.41, 0.37, 0.56]), 1 clock (boxes [x1, y1, x2, y2], normalised: [0.46, 0.06, 0.55, 0.2])."}}
+{"qid": "cvb_00052", "results": {"detector": "The object detector found 4 chairs (boxes [x1, y1, x2, y2], normalised: [0.62, 0.54, 0.68, 0.7]; [0.33, 0.55, 0.39, 0.69]; [0.9, 0.75, 1.0, 0.99]; [0.05, 0.71, 0.15, 1.0]), 1 tv (boxes [x1, y1, x2, y2], normalised: [0.62, 0.32, 0.68, 0.41]), 1 dining table (boxes [x1, y1, x2, y2], normalised: [0.39, 0.6, 0.62, 0.88])."}}
+{"qid": "cvb_00055", "results": {"detector": "The object detector found no objects."}}
+{"qid": "cvb_00056", "results": {"detector": "The object detector found 2 backpacks (boxes [x1, y1, x2, y2], normalised: [0.44, 0.61, 0.69, 0.78]; [0.3, 0.49, 0.51, 0.59]), 1 person (boxes [x1, y1, x2, y2], normalised: [0.74, 0.4, 0.98, 0.61])."}}
+{"qid": "cvb_00060", "results": {"detector": "The object detector found 1 person (boxes [x1, y1, x2, y2], normalised: [0.64, 0.59, 0.68, 0.71])."}}
+{"qid": "cvb_00063", "results": {"grounder": "The grounding expert found nothing."}}
+{"qid": "cvb_00064", "results": {"detector": "The object detector found no objects."}}
+{"qid": "cvb_00067", "results": {"detector": "The object detector found no objects."}}
+{"qid": "cvb_00070", "results": {"detector": "The object detector found 1 person (boxes [x1, y1, x2, y2], normalised: [0.67, 0.38, 0.75, 0.65])."}}
+{"qid": "cvb_00073", "results": {"spatial": "1"}}
+{"qid": "cvb_00078", "results": {"detector": "The object detector found 2 sheeps (boxes [x1, y1, x2, y2], normalised: [0.93, 0.67, 0.96, 0.68]; [0.85, 0.65, 0.88, 0.66]), 1 cow (boxes [x1, y1, x2, y2], normalised: [0.81, 0.68, 0.83, 0.69])."}}
+{"qid": "cvb_00081", "results": {"spatial": "1"}}
+{"qid": "cvb_00082", "results": {"detector": "The object detector found 1 potted plant (boxes [x1, y1, x2, y2], normalised: [0.0, 0.53, 0.03, 0.61]), 1 tv (boxes [x1, y1, x2, y2], normalised: [0.23, 0.52, 0.42, 0.68]), 1 chair (boxes [x1, y1, x2, y2], normalised: [0.0, 0.56, 0.11, 0.71])."}}
+{"qid": "cvb_00085", "results": {"detector": "The object detector found no objects."}}
+{"qid": "cvb_00087", "results": {"detector": "The object detector found no objects."}}
+{"qid": "cvb_00088", "results": {"detector": "The object detector found no objects."}}
+{"qid": "cvb_00089", "results": {"detector": "The object detector found 4 chairs (boxes [x1, y1, x2, y2], normalised: [0.11, 0.61, 0.34, 1.0]; [0.42, 0.63, 0.59, 1.0]; [0.3, 0.62, 0.42, 0.85]; [0.92, 0.49, 1.0, 0.73]), 4 dining tables (boxes [x1, y1, x2, y2], normalised: [0.39, 0.53, 0.71, 0.86]; [0.11, 0.52, 0.45, 0.63]; [0.11, 0.52, 0.45, 0.88]; [0.56, 0.36, 0.71, 0.55])."}}
+{"qid": "cvb_00090", "results": {"detector": "The object detector found 1 person (boxes [x1, y1, x2, y2], normalised: [0.16, 0.59, 0.69, 0.97]), 1 horse (boxes [x1, y1, x2, y2], normalised: [0.12, 0.02, 0.63, 0.58]), 1 clock (boxes [x1, y1, x2, y2], normalised: [0.14, 0.39, 0.19, 0.43])."}}
+{"qid": "cvb_00091", "results": {"detector": "The object detector found 1 tv (boxes [x1, y1, x2, y2], normalised: [0.65, 0.18, 0.69, 0.25])."}}
+{"qid": "cvb_00092", "results": {"grounder": "The grounding expert found nothing."}}
+{"qid": "cvb_00093", "results": {"detector": "The object detector found no objects."}}
+{"qid": "cvb_00094", "results": {"detector": "The object detector found 8 persons (boxes [x1, y1, x2, y2], normalised: [0.78, 0.35, 0.91, 0.99]; [0.04, 0.43, 0.28, 0.95]; [0.69, 0.42, 0.79, 0.67]; [0.19, 0.49, 0.41, 0.9]; [0.91, 0.34, 1.0, 0.99]; [0.13, 0.36, 0.23, 0.67]; [0.37, 0.46, 0.5, 0.84]; [0.5, 0.46, 0.64, 0.8]), 1 handbag (boxes [x1, y1, x2, y2], normalised: [0.0, 0.58, 0.07, 0.86])."}}
+{"qid": "cvb_00096", "results": {"detector": "The object detector found 4 potted plants (boxes [x1, y1, x2, y2], normalised: [0.21, 0.53, 0.38, 0.72]; [0.72, 0.45, 0.89, 0.6]; [0.47, 0.52, 0.62, 0.63]; [0.86, 0.48, 1.0, 0.61])."}}
+{"qid": "cvb_00097", "results": {"spatial": "1"}}
+{"qid": "cvb_00099", "results": {"detector": "The object detector found 1 person (boxes [x1, y1, x2, y2], normalised: [0.66, 0.09, 0.99, 0.99])."}}
+{"qid": "cvb_00100", "results": {"detector": "The object detector found 3 persons (boxes [x1, y1, x2, y2], normalised: [0.0, 0.03, 0.44, 0.99]; [0.75, 0.13, 1.0, 0.84]; [0.26, 0.21, 0.43, 0.53]), 1 laptop (boxes [x1, y1, x2, y2], normalised: [0.42, 0.4, 0.63, 0.81]), 1 tie (boxes [x1, y1, x2, y2], normalised: [0.89, 0.43, 0.92, 0.6])."}}
+{"qid": "cvb_00101", "results": {"detector": "The object detector found 3 persons (boxes [x1, y1, x2, y2], normalised: [0.11, 0.33, 0.15, 0.45]; [0.05, 0.32, 0.08, 0.45]; [0.14, 0.32, 0.18, 0.45]), 1 car (boxes [x1, y1, x2, y2], normalised: [0.27, 0.42, 0.8, 0.66]), 1 traffic light (boxes [x1, y1, x2, y2], normalised: [0.97, 0.24, 1.0, 0.45])."}}
+{"qid": "cvb_00103", "results": {"detector": "The object detector found 8 persons (boxes [x1, y1, x2, y2], normalised: [0.32, 0.62, 0.39, 0.85]; [0.56, 0.94, 0.62, 1.0]; [0.68, 0.95, 0.73, 1.0]; [0.61, 0.65, 0.66, 0.85]; [0.5, 0.55, 0.55, 0.7]; [0.34, 0.55, 0.39, 0.67]; [0.18, 0.63, 0.23, 0.84]; [0.73, 0.97, 0.77, 1.0]), 1 car (boxes [x1, y1, x2, y2], normalised: [0.0, 0.65, 0.04, 0.7])."}}
+{"qid": "cvb_00105", "results": {"detector": "The object detector found no objects."}}
+{"qid": "cvb_00106", "results": {"detector": "The object detector found 1 airplane (boxes [x1, y1, x2, y2], normalised: [0.0, 0.16, 1.0, 0.98]), 1 bed (boxes [x1, y1, x2, y2], normalised: [0.8, 0.82, 1.0, 0.99])."}}
+{"qid": "cvb_00107", "results": {"spatial": "2 walls are present in the image.", "detector": "The object detector found 7 persons (boxes [x1, y1, x2, y2], normalised: [0.84, 0.45, 1.0, 0.82]; [0.0, 0.53, 0.11, 0.83]; [0.52, 0.52, 0.61, 0.81]; [0.47, 0.56, 0.52, 0.72]; [0.17, 0.55, 0.23, 0.74]; [0.63, 0.49, 0.68, 0.74]; [0.6, 0.56, 0.62, 0.68]), 1 sports ball (boxes [x1, y1, x2, y2], normalised: [0.29, 0.22, 0.31, 0.25]), 1 tennis racket (boxes [x1, y1, x2, y2], normalised: [0.48, 0.72, 0.53, 0.78])."}}
+{"qid": "cvb_00110", "results": {"spatial": "1"}}
+{"qid": "cvb_00111", "results": {"detector": "The object detector found 5 persons (boxes [x1, y1, x2, y2], normalised: [0.89, 0.33, 1.0, 0.44]; [0.55, 0.34, 0.77, 0.75]; [0.63, 0.34, 0.77, 0.64]; [0.83, 0.41, 0.9, 0.44]; [0.0, 0.31, 0.22, 0.5])."}}
+{"qid": "cvb_00113", "results": {"detector": "The object detector found 1 person (boxes [x1, y1, x2, y2], normalised: [0.16, 0.01, 0.99, 1.0])."}}
+{"qid": "cvb_00114", "results": {"detector": "The object detector found no objects."}}
+{"qid": "cvb_00115", "results": {"detector": "The object detector found 3 persons (boxes [x1, y1, x2, y2], normalised: [0.34, 0.37, 0.79, 1.0]; [0.0, 0.45, 0.38, 1.0]; [0.76, 0.38, 1.0, 0.98])."}}
+{"qid": "cvb_00117", "results": {"detector": "The object detector found 1 chair (boxes [x1, y1, x2, y2], normalised: [0.4, 0.3, 0.48, 0.47])."}}
+{"qid": "cvb_00121", "results": {"detector": "The object detector found 4 persons (boxes [x1, y1, x2, y2], normalised: [0.27, 0.48, 0.55, 0.97]; [0.27, 0.21, 0.37, 0.48]; [0.14, 0.24, 0.33, 0.55]; [0.35, 0.25, 0.51, 0.55]), 1 dining table (boxes [x1, y1, x2, y2], normalised: [0.83, 0.52, 1.0, 0.77])."}}
+{"qid": "cvb_00125", "results": {"detector": "The object detector found 4 chairs (boxes [x1, y1, x2, y2], normalised: [0.77, 0.84, 0.86, 1.0]; [0.86, 0.73, 0.95, 0.99]; [0.22, 0.67, 0.36, 0.9]; [0.4, 0.63, 0.49, 0.78]), 3 persons (boxes [x1, y1, x2, y2], normalised: [0.41, 0.51, 0.47, 0.59]; [0.18, 0.43, 0.27, 0.58]; [0.53, 0.55, 0.7, 0.73]), 2 dining tables (boxes [x1, y1, x2, y2], normalised: [0.38, 0.63, 0.99, 1.0]; [0.1, 0.59, 0.6, 0.92]), 1 vase (boxes [x1, y1, x2, y2], normalised: [0.6, 0.69, 0.65, 0.82])."}}
+{"qid": "cvb_00127", "results": {"detector": "The object detector found 1 person (boxes [x1, y1, x2, y2], normalised: [0.54, 0.62, 0.56, 0.68])."}}
+{"qid": "cvb_00128", "results": {"spatial": "3"}}
+{"qid": "cvb_00129", "results": {"detector": "The object detector found 1 clock (boxes [x1, y1, x2, y2], normalised: [0.62, 0.54, 0.65, 0.59])."}}
+{"qid": "cvb_00130", "results": {"detector": "The object detector found no objects."}}
+{"qid": "cvb_00131", "results": {"detector": "The object detector found 1 laptop (boxes [x1, y1, x2, y2], normalised: [0.0, 0.39, 0.13, 0.83]), 1 chair (boxes [x1, y1, x2, y2], normalised: [0.64, 0.05, 1.0, 0.63])."}}
+{"qid": "cvb_00135", "results": {"detector": "The object detector found no objects."}}
+{"qid": "cvb_00136", "results": {"grounder": "The grounding expert found nothing."}}
+{"qid": "cvb_00138", "results": {"detector": "The object detector found no objects."}}
+{"qid": "cvb_00144", "results": {"detector": "The object detector found 3 potted plants (boxes [x1, y1, x2, y2], normalised: [0.19, 0.52, 0.39, 0.78]; [0.7, 0.3, 0.82, 0.57]; [0.3, 0.84, 0.43, 1.0]), 1 couch (boxes [x1, y1, x2, y2], normalised: [0.5, 0.45, 0.69, 0.6])."}}
+{"qid": "cvb_00145", "results": {"detector": "The object detector found 1 train (boxes [x1, y1, x2, y2], normalised: [0.06, 0.43, 0.53, 0.57])."}}
+{"qid": "cvb_00153", "results": {"detector": "The object detector found no objects."}}
+{"qid": "cvb_00154", "results": {"detector": "The object detector found 2 toilets (boxes [x1, y1, x2, y2], normalised: [0.07, 0.56, 0.27, 0.74]; [0.5, 0.56, 0.57, 0.63])."}}
+{"qid": "cvb_00156", "results": {"detector": "The object detector found no objects."}}
+{"qid": "cvb_00157", "results": {"detector": "The object detector found 8 persons (boxes [x1, y1, x2, y2], normalised: [0.2, 0.06, 0.39, 0.26]; [0.23, 0.64, 0.42, 0.77]; [0.48, 0.61, 0.65, 0.74]; [0.54, 0.19, 0.66, 0.32]; [0.63, 0.25, 0.89, 0.35]; [0.45, 0.37, 0.62, 0.48]; [0.11, 0.33, 0.32, 0.44]; [0.59, 0.3, 0.74, 0.43])."}}
+{"qid": "cvb_00161", "results": {"detector": "The object detector found no objects."}}
+{"qid": "cvb_00163", "results": {"detector": "The object detector found 2 cars (boxes [x1, y1, x2, y2], normalised: [0.16, 0.68, 1.0, 1.0]; [0.0, 0.84, 0.06, 0.99])."}}
+{"qid": "cvb_00164", "results": {"detector": "The object detector found no objects."}}
+{"qid": "cvb_00166", "results": {"detector": "The object detector found 2 toilets (boxes [x1, y1, x2, y2], normalised: [0.0, 0.76, 0.27, 1.0]; [0.0, 0.64, 0.23, 0.77]), 2 sinks (boxes [x1, y1, x2, y2], normalised: [0.57, 0.42, 0.84, 0.48]; [0.75, 0.47, 1.0, 0.57])."}}
+{"qid": "cvb_00167", "results": {"detector": "The object detector found 3 cars (boxes [x1, y1, x2, y2], normalised: [0.33, 0.82, 1.0, 1.0]; [0.18, 0.81, 0.58, 0.95]; [0.91, 0.82, 1.0, 0.89])."}}
+{"qid": "cvb_00172", "results": {"detector": "The object detector found 2 sinks (boxes [x1, y1, x2, y2], normalised: [0.74, 0.39, 1.0, 0.71]; [0.0, 0.27, 0.37, 0.68]), 1 toilet (boxes [x1, y1, x2, y2], normalised: [0.33, 0.19, 0.5, 0.54]), 1 potted plant (boxes [x1, y1, x2, y2], normalised: [0.29, 0.07, 0.4, 0.3])."}}
+{"qid": "cvb_00173", "results": {"detector": "The object detector found no objects."}}
+{"qid": "cvb_00184", "results": {"detector": "The object detector found 1 car (boxes [x1, y1, x2, y2], normalised: [0.25, 0.54, 0.31, 0.57])."}}
+{"qid": "cvb_00185", "results": {"detector": "The object detector found no objects."}}
+{"qid": "cvb_00189", "results": {"detector": "The object detector found 2 sinks (boxes [x1, y1, x2, y2], normalised: [0.61, 0.57, 0.71, 0.6]; [0.53, 0.54, 0.64, 0.56])."}}
+{"qid": "cvb_00194", "results": {"detector": "The object detector found no objects."}}
+{"qid": "cvb_00199", "results": {"detector": "The object detector found 1 person (boxes [x1, y1, x2, y2], normalised: [0.66, 0.62, 0.7, 0.76])."}}
+{"qid": "cvb_00200", "results": {"detector": "The object detector found no objects."}}
+{"qid": "cvb_00203", "results": {"detector": "The object detector found 9 persons (boxes [x1, y1, x2, y2], normalised: [0.59, 0.77, 0.65, 0.97]; [0.91, 0.76, 0.96, 0.93]; [0.29, 0.79, 0.36, 1.0]; [0.06, 0.81, 0.13, 1.0]; [0.75, 0.76, 0.78, 0.85]; [0.65, 0.77, 0.68, 0.87]; [0.83, 0.78, 0.89, 0.92]; [0.04, 0.86, 0.08, 1.0]; [0.68, 0.78, 0.7, 0.86]), 1 bird (boxes [x1, y1, x2, y2], normalised: [0.86, 0.97, 0.89, 1.0])."}}
+{"qid": "cvb_00204", "results": {"detector": "The object detector found 2 cars (boxes [x1, y1, x2, y2], normalised: [0.4, 0.94, 0.99, 1.0]; [0.38, 0.84, 0.84, 0.98])."}}
+{"qid": "cvb_00205", "results": {"detector": "The object detector found 1 car (boxes [x1, y1, x2, y2], normalised: [0.0, 0.6, 0.1, 0.65])."}}
+{"qid": "cvb_00206", "results": {"detector": "The object detector found 1 airplane (boxes [x1, y1, x2, y2], normalised: [0.32, 0.37, 0.92, 0.74])."}}
+{"qid": "cvb_00207", "results": {"grounder": "The grounding expert found a ##s with score 0.46. "}}
+{"qid": "cvb_00214", "results": {"detector": "The object detector found 2 cars (boxes [x1, y1, x2, y2], normalised: [0.7, 0.68, 0.86, 0.83]; [0.83, 0.66, 0.93, 0.78]), 1 person (boxes [x1, y1, x2, y2], normalised: [0.0, 0.61, 0.05, 0.83]), 1 potted plant (boxes [x1, y1, x2, y2], normalised: [0.5, 0.67, 0.55, 0.78])."}}
+{"qid": "cvb_00216", "results": {"detector": "The object detector found 5 persons (boxes [x1, y1, x2, y2], normalised: [0.02, 0.81, 0.07, 1.0]; [0.13, 0.8, 0.19, 0.95]; [0.93, 0.83, 0.96, 0.94]; [0.98, 0.84, 1.0, 0.93]; [0.91, 0.83, 0.93, 0.91])."}}
+{"qid": "cvb_00217", "results": {"detector": "The object detector found 1 car (boxes [x1, y1, x2, y2], normalised: [0.27, 0.73, 0.32, 0.79])."}}
+{"qid": "cvb_00218", "results": {"detector": "The object detector found 2 persons (boxes [x1, y1, x2, y2], normalised: [0.8, 0.74, 0.83, 0.83]; [0.76, 0.75, 0.78, 0.84]), 2 traffic lights (boxes [x1, y1, x2, y2], normalised: [0.65, 0.51, 0.69, 0.59]; [0.69, 0.52, 0.72, 0.59]), 1 car (boxes [x1, y1, x2, y2], normalised: [0.0, 0.78, 0.07, 0.86]), 1 stop sign (boxes [x1, y1, x2, y2], normalised: [0.91, 0.74, 0.94, 0.77])."}}
+{"qid": "cvb_00221", "results": {"detector": "The object detector found 8 cars (boxes [x1, y1, x2, y2], normalised: [0.24, 0.75, 0.35, 0.88]; [0.8, 0.75, 1.0, 1.0]; [0.16, 0.75, 0.27, 0.91]; [0.0, 0.7, 0.2, 1.0]; [0.33, 0.76, 0.39, 0.85]; [0.63, 0.77, 0.71, 0.88]; [0.61, 0.77, 0.65, 0.85]; [0.6, 0.77, 0.62, 0.84]), 1 truck (boxes [x1, y1, x2, y2], normalised: [0.72, 0.72, 0.91, 1.0])."}}
+{"qid": "cvb_00223", "results": {"detector": "The object detector found 5 cars (boxes [x1, y1, x2, y2], normalised: [0.6, 0.65, 0.71, 0.77]; [0.79, 0.7, 0.9, 0.83]; [0.71, 0.66, 0.76, 0.75]; [0.86, 0.68, 0.93, 0.75]; [0.78, 0.66, 0.8, 0.69])."}}
+{"qid": "cvb_00224", "results": {"detector": "The object detector found 4 cars (boxes [x1, y1, x2, y2], normalised: [0.4, 0.68, 0.7, 0.96]; [0.32, 0.66, 0.49, 0.85]; [0.27, 0.67, 0.36, 0.78]; [0.08, 0.64, 0.15, 0.72])."}}
+{"qid": "cvb_00225", "results": {"grounder": "The grounding expert found a plant with score 0.31. "}}
+{"qid": "cvb_00226", "results": {"detector": "The object detector found 3 persons (boxes [x1, y1, x2, y2], normalised: [0.4, 0.42, 0.51, 0.85]; [0.52, 0.38, 0.58, 0.59]; [0.47, 0.4, 0.49, 0.46]), 2 cars (boxes [x1, y1, x2, y2], normalised: [0.91, 0.36, 1.0, 0.45]; [0.83, 0.37, 0.91, 0.43]), 2 bicycles (boxes [x1, y1, x2, y2], normalised: [0.7, 0.39, 0.72, 0.46]; [0.37, 0.39, 0.43, 0.46]), 1 bench (boxes [x1, y1, x2, y2], normalised: [0.16, 0.43, 0.27, 0.49]), 1 traffic light (boxes [x1, y1, x2, y2], normalised: [0.53, 0.21, 0.56, 0.27]), 1 truck (boxes [x1, y1, x2, y2], normalised: [0.77, 0.31, 0.85, 0.42])."}}
+{"qid": "cvb_00227", "results": {"detector": "The object detector found 7 cars (boxes [x1, y1, x2, y2], normalised: [0.14, 0.61, 0.45, 0.84]; [0.0, 0.62, 0.05, 0.74]; [0.81, 0.61, 0.85, 0.7]; [0.09, 0.62, 0.22, 0.71]; [0.56, 0.62, 0.64, 0.76]; [0.69, 0.57, 0.78, 0.72]; [0.42, 0.6, 0.54, 0.81]), 3 persons (boxes [x1, y1, x2, y2], normalised: [0.67, 0.58, 0.71, 0.78]; [0.51, 0.59, 0.58, 0.79]; [0.03, 0.6, 0.1, 0.8]), 2 traffic lights (boxes [x1, y1, x2, y2], normalised: [0.68, 0.15, 0.72, 0.32]; [0.68, 0.33, 0.73, 0.44]), 1 bicycle (boxes [x1, y1, x2, y2], normalised: [0.02, 0.69, 0.08, 0.82])."}}
+{"qid": "cvb_00235", "results": {"detector": "The object detector found no objects."}}
+{"qid": "cvb_00238", "results": {"detector": "The object detector found 8 persons (boxes [x1, y1, x2, y2], normalised: [0.69, 0.73, 0.81, 1.0]; [0.03, 0.73, 0.16, 0.99]; [0.21, 0.71, 0.33, 0.99]; [0.56, 0.71, 0.69, 0.98]; [0.42, 0.69, 0.52, 0.9]; [0.32, 0.72, 0.43, 0.9]; [0.52, 0.71, 0.56, 0.8]; [0.39, 0.71, 0.44, 0.82]), 2 handbags (boxes [x1, y1, x2, y2], normalised: [0.3, 0.85, 0.33, 0.96]; [0.55, 0.8, 0.6, 0.86])."}}
+{"qid": "cvb_00241", "results": {"detector": "The object detector found 4 cars (boxes [x1, y1, x2, y2], normalised: [0.37, 0.67, 0.4, 0.69]; [0.33, 0.67, 0.36, 0.69]; [0.48, 0.66, 0.52, 0.7]; [0.98, 0.67, 1.0, 0.71])."}}
+{"qid": "cvb_00242", "results": {"detector": "The object detector found 4 cars (boxes [x1, y1, x2, y2], normalised: [0.52, 0.68, 0.87, 0.82]; [0.91, 0.68, 1.0, 0.81]; [0.42, 0.66, 0.54, 0.77]; [0.0, 0.72, 0.04, 0.81])."}}
+{"qid": "cvb_00243", "results": {"detector": "The object detector found 4 persons (boxes [x1, y1, x2, y2], normalised: [0.83, 0.44, 0.87, 0.59]; [0.42, 0.44, 0.46, 0.6]; [0.56, 0.45, 0.6, 0.6]; [0.48, 0.47, 0.52, 0.6]), 2 bicycles (boxes [x1, y1, x2, y2], normalised: [0.68, 0.5, 0.79, 0.59]; [0.15, 0.48, 0.27, 0.58]), 1 traffic light (boxes [x1, y1, x2, y2], normalised: [0.31, 0.31, 0.34, 0.37]), 1 handbag (boxes [x1, y1, x2, y2], normalised: [0.52, 0.5, 0.53, 0.56])."}}
+{"qid": "cvb_00244", "results": {"detector": "The object detector found 3 cars (boxes [x1, y1, x2, y2], normalised: [0.37, 0.56, 0.56, 0.73]; [0.31, 0.56, 0.39, 0.64]; [0.46, 0.54, 0.53, 0.58]), 3 persons (boxes [x1, y1, x2, y2], normalised: [0.72, 0.56, 0.8, 0.83]; [0.91, 0.55, 0.98, 0.95]; [0.65, 0.53, 0.71, 0.75]), 1 handbag (boxes [x1, y1, x2, y2], normalised: [0.9, 0.71, 0.95, 0.77])."}}
+{"qid": "cvb_00246", "results": {"detector": "The object detector found no objects."}}
+{"qid": "cvb_00248", "results": {"detector": "The object detector found 4 cars (boxes [x1, y1, x2, y2], normalised: [0.41, 0.56, 0.64, 0.65]; [0.0, 0.53, 0.14, 0.64]; [0.68, 0.56, 0.78, 0.61]; [0.76, 0.55, 0.83, 0.6])."}}
+{"qid": "cvb_00253", "results": {"detector": "The object detector found 4 traffic lights (boxes [x1, y1, x2, y2], normalised: [0.25, 0.31, 0.27, 0.4]; [0.29, 0.27, 0.31, 0.34]; [0.55, 0.45, 0.57, 0.53]; [0.23, 0.44, 0.27, 0.49]), 3 cars (boxes [x1, y1, x2, y2], normalised: [0.24, 0.61, 0.4, 0.68]; [0.04, 0.61, 0.21, 0.68]; [0.0, 0.6, 0.02, 0.67]), 1 person (boxes [x1, y1, x2, y2], normalised: [0.41, 0.58, 0.43, 0.65])."}}
+{"qid": "cvb_00256", "results": {"detector": "The object detector found 3 cars (boxes [x1, y1, x2, y2], normalised: [0.01, 0.63, 0.4, 0.83]; [0.49, 0.63, 0.86, 0.83]; [0.95, 0.67, 1.0, 0.79]), 3 persons (boxes [x1, y1, x2, y2], normalised: [0.55, 0.59, 0.58, 0.7]; [0.12, 0.57, 0.16, 0.69]; [0.02, 0.59, 0.05, 0.71])."}}
+{"qid": "cvb_00257", "results": {"detector": "The object detector found 8 persons (boxes [x1, y1, x2, y2], normalised: [0.85, 0.56, 1.0, 1.0]; [0.21, 0.49, 0.32, 0.81]; [0.03, 0.5, 0.13, 0.85]; [0.16, 0.54, 0.22, 0.74]; [0.73, 0.54, 0.78, 0.77]; [0.0, 0.51, 0.03, 0.84]; [0.39, 0.52, 0.46, 0.83]; [0.44, 0.5, 0.49, 0.81])."}}
+{"qid": "cvb_00261", "results": {"detector": "The object detector found 5 cars (boxes [x1, y1, x2, y2], normalised: [0.07, 0.68, 0.69, 0.97]; [0.12, 0.63, 0.3, 0.73]; [0.05, 0.63, 0.09, 0.68]; [0.09, 0.61, 0.2, 0.68]; [0.22, 0.64, 0.52, 0.76]), 2 persons (boxes [x1, y1, x2, y2], normalised: [0.81, 0.64, 0.89, 0.92]; [0.09, 0.6, 0.12, 0.69]), 1 stop sign (boxes [x1, y1, x2, y2], normalised: [0.71, 0.55, 0.76, 0.64]), 1 handbag (boxes [x1, y1, x2, y2], normalised: [0.87, 0.7, 0.9, 0.76])."}}
+{"qid": "cvb_00262", "results": {"detector": "The object detector found 5 cars (boxes [x1, y1, x2, y2], normalised: [0.78, 0.71, 1.0, 1.0]; [0.52, 0.69, 0.62, 0.8]; [0.41, 0.68, 0.48, 0.78]; [0.51, 0.7, 0.54, 0.78]; [0.49, 0.7, 0.53, 0.77]), 1 stop sign (boxes [x1, y1, x2, y2], normalised: [0.89, 0.5, 0.91, 0.56])."}}
+{"qid": "cvb_00263", "results": {"detector": "The object detector found no objects."}}
+{"qid": "cvb_00268", "results": {"grounder": "The grounding expert found a skyscrapers with score 0.4. "}}
+{"qid": "cvb_00269", "results": {"detector": "The object detector found 1 potted plant (boxes [x1, y1, x2, y2], normalised: [0.1, 0.34, 0.17, 0.38]), 1 bench (boxes [x1, y1, x2, y2], normalised: [0.81, 0.52, 0.93, 0.73])."}}
+{"qid": "cvb_00270", "results": {"detector": "The object detector found 3 persons (boxes [x1, y1, x2, y2], normalised: [0.78, 0.67, 0.97, 1.0]; [0.94, 0.61, 1.0, 0.79]; [0.86, 0.79, 1.0, 1.0]), 1 airplane (boxes [x1, y1, x2, y2], normalised: [0.0, 0.0, 0.62, 0.2])."}}
+{"qid": "cvb_00271", "results": {"detector": "The object detector found 1 tv (boxes [x1, y1, x2, y2], normalised: [0.2, 0.56, 0.3, 0.68])."}}
+{"qid": "cvb_00273", "results": {"spatial": "1"}}
+{"qid": "cvb_00274", "results": {"grounder": "The grounding expert found nothing."}}
+{"qid": "cvb_00275", "results": {"spatial": "2"}}
+{"qid": "cvb_00279", "results": {"grounder": "The grounding expert found a curtains with score 0.61. "}}
+{"qid": "cvb_00281", "results": {"detector": "The object detector found 2 chairs (boxes [x1, y1, x2, y2], normalised: [0.79, 0.67, 1.0, 0.87]; [0.49, 0.66, 0.54, 0.74]), 1 bed (boxes [x1, y1, x2, y2], normalised: [0.0, 0.67, 0.6, 0.99]), 1 couch (boxes [x1, y1, x2, y2], normalised: [0.0, 0.67, 0.6, 0.99])."}}
+{"qid": "cvb_00282", "results": {"spatial": "1", "detector": "The object detector found 1 person (boxes [x1, y1, x2, y2], normalised: [0.71, 0.17, 0.96, 0.99])."}}
+{"qid": "cvb_00284", "results": {"detector": "The object detector found no objects."}}
+{"qid": "cvb_00286", "results": {"spatial": "2 walls"}}
+{"qid": "cvb_00288", "results": {"detector": "The object detector found no objects."}}
+{"qid": "cvb_00289", "results": {"detector": "The object detector found 4 chairs (boxes [x1, y1, x2, y2], normalised: [0.7, 0.47, 0.96, 0.97]; [0.89, 0.66, 1.0, 0.99]; [0.24, 0.18, 0.46, 0.6]; [0.42, 0.54, 0.6, 0.99]), 2 potted plants (boxes [x1, y1, x2, y2], normalised: [0.48, 0.0, 0.75, 0.78]; [0.0, 0.01, 0.23, 0.37]), 1 toilet (boxes [x1, y1, x2, y2], normalised: [0.11, 0.51, 0.39, 0.88])."}}
+{"qid": "cvb_00290", "results": {"spatial": "3 walls"}}
+{"qid": "cvb_00291", "results": {"detector": "The object detector found no objects."}}
+{"qid": "cvb_00293", "results": {"spatial": "1"}}
+{"qid": "cvb_00294", "results": {"spatial": "1", "detector": "The object detector found 3 chairs (boxes [x1, y1, x2, y2], normalised: [0.45, 0.52, 0.68, 0.98]; [0.0, 0.71, 0.2, 1.0]; [0.18, 0.48, 0.35, 0.84]), 1 refrigerator (boxes [x1, y1, x2, y2], normalised: [0.67, 0.43, 1.0, 1.0]), 1 dining table (boxes [x1, y1, x2, y2], normalised: [0.0, 0.53, 0.34, 1.0]), 1 tv (boxes [x1, y1, x2, y2], normalised: [0.33, 0.18, 0.52, 0.41])."}}
+{"qid": "cvb_00295", "results": {"detector": "The object detector found 1 tv (boxes [x1, y1, x2, y2], normalised: [0.23, 0.26, 0.46, 0.52]), 1 bed (boxes [x1, y1, x2, y2], normalised: [0.46, 0.71, 1.0, 1.0]), 1 bottle (boxes [x1, y1, x2, y2], normalised: [0.74, 0.39, 0.76, 0.44])."}}
+{"qid": "cvb_00300", "results": {"detector": "The object detector found 2 persons (boxes [x1, y1, x2, y2], normalised: [0.06, 0.19, 0.36, 0.63]; [0.65, 0.28, 0.85, 0.57]), 1 clock (boxes [x1, y1, x2, y2], normalised: [0.83, 0.02, 0.92, 0.15]), 1 chair (boxes [x1, y1, x2, y2], normalised: [0.01, 0.49, 0.08, 0.62]), 1 handbag (boxes [x1, y1, x2, y2], normalised: [0.9, 0.39, 1.0, 0.56]), 1 tv (boxes [x1, y1, x2, y2], normalised: [0.31, 0.34, 0.45, 0.56])."}}
+{"qid": "cvb_00302", "results": {"detector": "The object detector found 2 potted plants (boxes [x1, y1, x2, y2], normalised: [0.4, 0.29, 0.49, 0.45]; [0.1, 0.33, 0.18, 0.46]), 2 vases (boxes [x1, y1, x2, y2], normalised: [0.12, 0.42, 0.15, 0.46]; [0.42, 0.41, 0.46, 0.45]), 1 chair (boxes [x1, y1, x2, y2], normalised: [0.68, 0.51, 0.87, 0.82])."}}
+{"qid": "cvb_00303", "results": {"spatial": "0", "detector": "The object detector found no objects."}}
+{"qid": "cvb_00304", "results": {"detector": "The object detector found no objects."}}
+{"qid": "cvb_00305", "results": {"spatial": "1"}}
+{"qid": "cvb_00307", "results": {"detector": "The object detector found 2 suitcases (boxes [x1, y1, x2, y2], normalised: [0.8, 0.48, 0.93, 0.65]; [0.31, 0.74, 0.52, 1.0])."}}
+{"qid": "cvb_00308", "results": {"detector": "The object detector found 1 bed (boxes [x1, y1, x2, y2], normalised: [0.0, 0.62, 0.89, 1.0]), 1 potted plant (boxes [x1, y1, x2, y2], normalised: [0.54, 0.48, 0.77, 0.65])."}}
+{"qid": "cvb_00309", "results": {"grounder": "The grounding expert found nothing."}}
+{"qid": "cvb_00310", "results": {"detector": "The object detector found 3 chairs (boxes [x1, y1, x2, y2], normalised: [0.91, 0.72, 0.99, 0.83]; [0.03, 0.79, 0.32, 0.94]; [0.87, 0.67, 0.92, 0.78]), 1 dining table (boxes [x1, y1, x2, y2], normalised: [0.33, 0.82, 0.86, 1.0])."}}
+{"qid": "cvb_00312", "results": {"detector": "The object detector found 1 bed (boxes [x1, y1, x2, y2], normalised: [0.17, 0.43, 0.9, 0.99]), 1 potted plant (boxes [x1, y1, x2, y2], normalised: [0.1, 0.45, 0.19, 0.62]), 1 chair (boxes [x1, y1, x2, y2], normalised: [0.84, 0.45, 1.0, 0.78]), 1 vase (boxes [x1, y1, x2, y2], normalised: [0.11, 0.55, 0.16, 0.62])."}}
+{"qid": "cvb_00319", "results": {"spatial": "1"}}
+{"qid": "cvb_00327", "results": {"detector": "The object detector found 2 beds (boxes [x1, y1, x2, y2], normalised: [0.09, 0.39, 0.73, 1.0]; [0.48, 0.35, 1.0, 0.78])."}}
+{"qid": "cvb_00328", "results": {"spatial": "1"}}
+{"qid": "cvb_00330", "results": {"detector": "The object detector found 2 beds (boxes [x1, y1, x2, y2], normalised: [0.22, 0.42, 0.84, 0.99]; [0.22, 0.62, 0.57, 1.0]), 2 chairs (boxes [x1, y1, x2, y2], normalised: [0.0, 0.58, 0.2, 0.81]; [0.14, 0.47, 0.23, 0.69]), 1 couch (boxes [x1, y1, x2, y2], normalised: [0.0, 0.58, 0.2, 0.82])."}}
+{"qid": "cvb_00336", "results": {"detector": "The object detector found 2 beds (boxes [x1, y1, x2, y2], normalised: [0.03, 0.23, 0.87, 1.0]; [0.81, 0.8, 1.0, 1.0])."}}
+{"qid": "cvb_00337", "results": {"grounder": "The grounding expert found a armchair with score 0.55. "}}
+{"qid": "cvb_00347", "results": {"spatial": "1. Above"}}
+{"qid": "cvb_00355", "results": {"spatial": "1. The box is located to the left of the chair."}}
+{"qid": "cvb_00359", "results": {"spatial": "1. The bottle is located above the table."}}
+{"qid": "cvb_00361", "results": {"spatial": "1. The candle is located on the table, which is in front of the door."}}
+{"qid": "cvb_00364", "results": {"spatial": "1. The cabinet (annotated by the red box) is located above the outlet."}}
+{"qid": "cvb_00365", "results": {"spatial": "1. Above"}}
+{"qid": "cvb_00367", "results": {"spatial": "0"}}
+{"qid": "cvb_00373", "results": {"spatial": "1. The speaker is located above the trash can."}}
+{"qid": "cvb_00375", "results": {"spatial": "1. The bed is located to the left of the telephone."}}
+{"qid": "cvb_00378", "results": {"spatial": "1. The pillow is located on the bed, and the sconce is positioned on the wall above the bed. The pillow is not directly under the sconce, but it is situated on the bed, which is located below the sconce."}}
+{"qid": "cvb_00380", "results": {"spatial": "1. The door is located to the left of the sink."}}
+{"qid": "cvb_00384", "results": {"spatial": "1. The refrigerator is located above the fire extinguisher."}}
+{"qid": "cvb_00399", "results": {"spatial": "1. The curtain is located to the left of the flowers."}}
+{"qid": "cvb_00400", "results": {"spatial": "1. The cushion is located on the left side of the sofa."}}
+{"qid": "cvb_00401", "results": {"spatial": "1. The wall (annotated by the red box) is located to the left of the basket."}}
+{"qid": "cvb_00419", "results": {"spatial": "1. The plant is located below the field."}}
+{"qid": "cvb_00433", "results": {"spatial": "1. The river water is located below the stone."}}
+{"qid": "cvb_00435", "results": {"spatial": "1. The tree (annotated by the red box) is located below the other trees in the image."}}
+{"qid": "cvb_00436", "results": {"spatial": "1. The waterfall is located below the land."}}
+{"qid": "cvb_00438", "results": {"spatial": "1. The wall (annotated by the red box) is located to the left of the picture."}}
+{"qid": "cvb_00455", "results": {"spatial": "1. The monitor is located to the left of the slot machines."}}
+{"qid": "cvb_00459", "results": {"spatial": "1. The trees (annotated by the red box) are located on the left side of the wall."}}
+{"qid": "cvb_00461", "results": {"spatial": "1. The flush mount light is located above the chair."}}
+{"qid": "cvb_00464", "results": {"spatial": "1. The bench is located to the left of the street light."}}
+{"qid": "cvb_00469", "results": {"spatial": "1. The toy is located above the fence."}}
+{"qid": "cvb_00473", "results": {"spatial": "1. The pendant lamp is hanging from the ceiling, and the chairs are located below it."}}
+{"qid": "cvb_00476", "results": {"spatial": "1. The controls (annotated by the red box) are located below the light troffer."}}
+{"qid": "cvb_00477", "results": {"spatial": "1. The seat is located to the left of the range."}}
+{"qid": "cvb_00479", "results": {"spatial": "1. The wall annotated by the red box is located to the left of the elevator door."}}
+{"qid": "cvb_00489", "results": {"spatial": "1. The paper (annotated by the red box) is located above the laminating machine."}}
+{"qid": "cvb_00490", "results": {"spatial": "1. The books (annotated by the red box) are located to the left of the bottle."}}
+{"qid": "cvb_00495", "results": {"spatial": "1. The handrail (annotated by the red box) is located to the left of the sign."}}
+{"qid": "cvb_00501", "results": {"spatial": "1. The faucet is located on the left side of the sink."}}
+{"qid": "cvb_00503", "results": {"spatial": "1. The grass is located below the street light."}}
+{"qid": "cvb_00504", "results": {"spatial": "1. The towel dispenser is located above the toilet."}}
+{"qid": "cvb_00506", "results": {"spatial": "1. The vase is located above the sofa."}}
+{"qid": "cvb_00508", "results": {"spatial": "1. The person is located below the basket."}}
+{"qid": "cvb_00521", "results": {"spatial": "1. The building is located above the manhole."}}
+{"qid": "cvb_00523", "results": {"spatial": "1. The sink is located above the bathtub."}}
+{"qid": "cvb_00527", "results": {"spatial": "1. The cars (annotated by the red box) are located in front of the steps."}}
+{"qid": "cvb_00529", "results": {"spatial": "1. The handrail is located to the left of the sign."}}
+{"qid": "cvb_00530", "results": {"spatial": "1. The wall (annotated by the red box) is located to the left of the bottle."}}
+{"qid": "cvb_00532", "results": {"spatial": "1. The plant is located below the steps."}}
+{"qid": "cvb_00544", "results": {"spatial": "1. The palette (annotated by the red box) is located on the left side of the wall."}}
+{"qid": "cvb_00547", "results": {"spatial": "1. The bridge is located below the light post."}}
+{"qid": "cvb_00549", "results": {"spatial": "1. The street light is located above the traffic light."}}
+{"qid": "cvb_00552", "results": {"spatial": "1. The building (annotated by the red box) is located to the left of the van."}}
+{"qid": "cvb_00557", "results": {"spatial": "1. The food annotated by the red box is located to the left of the person."}}
+{"qid": "cvb_00558", "results": {"spatial": "1. The person (annotated by the red box) is located above the road."}}
+{"qid": "cvb_00564", "results": {"spatial": "1. Above"}}
+{"qid": "cvb_00571", "results": {"spatial": "1. The hanging clothes (annotated by the red box) are located above the trees."}}
+{"qid": "cvb_00573", "results": {"spatial": "1. The tree annotated by the red box is located above the other trees."}}
+{"qid": "cvb_00575", "results": {"spatial": "1. The clock is located above the trees."}}
+{"qid": "cvb_00578", "results": {"spatial": "1. The sconce is located on the left side of the shower."}}
+{"qid": "cvb_00581", "results": {"spatial": "1. The building (annotated by the red box) is located above the manhole."}}
+{"qid": "cvb_00583", "results": {"spatial": "1. The handrail is located to the left of the traffic light."}}
+{"qid": "cvb_00587", "results": {"spatial": "1"}}
+{"qid": "cvb_00593", "results": {"spatial": "1. The flowerpot is located above the bathtub, as indicated by the red box in the image."}}
+{"qid": "cvb_00595", "results": {"spatial": "1. The mountain is located above the truck."}}
+{"qid": "cvb_00602", "results": {"spatial": "1. The trees (annotated by the red box) are located above the table."}}
+{"qid": "cvb_00606", "results": {"spatial": "10"}}
+{"qid": "cvb_00608", "results": {"spatial": "1. The cabinet (annotated by the red box) is located above the table."}}
+{"qid": "cvb_00613", "results": {"spatial": "1. The column is located on the left side of the wall."}}
+{"qid": "cvb_00619", "results": {"spatial": "1. The table (annotated by the red box) is located to the left of the magazine."}}
+{"qid": "cvb_00622", "results": {"spatial": "1. The pillow is located above the books."}}
+{"qid": "cvb_00625", "results": {"spatial": "1. The curtain is located on the right side of the image, while the cushion is on the left side."}}
+{"qid": "cvb_00633", "results": {"detector": "The object detector found 2 trains (boxes [x1, y1, x2, y2], normalised: [0.0, 0.25, 0.85, 0.84]; [0.87, 0.51, 1.0, 0.66])."}}
+{"qid": "cvb_00635", "results": {"detector": "The object detector found 7 boats (boxes [x1, y1, x2, y2], normalised: [0.37, 0.55, 0.87, 0.94]; [0.1, 0.46, 0.15, 0.48]; [0.49, 0.31, 0.55, 0.5]; [0.82, 0.46, 0.89, 0.49]; [0.9, 0.48, 0.97, 0.51]; [0.0, 0.35, 0.06, 0.48]; [0.13, 0.46, 0.15, 0.49])."}}
+{"qid": "cvb_00637", "results": {"detector": "The object detector found 8 donuts (boxes [x1, y1, x2, y2], normalised: [0.0, 0.26, 0.5, 0.89]; [0.23, 0.42, 1.0, 1.0]; [0.7, 0.1, 1.0, 0.48]; [0.36, 0.09, 0.78, 0.45]; [0.17, 0.07, 0.48, 0.32]; [0.56, 0.0, 0.86, 0.13]; [0.85, 0.0, 1.0, 0.11]; [0.23, 0.0, 0.57, 0.13])."}}
+{"qid": "cvb_00639", "results": {"detector": "The object detector found 2 persons (boxes [x1, y1, x2, y2], normalised: [0.02, 0.13, 0.08, 0.41]; [0.08, 0.14, 0.13, 0.4]), 1 motorcycle (boxes [x1, y1, x2, y2], normalised: [0.13, 0.16, 0.88, 0.93])."}}
+{"qid": "cvb_00641", "results": {"detector": "The object detector found 5 persons (boxes [x1, y1, x2, y2], normalised: [0.29, 0.27, 0.43, 0.5]; [0.36, 0.28, 0.53, 0.49]; [0.42, 0.36, 0.66, 0.55]; [0.24, 0.34, 0.29, 0.4]; [0.55, 0.32, 0.6, 0.36]), 2 elephants (boxes [x1, y1, x2, y2], normalised: [0.17, 0.46, 0.9, 0.97]; [0.18, 0.4, 0.34, 0.5])."}}
+{"qid": "cvb_00642", "results": {"detector": "The object detector found 1 clock (boxes [x1, y1, x2, y2], normalised: [0.48, 0.48, 0.52, 0.54])."}}
+{"qid": "cvb_00643", "results": {"detector": "The object detector found 9 elephants (boxes [x1, y1, x2, y2], normalised: [0.51, 0.65, 0.69, 0.8]; [0.18, 0.46, 0.26, 0.52]; [0.76, 0.47, 0.84, 0.52]; [0.08, 0.47, 0.13, 0.5]; [0.0, 0.45, 0.04, 0.5]; [0.43, 0.5, 0.46, 0.53]; [0.46, 0.49, 0.52, 0.53]; [0.39, 0.5, 0.42, 0.53]; [0.57, 0.5, 0.61, 0.52])."}}
+{"qid": "cvb_00648", "results": {"detector": "The object detector found 2 cars (boxes [x1, y1, x2, y2], normalised: [0.25, 0.5, 0.36, 0.56]; [0.0, 0.42, 0.02, 0.46]), 1 train (boxes [x1, y1, x2, y2], normalised: [0.76, 0.35, 0.82, 0.43]), 1 truck (boxes [x1, y1, x2, y2], normalised: [0.25, 0.5, 0.36, 0.56])."}}
+{"qid": "cvb_00649", "results": {"detector": "The object detector found 14 persons (boxes [x1, y1, x2, y2], normalised: [0.51, 0.01, 0.58, 0.19]; [0.19, 0.42, 0.26, 0.66]; [0.59, 0.47, 0.69, 0.71]; [0.95, 0.12, 0.99, 0.31]; [0.03, 0.0, 0.08, 0.17]; [0.49, 0.46, 0.56, 0.71]; [0.53, 0.44, 0.62, 0.7]; [0.35, 0.45, 0.43, 0.71]; [0.2, 0.0, 0.25, 0.1]; [0.4, 0.44, 0.48, 0.71]; [0.36, 0.0, 0.42, 0.11]; [0.31, 0.0, 0.34, 0.07]; [0.71, 0.0, 0.75, 0.09]; [0.47, 0.39, 0.51, 0.5]), 1 baseball glove (boxes [x1, y1, x2, y2], normalised: [0.25, 0.5, 0.26, 0.52]), 1 sports ball (boxes [x1, y1, x2, y2], normalised: [0.68, 0.19, 0.69, 0.2])."}}
+{"qid": "cvb_00650", "results": {"detector": "The object detector found 3 persons (boxes [x1, y1, x2, y2], normalised: [0.06, 0.4, 0.08, 0.48]; [0.04, 0.41, 0.06, 0.48]; [0.01, 0.39, 0.03, 0.48]), 1 bus (boxes [x1, y1, x2, y2], normalised: [0.07, 0.0, 1.0, 0.9])."}}
+{"qid": "cvb_00651", "results": {"detector": "The object detector found 5 traffic lights (boxes [x1, y1, x2, y2], normalised: [0.16, 0.57, 0.19, 0.65]; [0.2, 0.69, 0.22, 0.74]; [0.5, 0.67, 0.51, 0.72]; [0.55, 0.66, 0.57, 0.71]; [0.31, 0.7, 0.32, 0.75]), 3 cars (boxes [x1, y1, x2, y2], normalised: [0.16, 0.87, 0.2, 0.9]; [0.16, 0.87, 0.18, 0.9]; [0.2, 0.87, 0.23, 0.9])."}}
+{"qid": "cvb_00654", "results": {"detector": "The object detector found 8 persons (boxes [x1, y1, x2, y2], normalised: [0.12, 0.75, 0.17, 0.79]; [0.78, 0.77, 0.8, 0.81]; [0.41, 0.74, 0.42, 0.76]; [0.02, 0.74, 0.04, 0.76]; [0.78, 0.74, 0.79, 0.76]; [0.07, 0.74, 0.09, 0.76]; [0.76, 0.77, 0.8, 0.81]; [0.75, 0.79, 0.8, 0.81]), 1 kite (boxes [x1, y1, x2, y2], normalised: [0.21, 0.3, 0.38, 0.4])."}}
+{"qid": "cvb_00656", "results": {"detector": "The object detector found 8 persons (boxes [x1, y1, x2, y2], normalised: [0.76, 0.46, 0.88, 0.9]; [0.89, 0.51, 0.94, 0.69]; [0.93, 0.51, 0.97, 0.69]; [0.08, 0.54, 0.11, 0.63]; [0.06, 0.54, 0.09, 0.62]; [0.98, 0.52, 1.0, 0.63]; [0.37, 0.5, 0.41, 0.55]; [0.11, 0.55, 0.12, 0.6]), 4 buss (boxes [x1, y1, x2, y2], normalised: [0.33, 0.25, 0.62, 0.7]; [0.16, 0.34, 0.34, 0.65]; [0.73, 0.45, 0.8, 0.59]; [0.61, 0.42, 0.69, 0.6])."}}
+{"qid": "cvb_00663", "results": {"detector": "The object detector found 10 persons (boxes [x1, y1, x2, y2], normalised: [0.31, 0.15, 0.43, 0.25]; [0.14, 0.35, 0.17, 0.43]; [0.5, 0.3, 0.57, 0.44]; [0.12, 0.34, 0.14, 0.42]; [0.1, 0.32, 0.12, 0.4]; [0.28, 0.48, 0.3, 0.54]; [0.07, 0.33, 0.09, 0.39]; [0.31, 0.51, 0.33, 0.58]; [0.4, 0.59, 0.42, 0.66]; [0.45, 0.63, 0.47, 0.69]), 1 snowboard (boxes [x1, y1, x2, y2], normalised: [0.5, 0.29, 0.55, 0.44])."}}
+{"qid": "cvb_00667", "results": {"detector": "The object detector found 4 zebras (boxes [x1, y1, x2, y2], normalised: [0.0, 0.38, 0.28, 0.96]; [0.25, 0.39, 0.49, 0.76]; [0.84, 0.46, 0.98, 0.74]; [0.83, 0.52, 0.91, 0.72])."}}
+{"qid": "cvb_00673", "results": {"detector": "The object detector found 7 cars (boxes [x1, y1, x2, y2], normalised: [0.59, 0.63, 0.91, 0.93]; [0.42, 0.66, 0.59, 0.85]; [0.89, 0.62, 1.0, 0.92]; [0.0, 0.58, 0.19, 0.88]; [0.33, 0.68, 0.44, 0.84]; [0.46, 0.56, 0.56, 0.66]; [0.65, 0.41, 0.92, 0.63])."}}
+{"qid": "cvb_00678", "results": {"detector": "The object detector found 10 persons (boxes [x1, y1, x2, y2], normalised: [0.45, 0.23, 0.77, 1.0]; [0.02, 0.12, 0.38, 1.0]; [0.67, 0.15, 1.0, 1.0]; [0.24, 0.24, 0.43, 1.0]; [0.39, 0.24, 0.54, 1.0]; [0.41, 0.24, 0.54, 0.61]; [0.34, 0.28, 0.43, 0.56]; [0.95, 0.29, 1.0, 0.41]; [0.91, 0.31, 0.96, 0.41]; [0.2, 0.3, 0.25, 0.4]), 1 cell phone (boxes [x1, y1, x2, y2], normalised: [0.55, 0.72, 0.59, 0.76])."}}
+{"qid": "cvb_00679", "results": {"detector": "The object detector found 2 remotes (boxes [x1, y1, x2, y2], normalised: [0.21, 0.57, 0.27, 0.61]; [0.55, 0.33, 0.63, 0.37]), 1 person (boxes [x1, y1, x2, y2], normalised: [0.08, 0.06, 0.66, 0.91]), 1 couch (boxes [x1, y1, x2, y2], normalised: [0.0, 0.53, 0.15, 0.78]), 1 handbag (boxes [x1, y1, x2, y2], normalised: [0.68, 0.64, 1.0, 0.83]), 1 potted plant (boxes [x1, y1, x2, y2], normalised: [0.0, 0.17, 0.13, 0.3]), 1 chair (boxes [x1, y1, x2, y2], normalised: [0.0, 0.71, 0.08, 0.96])."}}
+{"qid": "cvb_00684", "results": {"detector": "The object detector found 5 chairs (boxes [x1, y1, x2, y2], normalised: [0.37, 0.21, 0.42, 0.27]; [0.02, 0.16, 0.1, 0.45]; [0.09, 0.26, 0.51, 0.44]; [0.11, 0.19, 0.19, 0.24]; [0.3, 0.21, 0.34, 0.26]), 2 wine glasss (boxes [x1, y1, x2, y2], normalised: [0.46, 0.03, 0.61, 0.43]; [0.62, 0.07, 0.76, 0.44]), 2 persons (boxes [x1, y1, x2, y2], normalised: [0.78, 0.0, 1.0, 0.35]; [0.92, 0.0, 1.0, 0.35]), 1 pizza (boxes [x1, y1, x2, y2], normalised: [0.17, 0.42, 1.0, 0.99]), 1 bowl (boxes [x1, y1, x2, y2], normalised: [0.78, 0.33, 1.0, 0.49]), 1 dining table (boxes [x1, y1, x2, y2], normalised: [0.0, 0.42, 0.99, 1.0])."}}
+{"qid": "cvb_00686", "results": {"detector": "The object detector found 8 persons (boxes [x1, y1, x2, y2], normalised: [0.44, 0.64, 0.67, 0.89]; [0.79, 0.59, 0.96, 0.91]; [0.39, 0.64, 0.48, 0.78]; [0.16, 0.64, 0.19, 0.68]; [0.12, 0.63, 0.16, 0.68]; [0.23, 0.63, 0.27, 0.69]; [0.2, 0.64, 0.22, 0.68]; [0.1, 0.64, 0.12, 0.66]), 1 car (boxes [x1, y1, x2, y2], normalised: [0.26, 0.65, 0.41, 0.7]), 1 suitcase (boxes [x1, y1, x2, y2], normalised: [0.65, 0.7, 0.77, 0.92])."}}
+{"qid": "cvb_00688", "results": {"detector": "The object detector found 4 persons (boxes [x1, y1, x2, y2], normalised: [0.6, 0.07, 0.89, 0.92]; [0.0, 0.16, 0.12, 0.64]; [0.4, 0.14, 0.5, 0.4]; [0.26, 0.13, 0.4, 0.44]), 4 suitcases (boxes [x1, y1, x2, y2], normalised: [0.47, 0.27, 0.58, 0.41]; [0.33, 0.61, 0.59, 0.99]; [0.15, 0.7, 0.34, 0.89]; [0.35, 0.44, 0.6, 0.69]), 2 handbags (boxes [x1, y1, x2, y2], normalised: [0.0, 0.24, 0.13, 0.44]; [0.0, 0.34, 0.13, 0.44]), 1 backpack (boxes [x1, y1, x2, y2], normalised: [0.35, 0.44, 0.58, 0.69])."}}
+{"qid": "cvb_00689", "results": {"detector": "The object detector found 8 persons (boxes [x1, y1, x2, y2], normalised: [0.37, 0.85, 0.56, 1.0]; [0.28, 0.86, 0.42, 1.0]; [0.62, 0.78, 0.7, 0.96]; [0.21, 0.97, 0.29, 1.0]; [0.88, 0.75, 1.0, 1.0]; [0.53, 0.81, 0.61, 0.93]; [0.48, 0.81, 0.61, 1.0]; [0.96, 0.64, 1.0, 0.72]), 1 truck (boxes [x1, y1, x2, y2], normalised: [0.0, 0.71, 0.39, 0.94]), 1 umbrella (boxes [x1, y1, x2, y2], normalised: [0.88, 0.92, 1.0, 1.0])."}}
+{"qid": "cvb_00690", "results": {"detector": "The object detector found 2 bottles (boxes [x1, y1, x2, y2], normalised: [0.61, 0.0, 0.72, 0.26]; [0.73, 0.0, 0.9, 0.25]), 2 sinks (boxes [x1, y1, x2, y2], normalised: [0.0, 0.23, 0.46, 0.93]; [0.0, 0.14, 0.96, 0.98]), 1 cup (boxes [x1, y1, x2, y2], normalised: [0.52, 0.49, 0.62, 0.66]), 1 spoon (boxes [x1, y1, x2, y2], normalised: [0.69, 0.63, 0.84, 0.85])."}}
+{"qid": "cvb_00691", "results": {"detector": "The object detector found 6 persons (boxes [x1, y1, x2, y2], normalised: [0.76, 0.79, 0.8, 0.9]; [0.86, 0.78, 0.89, 0.9]; [0.83, 0.78, 0.86, 0.9]; [0.8, 0.78, 0.83, 0.9]; [0.38, 0.79, 0.42, 0.91]; [0.78, 0.9, 0.8, 0.97]), 1 surfboard (boxes [x1, y1, x2, y2], normalised: [0.37, 0.81, 0.42, 0.86])."}}
+{"qid": "cvb_00694", "results": {"detector": "The object detector found 4 zebras (boxes [x1, y1, x2, y2], normalised: [0.78, 0.53, 0.9, 0.67]; [0.35, 0.53, 0.41, 0.64]; [0.05, 0.5, 0.12, 0.6]; [0.12, 0.51, 0.16, 0.6]), 1 giraffe (boxes [x1, y1, x2, y2], normalised: [0.72, 0.39, 0.76, 0.58])."}}
+{"qid": "cvb_00695", "results": {"detector": "The object detector found 4 traffic lights (boxes [x1, y1, x2, y2], normalised: [0.56, 0.07, 0.61, 0.23]; [0.61, 0.08, 0.66, 0.23]; [0.18, 0.04, 0.23, 0.16]; [0.64, 0.09, 0.66, 0.22]), 2 persons (boxes [x1, y1, x2, y2], normalised: [0.03, 0.28, 0.13, 0.68]; [0.12, 0.4, 0.23, 0.7])."}}
+{"qid": "cvb_00696", "results": {"detector": "The object detector found 5 persons (boxes [x1, y1, x2, y2], normalised: [0.71, 0.5, 0.8, 0.93]; [0.69, 0.66, 0.71, 0.72]; [0.44, 0.65, 0.46, 0.72]; [0.89, 0.69, 0.9, 0.72]; [0.86, 0.69, 0.87, 0.72]), 2 kites (boxes [x1, y1, x2, y2], normalised: [0.13, 0.09, 0.18, 0.18]; [0.77, 0.16, 0.78, 0.18])."}}
+{"qid": "cvb_00697", "results": {"detector": "The object detector found 4 cars (boxes [x1, y1, x2, y2], normalised: [0.0, 0.88, 0.07, 1.0]; [0.08, 0.89, 0.21, 0.99]; [0.4, 0.91, 0.45, 1.0]; [0.24, 0.88, 0.33, 1.0]), 2 umbrellas (boxes [x1, y1, x2, y2], normalised: [0.46, 0.79, 0.62, 0.85]; [0.66, 0.82, 0.74, 0.84]), 1 clock (boxes [x1, y1, x2, y2], normalised: [0.39, 0.48, 0.47, 0.6]), 1 person (boxes [x1, y1, x2, y2], normalised: [0.2, 0.89, 0.23, 0.99])."}}
+{"qid": "cvb_00698", "results": {"detector": "The object detector found 3 sheeps (boxes [x1, y1, x2, y2], normalised: [0.83, 0.68, 0.95, 0.77]; [0.71, 0.71, 0.81, 0.81]; [0.59, 0.67, 0.71, 0.78]), 1 dog (boxes [x1, y1, x2, y2], normalised: [0.42, 0.55, 0.51, 0.62])."}}
+{"qid": "cvb_00700", "results": {"grounder": "The grounding expert found a white van with score 0.85. "}}
+{"qid": "cvb_00703", "results": {"detector": "The object detector found 3 teddy bears (boxes [x1, y1, x2, y2], normalised: [0.03, 0.28, 0.41, 0.82]; [0.25, 0.0, 0.58, 0.54]; [0.49, 0.06, 0.97, 0.84]), 2 bananas (boxes [x1, y1, x2, y2], normalised: [0.48, 0.77, 0.6, 0.91]; [0.48, 0.81, 0.57, 0.91])."}}
+{"qid": "cvb_00709", "results": {"detector": "The object detector found 6 cars (boxes [x1, y1, x2, y2], normalised: [0.0, 0.46, 0.12, 0.58]; [0.13, 0.47, 0.38, 0.69]; [0.41, 0.44, 0.45, 0.49]; [0.43, 0.42, 0.48, 0.46]; [0.22, 0.44, 0.28, 0.47]; [0.29, 0.43, 0.38, 0.46]), 1 truck (boxes [x1, y1, x2, y2], normalised: [0.0, 0.46, 0.12, 0.58])."}}
+{"qid": "cvb_00711", "results": {"detector": "The object detector found 7 elephants (boxes [x1, y1, x2, y2], normalised: [0.07, 0.08, 0.42, 0.78]; [0.76, 0.12, 1.0, 0.79]; [0.25, 0.08, 0.88, 0.79]; [0.4, 0.0, 0.97, 0.17]; [0.0, 0.09, 0.09, 0.75]; [0.39, 0.52, 0.5, 0.77]; [0.41, 0.48, 0.82, 0.79])."}}
+{"qid": "cvb_00716", "results": {"detector": "The object detector found 1 cat (boxes [x1, y1, x2, y2], normalised: [0.41, 0.35, 0.91, 0.65])."}}
+{"qid": "cvb_00720", "results": {"detector": "The object detector found 4 trucks (boxes [x1, y1, x2, y2], normalised: [0.24, 0.24, 0.82, 0.86]; [0.05, 0.5, 0.1, 0.58]; [0.9, 0.48, 1.0, 0.67]; [0.1, 0.48, 0.16, 0.58]), 2 cars (boxes [x1, y1, x2, y2], normalised: [0.9, 0.48, 1.0, 0.67]; [0.0, 0.54, 0.02, 0.62])."}}
+{"qid": "cvb_00721", "results": {"detector": "The object detector found 9 pizzas (boxes [x1, y1, x2, y2], normalised: [0.72, 0.33, 0.96, 0.44]; [0.84, 0.26, 1.0, 0.35]; [0.21, 0.23, 0.49, 0.3]; [0.5, 0.29, 0.81, 0.37]; [0.53, 0.21, 0.87, 0.28]; [0.3, 0.18, 0.5, 0.23]; [0.37, 0.29, 0.47, 0.36]; [0.0, 0.2, 0.29, 0.24]; [0.0, 0.16, 0.13, 0.2]), 1 person (boxes [x1, y1, x2, y2], normalised: [0.22, 0.0, 0.52, 0.19])."}}
+{"qid": "cvb_00727", "results": {"detector": "The object detector found 13 cars (boxes [x1, y1, x2, y2], normalised: [0.68, 0.52, 0.79, 0.61]; [0.91, 0.51, 1.0, 0.66]; [0.39, 0.51, 0.46, 0.57]; [0.61, 0.51, 0.7, 0.59]; [0.78, 0.49, 0.92, 0.63]; [0.35, 0.51, 0.4, 0.56]; [0.56, 0.51, 0.62, 0.56]; [0.32, 0.5, 0.36, 0.55]; [0.45, 0.49, 0.49, 0.53]; [0.01, 0.55, 0.07, 0.66]; [0.51, 0.49, 0.55, 0.54]; [0.27, 0.48, 0.29, 0.51]; [0.37, 0.46, 0.41, 0.49]), 2 traffic lights (boxes [x1, y1, x2, y2], normalised: [0.01, 0.2, 0.07, 0.35]; [0.18, 0.27, 0.2, 0.38]), 1 clock (boxes [x1, y1, x2, y2], normalised: [0.47, 0.18, 0.53, 0.26])."}}
+{"qid": "cvb_00730", "results": {"detector": "The object detector found 3 persons (boxes [x1, y1, x2, y2], normalised: [0.0, 0.01, 0.29, 0.98]; [0.0, 0.43, 0.19, 0.99]; [0.0, 0.08, 0.02, 0.16]), 2 boats (boxes [x1, y1, x2, y2], normalised: [0.26, 0.41, 0.45, 0.74]; [0.0, 0.0, 0.45, 0.86])."}}
+{"qid": "cvb_00733", "results": {"detector": "The object detector found 4 birds (boxes [x1, y1, x2, y2], normalised: [0.36, 0.42, 0.48, 0.74]; [0.46, 0.35, 0.64, 0.79]; [0.24, 0.39, 0.36, 0.71]; [0.46, 0.43, 0.53, 0.59])."}}
+{"qid": "cvb_00750", "results": {"detector": "The object detector found 2 clocks (boxes [x1, y1, x2, y2], normalised: [0.47, 0.78, 0.63, 0.97]; [0.48, 0.29, 0.6, 0.44])."}}
+{"qid": "cvb_00758", "results": {"detector": "The object detector found 5 oranges (boxes [x1, y1, x2, y2], normalised: [0.03, 0.32, 0.24, 0.62]; [0.78, 0.66, 0.97, 0.81]; [0.79, 0.47, 0.97, 0.6]; [0.79, 0.23, 0.98, 0.38]; [0.39, 0.37, 0.59, 0.64]), 1 dining table (boxes [x1, y1, x2, y2], normalised: [0.0, 0.0, 0.68, 0.99])."}}
+{"qid": "cvb_00762", "results": {"detector": "The object detector found 5 giraffes (boxes [x1, y1, x2, y2], normalised: [0.61, 0.37, 0.92, 0.8]; [0.04, 0.36, 0.25, 0.66]; [0.46, 0.23, 0.72, 0.99]; [0.28, 0.34, 0.52, 0.81]; [0.27, 0.37, 0.35, 0.78])."}}
+{"qid": "cvb_00764", "results": {"detector": "The object detector found 5 broccolis (boxes [x1, y1, x2, y2], normalised: [0.56, 0.48, 0.66, 0.61]; [0.4, 0.26, 0.52, 0.41]; [0.59, 0.66, 0.71, 0.88]; [0.24, 0.13, 0.35, 0.28]; [0.51, 0.42, 0.57, 0.5]), 1 carrot (boxes [x1, y1, x2, y2], normalised: [0.4, 0.59, 0.54, 0.68]), 1 bowl (boxes [x1, y1, x2, y2], normalised: [0.06, 0.01, 0.95, 0.96])."}}
+{"qid": "cvb_00765", "results": {"detector": "The object detector found 9 carrots (boxes [x1, y1, x2, y2], normalised: [0.64, 0.49, 0.77, 0.65]; [0.44, 0.46, 0.48, 0.65]; [0.37, 0.81, 0.42, 0.94]; [0.47, 0.5, 0.53, 0.57]; [0.35, 0.64, 0.42, 0.71]; [0.35, 0.62, 0.46, 0.87]; [0.39, 0.56, 0.44, 0.66]; [0.57, 0.34, 0.76, 0.57]; [0.29, 0.63, 0.42, 0.71]), 5 broccolis (boxes [x1, y1, x2, y2], normalised: [0.49, 0.43, 0.6, 0.56]; [0.4, 0.56, 0.76, 0.89]; [0.3, 0.67, 0.36, 0.86]; [0.4, 0.7, 0.57, 0.89]; [0.62, 0.63, 0.77, 0.74]), 2 forks (boxes [x1, y1, x2, y2], normalised: [0.93, 0.5, 1.0, 1.0]; [0.0, 0.21, 0.16, 1.0]), 2 persons (boxes [x1, y1, x2, y2], normalised: [0.06, 0.0, 0.87, 0.21]; [0.59, 0.0, 1.0, 0.2]), 2 knifes (boxes [x1, y1, x2, y2], normalised: [0.92, 0.34, 1.0, 1.0]; [0.0, 0.44, 0.15, 1.0]), 1 dining table (boxes [x1, y1, x2, y2], normalised: [0.01, 0.01, 1.0, 1.0])."}}
+{"qid": "cvb_00773", "results": {"detector": "The object detector found 4 dogs (boxes [x1, y1, x2, y2], normalised: [0.34, 0.53, 0.43, 0.76]; [0.67, 0.46, 0.73, 0.65]; [0.44, 0.25, 0.49, 0.44]; [0.35, 0.33, 0.42, 0.54]), 2 persons (boxes [x1, y1, x2, y2], normalised: [0.85, 0.06, 0.95, 0.39]; [0.69, 0.08, 0.82, 0.35])."}}
+{"qid": "cvb_00774", "results": {"detector": "The object detector found 5 sheeps (boxes [x1, y1, x2, y2], normalised: [0.1, 0.11, 0.3, 0.36]; [0.38, 0.25, 0.63, 0.58]; [0.24, 0.27, 0.4, 0.5]; [0.38, 0.37, 0.57, 0.6]; [0.17, 0.33, 0.26, 0.46])."}}
+{"qid": "cvb_00776", "results": {"detector": "The object detector found 16 bottles (boxes [x1, y1, x2, y2], normalised: [0.24, 0.33, 0.39, 0.88]; [0.37, 0.22, 0.51, 0.86]; [0.63, 0.33, 0.77, 0.87]; [0.75, 0.34, 0.91, 0.88]; [0.1, 0.34, 0.26, 0.86]; [0.0, 0.33, 0.16, 0.86]; [0.51, 0.21, 0.64, 0.85]; [0.86, 0.32, 1.0, 0.94]; [0.27, 0.21, 0.39, 0.58]; [0.94, 0.0, 1.0, 0.2]; [0.12, 0.8, 0.24, 1.0]; [0.16, 0.0, 0.31, 0.19]; [0.59, 0.85, 0.7, 1.0]; [0.48, 0.8, 0.57, 1.0]; [0.13, 0.22, 0.26, 0.6]; [0.78, 0.0, 0.94, 0.19])."}}
+{"qid": "cvb_00781", "results": {"detector": "The object detector found 4 bottles (boxes [x1, y1, x2, y2], normalised: [0.86, 0.23, 0.93, 0.48]; [0.6, 0.24, 0.68, 0.52]; [0.69, 0.22, 0.73, 0.33]; [0.73, 0.21, 0.78, 0.33]), 3 cups (boxes [x1, y1, x2, y2], normalised: [0.8, 0.42, 0.87, 0.54]; [0.56, 0.53, 0.64, 0.68]; [0.8, 0.37, 0.86, 0.42]), 2 persons (boxes [x1, y1, x2, y2], normalised: [0.29, 0.0, 0.51, 0.2]; [0.79, 0.0, 0.91, 0.17])."}}
+{"qid": "cvb_00784", "results": {"detector": "The object detector found 1 truck (boxes [x1, y1, x2, y2], normalised: [0.1, 0.31, 0.77, 0.84]), 1 car (boxes [x1, y1, x2, y2], normalised: [0.08, 0.59, 0.11, 0.67])."}}
+{"qid": "cvb_00787", "results": {"detector": "The object detector found 3 persons (boxes [x1, y1, x2, y2], normalised: [0.0, 0.25, 0.44, 0.99]; [0.69, 0.15, 1.0, 0.99]; [0.36, 0.21, 0.72, 0.99]), 2 wine glasss (boxes [x1, y1, x2, y2], normalised: [0.72, 0.73, 0.8, 0.95]; [0.17, 0.84, 0.25, 1.0]), 1 tie (boxes [x1, y1, x2, y2], normalised: [0.51, 0.48, 0.56, 0.8]), 1 handbag (boxes [x1, y1, x2, y2], normalised: [0.91, 0.81, 1.0, 1.0]), 1 cup (boxes [x1, y1, x2, y2], normalised: [0.17, 0.84, 0.25, 0.99])."}}
+{"qid": "cvb_00788", "results": {"detector": "The object detector found 2 giraffes (boxes [x1, y1, x2, y2], normalised: [0.49, 0.66, 0.57, 0.83]; [0.43, 0.69, 0.49, 0.83]), 2 zebras (boxes [x1, y1, x2, y2], normalised: [0.39, 0.75, 0.43, 0.78]; [0.28, 0.75, 0.33, 0.79])."}}
+{"qid": "cvb_00791", "results": {"detector": "The object detector found 2 persons (boxes [x1, y1, x2, y2], normalised: [0.37, 0.41, 0.42, 0.47]; [0.53, 0.37, 1.0, 0.99]), 1 train (boxes [x1, y1, x2, y2], normalised: [0.0, 0.05, 0.6, 0.98])."}}
+{"qid": "cvb_00793", "results": {"detector": "The object detector found 10 sheeps (boxes [x1, y1, x2, y2], normalised: [0.0, 0.47, 0.63, 0.94]; [0.33, 0.27, 0.47, 0.48]; [0.64, 0.36, 0.82, 0.48]; [0.43, 0.29, 0.57, 0.41]; [0.82, 0.34, 0.97, 0.45]; [0.8, 0.19, 0.91, 0.34]; [0.91, 0.19, 1.0, 0.37]; [0.8, 0.28, 0.93, 0.36]; [0.0, 0.39, 0.05, 0.57]; [0.91, 0.19, 1.0, 0.24])."}}
+{"qid": "cvb_00794", "results": {"detector": "The object detector found 1 person (boxes [x1, y1, x2, y2], normalised: [0.52, 0.42, 0.63, 0.81]), 1 car (boxes [x1, y1, x2, y2], normalised: [0.0, 0.45, 0.04, 0.53]), 1 truck (boxes [x1, y1, x2, y2], normalised: [0.3, 0.38, 0.88, 0.7])."}}
+{"qid": "cvb_00796", "results": {"detector": "The object detector found no objects."}}
+{"qid": "cvb_00797", "results": {"detector": "The object detector found 1 person (boxes [x1, y1, x2, y2], normalised: [0.38, 0.48, 0.58, 0.75]), 1 skis (boxes [x1, y1, x2, y2], normalised: [0.43, 0.69, 0.56, 0.75])."}}
+{"qid": "cvb_00802", "results": {"detector": "The object detector found 1 clock (boxes [x1, y1, x2, y2], normalised: [0.44, 0.6, 0.55, 0.74]), 1 airplane (boxes [x1, y1, x2, y2], normalised: [0.59, 0.26, 0.64, 0.29])."}}
+{"qid": "cvb_00803", "results": {"detector": "The object detector found 1 giraffe (boxes [x1, y1, x2, y2], normalised: [0.3, 0.06, 0.9, 1.0]), 1 zebra (boxes [x1, y1, x2, y2], normalised: [0.0, 0.78, 0.26, 1.0])."}}
+{"qid": "cvb_00807", "results": {"grounder": "The grounding expert found nothing."}}
+{"qid": "cvb_00809", "results": {"grounder": "The grounding expert found a traffic light with score 0.32. "}}
+{"qid": "cvb_00811", "results": {"detector": "The object detector found 2 persons (boxes [x1, y1, x2, y2], normalised: [0.35, 0.34, 0.47, 0.88]; [0.35, 0.34, 0.6, 0.88]), 1 surfboard (boxes [x1, y1, x2, y2], normalised: [0.42, 0.76, 0.71, 0.94])."}}
+{"qid": "cvb_00814", "results": {"detector": "The object detector found 3 persons (boxes [x1, y1, x2, y2], normalised: [0.79, 0.48, 0.84, 0.67]; [0.75, 0.46, 0.8, 0.69]; [0.72, 0.43, 0.76, 0.67]), 1 train (boxes [x1, y1, x2, y2], normalised: [0.03, 0.24, 1.0, 1.0])."}}
+{"qid": "cvb_00820", "results": {"detector": "The object detector found 11 persons (boxes [x1, y1, x2, y2], normalised: [0.32, 0.36, 0.51, 0.97]; [0.06, 0.38, 0.17, 0.72]; [0.0, 0.37, 0.07, 0.71]; [0.72, 0.39, 0.77, 0.53]; [0.77, 0.4, 0.81, 0.53]; [0.92, 0.41, 0.95, 0.5]; [0.3, 0.39, 0.34, 0.53]; [0.65, 0.4, 0.68, 0.5]; [0.62, 0.47, 0.68, 0.6]; [0.57, 0.46, 0.63, 0.6]; [0.62, 0.47, 0.68, 0.52]), 2 benchs (boxes [x1, y1, x2, y2], normalised: [0.51, 0.51, 0.75, 0.61]; [0.15, 0.48, 0.25, 0.53]), 1 bicycle (boxes [x1, y1, x2, y2], normalised: [0.15, 0.55, 0.27, 0.67])."}}
+{"qid": "cvb_00822", "results": {"detector": "The object detector found 3 giraffes (boxes [x1, y1, x2, y2], normalised: [0.0, 0.28, 0.82, 0.88]; [0.4, 0.49, 0.77, 0.73]; [0.0, 0.39, 0.14, 0.59])."}}
+{"qid": "cvb_00825", "results": {"detector": "The object detector found 2 persons (boxes [x1, y1, x2, y2], normalised: [0.51, 0.44, 0.63, 0.76]; [0.64, 0.4, 0.75, 0.75]), 2 motorcycles (boxes [x1, y1, x2, y2], normalised: [0.23, 0.35, 0.42, 0.68]; [0.01, 0.36, 0.27, 0.68])."}}
+{"qid": "cvb_00826", "results": {"detector": "The object detector found 7 persons (boxes [x1, y1, x2, y2], normalised: [0.77, 0.0, 0.94, 0.42]; [0.0, 0.01, 0.13, 0.5]; [0.11, 0.0, 0.29, 0.38]; [0.54, 0.22, 0.74, 0.66]; [0.44, 0.24, 0.6, 0.77]; [0.16, 0.23, 0.33, 0.66]; [0.31, 0.23, 0.47, 0.66]), 2 umbrellas (boxes [x1, y1, x2, y2], normalised: [0.41, 0.13, 0.69, 0.31]; [0.16, 0.16, 0.44, 0.33])."}}
+{"qid": "cvb_00827", "results": {"detector": "The object detector found 4 persons (boxes [x1, y1, x2, y2], normalised: [0.44, 0.32, 0.61, 0.74]; [0.71, 0.54, 0.74, 0.64]; [0.98, 0.43, 1.0, 0.54]; [0.0, 0.62, 0.01, 0.72]), 1 skis (boxes [x1, y1, x2, y2], normalised: [0.38, 0.69, 0.64, 0.78])."}}
+{"qid": "cvb_00829", "results": {"detector": "The object detector found 3 persons (boxes [x1, y1, x2, y2], normalised: [0.83, 0.21, 0.93, 0.73]; [0.09, 0.29, 0.21, 0.63]; [0.41, 0.38, 0.42, 0.42]), 1 frisbee (boxes [x1, y1, x2, y2], normalised: [0.22, 0.4, 0.27, 0.43]), 1 tennis racket (boxes [x1, y1, x2, y2], normalised: [0.74, 0.42, 0.83, 0.48])."}}
+{"qid": "cvb_00832", "results": {"detector": "The object detector found 6 chairs (boxes [x1, y1, x2, y2], normalised: [0.11, 0.17, 0.27, 0.58]; [0.31, 0.49, 0.5, 0.95]; [0.58, 0.37, 0.71, 0.84]; [0.42, 0.32, 0.53, 0.41]; [0.86, 0.54, 1.0, 0.86]; [0.21, 0.19, 0.33, 0.4]), 2 potted plants (boxes [x1, y1, x2, y2], normalised: [0.87, 0.34, 1.0, 0.57]; [0.75, 0.25, 0.87, 0.41]), 2 vases (boxes [x1, y1, x2, y2], normalised: [0.92, 0.49, 0.99, 0.57]; [0.79, 0.35, 0.83, 0.41]), 1 dining table (boxes [x1, y1, x2, y2], normalised: [0.21, 0.38, 0.6, 0.92])."}}
+{"qid": "cvb_00834", "results": {"detector": "The object detector found 1 broccoli (boxes [x1, y1, x2, y2], normalised: [0.46, 0.0, 1.0, 0.5])."}}
+{"qid": "cvb_00841", "results": {"detector": "The object detector found 5 persons (boxes [x1, y1, x2, y2], normalised: [0.29, 0.13, 0.45, 0.87]; [0.48, 0.28, 0.53, 0.42]; [0.54, 0.32, 0.6, 0.53]; [0.21, 0.35, 0.28, 0.53]; [0.88, 0.43, 0.94, 0.52]), 1 sports ball (boxes [x1, y1, x2, y2], normalised: [0.24, 0.77, 0.31, 0.89]), 1 frisbee (boxes [x1, y1, x2, y2], normalised: [0.07, 0.57, 0.1, 0.61]), 1 bench (boxes [x1, y1, x2, y2], normalised: [0.18, 0.15, 0.63, 0.52])."}}
+{"qid": "cvb_00845", "results": {"detector": "The object detector found 4 persons (boxes [x1, y1, x2, y2], normalised: [0.75, 0.48, 0.85, 0.76]; [0.52, 0.5, 0.61, 0.87]; [0.44, 0.49, 0.54, 0.84]; [0.32, 0.65, 0.4, 0.82]), 2 cars (boxes [x1, y1, x2, y2], normalised: [0.94, 0.45, 1.0, 0.51]; [0.9, 0.45, 0.95, 0.5])."}}
+{"qid": "cvb_00850", "results": {"detector": "The object detector found 8 zebras (boxes [x1, y1, x2, y2], normalised: [0.88, 0.66, 0.99, 0.78]; [0.38, 0.71, 0.5, 0.83]; [0.62, 0.68, 0.75, 0.8]; [0.26, 0.73, 0.38, 0.85]; [0.0, 0.81, 0.1, 0.94]; [0.17, 0.73, 0.27, 0.86]; [0.0, 0.76, 0.09, 0.82]; [0.04, 0.8, 0.22, 0.94])."}}
+{"qid": "cvb_00853", "results": {"detector": "The object detector found 8 umbrellas (boxes [x1, y1, x2, y2], normalised: [0.1, 0.33, 0.29, 0.6]; [0.73, 0.34, 0.95, 0.59]; [0.21, 0.33, 0.54, 0.61]; [0.52, 0.33, 0.82, 0.7]; [0.23, 0.33, 0.54, 0.46]; [0.73, 0.34, 0.95, 0.45]; [0.1, 0.33, 0.29, 0.44]; [0.52, 0.34, 0.81, 0.43]), 5 chairs (boxes [x1, y1, x2, y2], normalised: [0.79, 0.48, 0.96, 0.65]; [0.23, 0.52, 0.37, 0.62]; [0.53, 0.55, 0.59, 0.72]; [0.67, 0.52, 0.83, 0.65]; [0.36, 0.49, 0.44, 0.7]), 3 persons (boxes [x1, y1, x2, y2], normalised: [0.42, 0.51, 0.52, 0.73]; [0.47, 0.49, 0.56, 0.73]; [0.3, 0.5, 0.36, 0.56]), 1 bird (boxes [x1, y1, x2, y2], normalised: [0.01, 0.75, 0.07, 0.8])."}}
+{"qid": "cvb_00856", "results": {"detector": "The object detector found 2 persons (boxes [x1, y1, x2, y2], normalised: [0.35, 0.09, 1.0, 0.99]; [0.36, 0.24, 0.7, 0.99]), 1 cake (boxes [x1, y1, x2, y2], normalised: [0.13, 0.75, 0.35, 0.98]), 1 tie (boxes [x1, y1, x2, y2], normalised: [0.64, 0.35, 0.69, 0.51]), 1 knife (boxes [x1, y1, x2, y2], normalised: [0.25, 0.72, 0.37, 0.77])."}}
+{"qid": "cvb_00859", "results": {"detector": "The object detector found 2 persons (boxes [x1, y1, x2, y2], normalised: [0.4, 0.76, 0.53, 0.92]; [0.54, 0.83, 0.61, 0.92]), 2 kites (boxes [x1, y1, x2, y2], normalised: [0.77, 0.05, 0.88, 0.23]; [0.79, 0.05, 0.88, 0.11]), 1 car (boxes [x1, y1, x2, y2], normalised: [0.8, 0.77, 0.91, 0.78])."}}
+{"qid": "cvb_00861", "results": {"detector": "The object detector found 5 sheeps (boxes [x1, y1, x2, y2], normalised: [0.26, 0.37, 0.62, 0.97]; [0.19, 0.14, 0.77, 0.38]; [0.14, 0.26, 0.77, 0.73]; [0.95, 0.22, 1.0, 0.51]; [0.25, 0.09, 0.53, 0.24])."}}
+{"qid": "cvb_00863", "results": {"detector": "The object detector found 1 bird (boxes [x1, y1, x2, y2], normalised: [0.23, 0.01, 0.67, 0.95])."}}
+{"qid": "cvb_00866", "results": {"detector": "The object detector found 2 persons (boxes [x1, y1, x2, y2], normalised: [0.23, 0.04, 0.44, 0.39]; [0.92, 0.51, 1.0, 0.75]), 2 skiss (boxes [x1, y1, x2, y2], normalised: [0.2, 0.28, 0.52, 0.5]; [0.87, 0.73, 1.0, 0.76])."}}
+{"qid": "cvb_00870", "results": {"detector": "The object detector found 1 horse (boxes [x1, y1, x2, y2], normalised: [0.16, 0.46, 0.36, 0.79])."}}
+{"qid": "cvb_00874", "results": {"detector": "The object detector found 3 persons (boxes [x1, y1, x2, y2], normalised: [0.21, 0.19, 0.32, 0.63]; [0.54, 0.3, 0.68, 0.8]; [0.51, 0.29, 0.61, 0.71]), 1 sports ball (boxes [x1, y1, x2, y2], normalised: [0.73, 0.7, 0.79, 0.81])."}}
+{"qid": "cvb_00875", "results": {"detector": "The object detector found 11 persons (boxes [x1, y1, x2, y2], normalised: [0.58, 0.51, 0.7, 1.0]; [0.7, 0.5, 0.84, 1.0]; [0.31, 0.49, 0.45, 1.0]; [0.44, 0.49, 0.58, 1.0]; [0.19, 0.49, 0.32, 0.99]; [0.7, 0.34, 0.82, 0.61]; [0.58, 0.35, 0.72, 0.66]; [0.46, 0.3, 0.59, 0.65]; [0.13, 0.34, 0.27, 0.96]; [0.26, 0.34, 0.37, 0.94]; [0.36, 0.33, 0.47, 0.66]), 3 tennis rackets (boxes [x1, y1, x2, y2], normalised: [0.39, 0.47, 0.47, 0.57]; [0.29, 0.45, 0.36, 0.61]; [0.52, 0.46, 0.58, 0.6])."}}
+{"qid": "cvb_00889", "results": {"detector": "The object detector found 3 bottles (boxes [x1, y1, x2, y2], normalised: [0.78, 0.64, 0.83, 0.81]; [0.46, 0.62, 0.54, 0.81]; [0.75, 0.62, 0.8, 0.79]), 2 bowls (boxes [x1, y1, x2, y2], normalised: [0.16, 0.14, 0.23, 0.18]; [0.43, 0.17, 0.48, 0.2]), 1 refrigerator (boxes [x1, y1, x2, y2], normalised: [0.0, 0.35, 0.16, 0.78])."}}
+{"qid": "cvb_00896", "results": {"detector": "The object detector found 1 person (boxes [x1, y1, x2, y2], normalised: [0.0, 0.23, 0.37, 0.87]), 1 oven (boxes [x1, y1, x2, y2], normalised: [0.28, 0.3, 1.0, 0.97]), 1 bottle (boxes [x1, y1, x2, y2], normalised: [0.94, 0.44, 1.0, 0.58])."}}
+{"qid": "cvb_00923", "results": {"detector": "The object detector found 2 persons (boxes [x1, y1, x2, y2], normalised: [0.4, 0.49, 0.49, 0.82]; [0.19, 0.58, 0.25, 0.73]), 1 train (boxes [x1, y1, x2, y2], normalised: [0.53, 0.47, 1.0, 0.7]), 1 skateboard (boxes [x1, y1, x2, y2], normalised: [0.38, 0.79, 0.48, 0.84])."}}
+{"qid": "cvb_00930", "results": {"detector": "The object detector found 6 umbrellas (boxes [x1, y1, x2, y2], normalised: [0.16, 0.8, 0.63, 1.0]; [0.4, 0.52, 0.86, 0.75]; [0.0, 0.27, 0.54, 0.63]; [0.54, 0.71, 1.0, 0.99]; [0.21, 0.0, 0.89, 0.42]; [0.06, 0.61, 0.52, 0.87])."}}
+{"qid": "cvb_00945", "results": {"detector": "The object detector found 4 vases (boxes [x1, y1, x2, y2], normalised: [0.39, 0.1, 0.62, 0.85]; [0.18, 0.32, 0.52, 0.95]; [0.05, 0.1, 0.27, 0.85]; [0.65, 0.31, 0.96, 0.87])."}}
+{"qid": "cvb_00946", "results": {"detector": "The object detector found 4 teddy bears (boxes [x1, y1, x2, y2], normalised: [0.27, 0.1, 0.9, 0.76]; [0.0, 0.26, 0.32, 0.7]; [0.27, 0.0, 0.55, 0.14]; [0.0, 0.0, 0.34, 0.28])."}}
+{"qid": "cvb_00950", "results": {"detector": "The object detector found 1 person (boxes [x1, y1, x2, y2], normalised: [0.01, 0.0, 0.99, 0.98]), 1 tie (boxes [x1, y1, x2, y2], normalised: [0.2, 0.01, 0.51, 0.98])."}}
+{"qid": "cvb_00955", "results": {"detector": "The object detector found 5 suitcases (boxes [x1, y1, x2, y2], normalised: [0.15, 0.69, 0.6, 0.88]; [0.13, 0.34, 0.5, 0.5]; [0.46, 0.32, 0.95, 0.67]; [0.16, 0.46, 0.58, 0.64]; [0.19, 0.58, 0.58, 0.75]), 3 persons (boxes [x1, y1, x2, y2], normalised: [0.23, 0.0, 0.45, 0.27]; [0.52, 0.0, 1.0, 1.0]; [0.02, 0.0, 0.28, 0.29])."}}
+{"qid": "cvb_00959", "results": {"detector": "The object detector found 1 person (boxes [x1, y1, x2, y2], normalised: [0.7, 0.32, 0.84, 0.61]), 1 truck (boxes [x1, y1, x2, y2], normalised: [0.0, 0.01, 0.98, 1.0])."}}
+{"qid": "cvb_00966", "results": {"detector": "The object detector found 1 laptop (boxes [x1, y1, x2, y2], normalised: [0.2, 0.09, 0.94, 0.85]), 1 dining table (boxes [x1, y1, x2, y2], normalised: [0.0, 0.01, 0.95, 0.99])."}}
+{"qid": "cvb_00968", "results": {"detector": "The object detector found 5 giraffes (boxes [x1, y1, x2, y2], normalised: [0.0, 0.72, 0.29, 0.99]; [0.14, 0.64, 0.55, 1.0]; [0.58, 0.11, 0.99, 0.67]; [0.24, 0.43, 0.66, 0.98]; [0.36, 0.08, 0.84, 0.73])."}}
+{"qid": "cvb_00979", "results": {"detector": "The object detector found 4 persons (boxes [x1, y1, x2, y2], normalised: [0.22, 0.13, 0.8, 0.86]; [0.76, 0.0, 0.91, 0.17]; [0.87, 0.0, 1.0, 0.16]; [0.18, 0.0, 0.37, 0.23]), 1 baseball glove (boxes [x1, y1, x2, y2], normalised: [0.58, 0.29, 0.65, 0.41])."}}
+{"qid": "cvb_00984", "results": {"detector": "The object detector found 1 horse (boxes [x1, y1, x2, y2], normalised: [0.2, 0.57, 0.54, 0.9])."}}
+{"qid": "cvb_00991", "results": {"detector": "The object detector found 2 cups (boxes [x1, y1, x2, y2], normalised: [0.47, 0.49, 0.92, 0.99]; [0.0, 0.11, 0.39, 0.86]), 2 vases (boxes [x1, y1, x2, y2], normalised: [0.0, 0.1, 0.39, 0.86]; [0.38, 0.0, 0.9, 0.59])."}}
+{"qid": "cvb_01006", "results": {"detector": "The object detector found 2 elephants (boxes [x1, y1, x2, y2], normalised: [0.01, 0.09, 1.0, 1.0]; [0.0, 0.57, 0.37, 1.0]), 2 persons (boxes [x1, y1, x2, y2], normalised: [0.82, 0.12, 1.0, 0.46]; [0.0, 0.48, 0.21, 0.73])."}}
+{"qid": "cvb_01013", "results": {"detector": "The object detector found 1 broccoli (boxes [x1, y1, x2, y2], normalised: [0.52, 0.05, 0.84, 0.59]), 1 fork (boxes [x1, y1, x2, y2], normalised: [0.16, 0.52, 1.0, 0.97])."}}
+{"qid": "cvb_01015", "results": {"detector": "The object detector found 4 persons (boxes [x1, y1, x2, y2], normalised: [0.0, 0.15, 0.27, 0.99]; [0.71, 0.12, 0.96, 0.99]; [0.26, 0.1, 0.5, 0.99]; [0.5, 0.09, 0.73, 0.99]), 3 ties (boxes [x1, y1, x2, y2], normalised: [0.39, 0.27, 0.41, 0.34]; [0.79, 0.27, 0.81, 0.32]; [0.14, 0.34, 0.17, 0.52])."}}
+{"qid": "cvb_01016", "results": {"detector": "The object detector found 1 parking meter (boxes [x1, y1, x2, y2], normalised: [0.68, 0.42, 0.98, 0.95]), 1 bicycle (boxes [x1, y1, x2, y2], normalised: [0.01, 0.39, 0.12, 0.7])."}}
+{"qid": "cvb_01017", "results": {"detector": "The object detector found 2 bottles (boxes [x1, y1, x2, y2], normalised: [0.38, 0.11, 0.46, 0.24]; [0.93, 0.09, 1.0, 0.26]), 1 person (boxes [x1, y1, x2, y2], normalised: [0.0, 0.27, 0.25, 0.68]), 1 oven (boxes [x1, y1, x2, y2], normalised: [0.09, 0.54, 0.99, 1.0]), 1 refrigerator (boxes [x1, y1, x2, y2], normalised: [0.0, 0.0, 0.37, 0.44]), 1 spoon (boxes [x1, y1, x2, y2], normalised: [0.66, 0.36, 0.72, 0.45])."}}
+{"qid": "cvb_01018", "results": {"grounder": "The grounding expert found a cups with score 0.36. "}}
+{"qid": "cvb_01021", "results": {"detector": "The object detector found 1 cat (boxes [x1, y1, x2, y2], normalised: [0.0, 0.36, 1.0, 1.0])."}}
+{"qid": "cvb_01031", "results": {"detector": "The object detector found 2 persons (boxes [x1, y1, x2, y2], normalised: [0.1, 0.0, 0.84, 0.99]; [0.91, 0.15, 1.0, 0.26])."}}
+{"qid": "cvb_01042", "results": {"detector": "The object detector found 1 scissors (boxes [x1, y1, x2, y2], normalised: [0.21, 0.49, 1.0, 0.76]), 1 person (boxes [x1, y1, x2, y2], normalised: [0.0, 0.25, 0.97, 1.0])."}}
+{"qid": "cvb_01046", "results": {"detector": "The object detector found 3 persons (boxes [x1, y1, x2, y2], normalised: [0.34, 0.46, 0.38, 0.53]; [0.6, 0.35, 0.7, 0.53]; [0.39, 0.45, 0.42, 0.51]), 1 bus (boxes [x1, y1, x2, y2], normalised: [0.09, 0.15, 0.92, 0.81])."}}
+{"qid": "cvb_01057", "results": {"detector": "The object detector found 2 bowls (boxes [x1, y1, x2, y2], normalised: [0.39, 0.12, 0.99, 0.98]; [0.01, 0.01, 0.57, 0.59]), 1 hot dog (boxes [x1, y1, x2, y2], normalised: [0.46, 0.26, 0.7, 0.57]), 1 spoon (boxes [x1, y1, x2, y2], normalised: [0.33, 0.44, 0.97, 0.91]), 1 dining table (boxes [x1, y1, x2, y2], normalised: [0.0, 0.02, 0.99, 0.9]), 1 cake (boxes [x1, y1, x2, y2], normalised: [0.03, 0.03, 0.51, 0.45])."}}
+{"qid": "cvb_01059", "results": {"detector": "The object detector found 3 persons (boxes [x1, y1, x2, y2], normalised: [0.13, 0.25, 0.41, 0.98]; [0.46, 0.36, 0.61, 0.97]; [0.48, 0.36, 0.61, 0.61]), 1 bowl (boxes [x1, y1, x2, y2], normalised: [0.55, 0.56, 0.62, 0.61])."}}
+{"qid": "cvb_01063", "results": {"detector": "The object detector found 6 sheeps (boxes [x1, y1, x2, y2], normalised: [0.54, 0.67, 0.8, 0.8]; [0.54, 0.55, 0.63, 0.65]; [0.23, 0.38, 0.35, 0.43]; [0.61, 0.39, 0.71, 0.45]; [0.88, 0.31, 0.93, 0.34]; [0.82, 0.3, 0.87, 0.33])."}}
+{"qid": "cvb_01067", "results": {"detector": "The object detector found 4 cups (boxes [x1, y1, x2, y2], normalised: [0.6, 0.29, 0.71, 0.39]; [0.69, 0.56, 0.84, 0.67]; [0.28, 0.32, 0.43, 0.42]; [0.84, 0.52, 0.98, 0.6]), 3 spoons (boxes [x1, y1, x2, y2], normalised: [0.59, 0.59, 0.66, 0.79]; [0.64, 0.56, 0.71, 0.78]; [0.59, 0.59, 0.65, 0.65]), 2 persons (boxes [x1, y1, x2, y2], normalised: [0.12, 0.0, 0.72, 0.27]; [0.0, 0.0, 0.19, 0.24]), 1 cell phone (boxes [x1, y1, x2, y2], normalised: [0.05, 0.29, 0.17, 0.39]), 1 dining table (boxes [x1, y1, x2, y2], normalised: [0.0, 0.22, 1.0, 0.99]), 1 bowl (boxes [x1, y1, x2, y2], normalised: [0.87, 0.36, 1.0, 0.48]), 1 fork (boxes [x1, y1, x2, y2], normalised: [0.59, 0.58, 0.8, 0.77])."}}
+{"qid": "cvb_01068", "results": {"detector": "The object detector found 7 persons (boxes [x1, y1, x2, y2], normalised: [0.54, 0.11, 1.0, 0.99]; [0.0, 0.0, 0.54, 0.99]; [0.43, 0.36, 0.54, 0.52]; [0.6, 0.36, 0.72, 0.53]; [0.37, 0.39, 0.43, 0.47]; [0.05, 0.19, 0.14, 0.24]; [0.39, 0.41, 0.43, 0.47]), 2 chairs (boxes [x1, y1, x2, y2], normalised: [0.0, 0.47, 0.19, 0.99]; [0.88, 0.56, 1.0, 0.99]), 2 wine glasss (boxes [x1, y1, x2, y2], normalised: [0.48, 0.44, 0.5, 0.52]; [0.51, 0.48, 0.55, 0.57]), 1 cell phone (boxes [x1, y1, x2, y2], normalised: [0.18, 0.73, 0.24, 0.76]), 1 tie (boxes [x1, y1, x2, y2], normalised: [0.23, 0.31, 0.29, 0.68]), 1 dining table (boxes [x1, y1, x2, y2], normalised: [0.39, 0.51, 0.74, 0.72]), 1 cup (boxes [x1, y1, x2, y2], normalised: [0.52, 0.54, 0.57, 0.59])."}}
+{"qid": "cvb_01069", "results": {"detector": "The object detector found 2 microwaves (boxes [x1, y1, x2, y2], normalised: [0.0, 0.46, 0.12, 0.65]; [0.0, 0.67, 0.12, 0.76]), 2 bottles (boxes [x1, y1, x2, y2], normalised: [0.66, 0.68, 0.68, 0.77]; [0.85, 0.7, 0.88, 0.76]), 1 person (boxes [x1, y1, x2, y2], normalised: [0.18, 0.21, 0.49, 1.0]), 1 sink (boxes [x1, y1, x2, y2], normalised: [0.66, 0.75, 0.96, 0.82]), 1 chair (boxes [x1, y1, x2, y2], normalised: [0.48, 0.87, 0.63, 1.0]), 1 bowl (boxes [x1, y1, x2, y2], normalised: [0.38, 0.66, 0.46, 0.75])."}}
+{"qid": "cvb_01072", "results": {"detector": "The object detector found 2 vases (boxes [x1, y1, x2, y2], normalised: [0.08, 0.64, 0.12, 0.68]; [0.0, 0.62, 0.04, 0.67])."}}
+{"qid": "cvb_01075", "results": {"detector": "The object detector found 1 bus (boxes [x1, y1, x2, y2], normalised: [0.0, 0.27, 0.94, 0.97])."}}
+{"qid": "cvb_01076", "results": {"detector": "The object detector found 10 cars (boxes [x1, y1, x2, y2], normalised: [0.67, 0.79, 0.99, 0.98]; [0.28, 0.83, 0.69, 0.98]; [0.09, 0.75, 0.25, 0.84]; [0.79, 0.74, 0.97, 0.81]; [0.01, 0.78, 0.06, 0.84]; [0.2, 0.72, 0.24, 0.75]; [0.6, 0.74, 0.76, 0.81]; [0.72, 0.73, 0.81, 0.77]; [0.47, 0.74, 0.65, 0.82]; [0.91, 0.72, 0.98, 0.74]), 1 truck (boxes [x1, y1, x2, y2], normalised: [0.25, 0.7, 0.64, 0.84])."}}
+{"qid": "cvb_01077", "results": {"detector": "The object detector found 1 train (boxes [x1, y1, x2, y2], normalised: [0.0, 0.25, 0.81, 0.61]), 1 person (boxes [x1, y1, x2, y2], normalised: [0.67, 0.31, 0.69, 0.38])."}}
+{"qid": "cvb_01083", "results": {"spatial": "1. The car is located behind the person, as indicated by the red box."}}
+{"qid": "cvb_01084", "results": {"spatial": "1. The person (annotated by the red box) is located below the bus."}}
+{"qid": "cvb_01087", "results": {"spatial": "1. The pizza is located below the cell phone."}}
+{"qid": "cvb_01095", "results": {"spatial": "1. The person is located on the left side of the sports ball."}}
+{"qid": "cvb_01097", "results": {"spatial": "1. The person in the red box is standing in front of the couch, while the cell phone is on the couch."}}
+{"qid": "cvb_01098", "results": {"spatial": "1. The chair is located above the cake."}}
+{"qid": "cvb_01100", "results": {"spatial": "1. The person (annotated by the red box) is standing next to the truck."}}
+{"qid": "cvb_01101", "results": {"spatial": "1. The tennis racket is located to the left of the sports ball."}}
+{"qid": "cvb_01103", "results": {"spatial": "1. The person is located above the surfboard."}}
+{"qid": "cvb_01104", "results": {"spatial": "0.5, 0.28, 0.6, 0.36"}}
+{"qid": "cvb_01105", "results": {"spatial": "1. The scissors are located above the banana."}}
+{"qid": "cvb_01106", "results": {"spatial": "0"}}
+{"qid": "cvb_01112", "results": {"spatial": "1. The car is located behind the dog."}}
+{"qid": "cvb_01113", "results": {"spatial": "1. The vase is located above the couch."}}
+{"qid": "cvb_01116", "results": {"spatial": "1. The dining table (annotated by the red box) is located below the hot dog."}}
+{"qid": "cvb_01118", "results": {"spatial": "1. The person is holding a sign and walking towards the bus, while the suitcase is located near the bus."}}
+{"qid": "cvb_01128", "results": {"spatial": "1. The handbag is located to the right of the person."}}
+{"qid": "cvb_01133", "results": {"spatial": "1. The person is standing in front of the snowboard."}}
+{"qid": "cvb_01134", "results": {"spatial": "0"}}
+{"qid": "cvb_01137", "results": {"spatial": "1. The motorcycle is located above the chair."}}
+{"qid": "cvb_01139", "results": {"spatial": "1. B"}}
+{"qid": "cvb_01144", "results": {"spatial": "1. The person (annotated by the red box) is located above the cup."}}
+{"qid": "cvb_01146", "results": {"spatial": "1. The person is located to the left of the umbrella."}}
+{"qid": "cvb_01148", "results": {"spatial": "1. The pizza is located below the fork."}}
+{"qid": "cvb_01150", "results": {"spatial": "0"}}
+{"qid": "cvb_01152", "results": {"spatial": "1. The person is standing on the snowy hill, and the skis are located below them."}}
+{"qid": "cvb_01156", "results": {"spatial": "1. The person (annotated by the red box) is located to the left of the sports ball."}}
+{"qid": "cvb_01162", "results": {"spatial": "1. The person is standing on the side of the train, as indicated by the red box."}}
+{"qid": "cvb_01165", "results": {"spatial": "1. The person (annotated by the red box) is located to the left of the chair."}}
+{"qid": "cvb_01174", "results": {"spatial": "1. Above: The giraffe is standing above the person, as indicated by the red box."}}
+{"qid": "cvb_01175", "results": {"spatial": "1. The handbag is located to the left of the backpack."}}
+{"qid": "cvb_01177", "results": {"spatial": "1. The car (annotated by the red box) is located above the bicycle."}}
+{"qid": "cvb_01180", "results": {"spatial": "1. B"}}
+{"qid": "cvb_01187", "results": {"spatial": "1. The sports ball is located below the tennis racket."}}
+{"qid": "cvb_01188", "results": {"spatial": "1. The motorcycle is located on the left side of the car."}}
+{"qid": "cvb_01190", "results": {"spatial": "1. The potted plant is located above the TV."}}
+{"qid": "cvb_01192", "results": {"spatial": "1. The person is located to the left of the tie."}}
+{"qid": "cvb_01193", "results": {"spatial": "1. The carrot is located to the right of the knife."}}
+{"qid": "cvb_01197", "results": {"spatial": "1. The bicycle is located on the left side of the image, while the umbrella is on the right side."}}
+{"qid": "cvb_01199", "results": {"spatial": "1. The potted plant is located above the dining table."}}
+{"qid": "cvb_01200", "results": {"spatial": "1. The person is located below the cell phone."}}
+{"qid": "cvb_01201", "results": {"spatial": "1. The chair is located above the baseball glove."}}
+{"qid": "cvb_01202", "results": {"spatial": "1. The vase is located on a table, and the chair is positioned next to the table."}}
+{"qid": "cvb_01207", "results": {"spatial": "1. The surfboard is located below the person."}}
+{"qid": "cvb_01208", "results": {"spatial": "1. The person is standing near the dining table."}}
+{"qid": "cvb_01213", "results": {"spatial": "1. The person is located to the right of the backpack."}}
+{"qid": "cvb_01216", "results": {"spatial": "1. The truck is located behind the person."}}
+{"qid": "cvb_01219", "results": {"spatial": "1. The person (annotated by the red box) is located below the tennis racket."}}
+{"qid": "cvb_01221", "results": {"spatial": "1. The dining table is located to the left of the person."}}
+{"qid": "cvb_01227", "results": {"spatial": "1. The bowl is located above the fork."}}
+{"qid": "cvb_01228", "results": {"spatial": "1. The dining table (annotated by the red box) is located on the left side of the bench."}}
+{"qid": "cvb_01229", "results": {"spatial": "1. The person (annotated by the red box) is located above the baseball glove."}}
+{"qid": "cvb_01230", "results": {"spatial": "138"}}
+{"qid": "cvb_01231", "results": {"spatial": "1. The truck is located above the bird."}}
+{"qid": "cvb_01232", "results": {"spatial": "1. The person (annotated by the red box) is located above the skis."}}
+{"qid": "cvb_01237", "results": {"spatial": "1. The person (annotated by the red box) is located to the left of the handbag."}}
+{"qid": "cvb_01240", "results": {"spatial": "1. The person is sitting at a table with a laptop and a cell phone."}}
+{"qid": "cvb_01243", "results": {"spatial": "1. B"}}
+{"qid": "cvb_01247", "results": {"spatial": "1. The chair is located to the left of the fire hydrant."}}
+{"qid": "cvb_01250", "results": {"spatial": "1. The apple is located above the dog."}}
+{"qid": "cvb_01252", "results": {"spatial": "1. The cup is located to the left of the bottle."}}
+{"qid": "cvb_01256", "results": {"spatial": "1. The tennis racket is located above the sports ball."}}
+{"qid": "cvb_01257", "results": {"spatial": "1. The handbag is located to the left of the bicycle."}}
+{"qid": "cvb_01266", "results": {"spatial": "1. The person (annotated by the red box) is located on the left of the bottle."}}
+{"qid": "cvb_01267", "results": {"spatial": "1. The traffic light is located on the left side of the fire hydrant."}}
+{"qid": "cvb_01273", "results": {"spatial": "1. The bottle (annotated by the red box) is located to the left of the fork."}}
+{"qid": "cvb_01276", "results": {"spatial": "1. The bear is located on the left side of the image, while the bird is on the right side."}}
+{"qid": "cvb_01277", "results": {"spatial": "1. The handbag is located below the clock."}}
+{"qid": "cvb_01284", "results": {"spatial": "1. The bottle is located to the left of the wine glass."}}
+{"qid": "cvb_01297", "results": {"spatial": "1. The truck is parked in a parking lot, and the person is standing near the truck."}}
+{"qid": "cvb_01299", "results": {"spatial": "1. The bus is located on the right side of the image, while the suitcase is on the left side."}}
+{"qid": "cvb_01300", "results": {"spatial": "1. The person is located on the left side of the bed."}}
+{"qid": "cvb_01305", "results": {"spatial": "1. The person on the horse is located above the car."}}
+{"qid": "cvb_01307", "results": {"spatial": "1. The potted plant is located above the book."}}
+{"qid": "cvb_01312", "results": {"spatial": "1. The traffic light is located above the parking meter."}}
+{"qid": "cvb_01313", "results": {"spatial": "1. The knife is located on the left side of the cake."}}
+{"qid": "cvb_01317", "results": {"spatial": "1. The bus is located on the right side of the book."}}
+{"qid": "cvb_01324", "results": {"spatial": "1. The sports ball is located above the baseball bat."}}
+{"qid": "cvb_01329", "results": {"spatial": "1. The person (annotated by the red box) is located above the suitcase."}}
+{"qid": "cvb_01332", "results": {"spatial": "1. The person is holding a hair dryer in the bathroom, with the toilet in the background."}}
+{"qid": "cvb_01334", "results": {"spatial": "1. The couch is located to the left of the potted plant."}}
+{"qid": "cvb_01336", "results": {"spatial": "1. The pizza is located below the fork."}}
+{"qid": "cvb_01337", "results": {"spatial": "1. The bowl is located above the sink."}}
+{"qid": "cvb_01338", "results": {"spatial": "1. The umbrella is located to the left of the chair."}}
+{"qid": "cvb_01344", "results": {"spatial": "1. The person is located to the left of the backpack."}}
+{"qid": "cvb_01346", "results": {"spatial": "1. The mouse (annotated by the red box) is located to the left of the potted plant."}}
+{"qid": "cvb_01356", "results": {"spatial": "1. The car (annotated by the red box) is located behind the snowboard."}}
+{"qid": "cvb_01359", "results": {"spatial": "1. The banana is located to the left of the orange in the image."}}
+{"qid": "cvb_01360", "results": {"spatial": "1. The donut is located below the car in the image."}}
+{"qid": "cvb_01364", "results": {"spatial": "1. The bird is located above the boat."}}
+{"qid": "cvb_01385", "results": {"spatial": "1. The book is located on the left side of the potted plant."}}
+{"qid": "cvb_01386", "results": {"spatial": "1. The giraffe is located above the cow."}}
+{"qid": "cvb_01391", "results": {"spatial": "1. The sink is located to the left of the TV."}}
+{"qid": "cvb_01393", "results": {"spatial": "1. The clock is located to the left of the spoon."}}
+{"qid": "cvb_01395", "results": {"spatial": "1. The bottle is located above the toilet."}}
+{"qid": "cvb_01396", "results": {"spatial": "1. The orange is located below the knife."}}
+{"qid": "cvb_01397", "results": {"spatial": "1. The person is located on the left side of the tennis racket."}}
+{"qid": "cvb_01405", "results": {"spatial": "1. The traffic light is located on the left side of the bicycle."}}
+{"qid": "cvb_01409", "results": {"spatial": "1. The bottle is located on the counter, to the left of the vase."}}
+{"qid": "cvb_01411", "results": {"spatial": "1. The person is sitting on a bench, and the bird is in the background."}}
+{"qid": "cvb_01415", "results": {"spatial": "1. The person (annotated by the red box) is standing next to the truck."}}
+{"qid": "cvb_01424", "results": {"spatial": "0.16, 0.46, 0.31, 0.58]"}}
+{"qid": "cvb_01431", "results": {"spatial": "1. The person is located on the left side of the cell phone."}}
+{"qid": "cvb_01432", "results": {"spatial": "1. The chair is located to the left of the dining table."}}
+{"qid": "cvb_01434", "results": {"spatial": "1. The person is above the dining table."}}
+{"qid": "cvb_01450", "results": {"spatial": "1. A"}}
+{"qid": "cvb_01458", "results": {"spatial": "1. A shelf is a long, narrow storage unit that is typically mounted on a wall. It is designed to hold and display books, decorative items, or other small objects. In the image, there are several shelves that are filled with books, indicating that they are used for storage and display purposes.\n\n2. A table is a flat, elevated surface that is typically used for placing objects, such as books, food, or drinks. In the image, there is a table that is placed in the room, which is surrounded by chairs. This table could be used for various purposes, such as dining, working, or socializing.\n\nBased on the image details, it is not possible to definitively determine which object is closer to the camera taking the photo. The shelves and the table are both part of the room's interior design, and their relative positions could vary depending on the angle and perspective of the photo."}}
+{"qid": "cvb_01459", "results": {"spatial": "1. The chair is closer to the camera taking this photo."}}
+{"qid": "cvb_01469", "results": {"spatial": "1. The table is closer to the camera taking this photo."}}
+{"qid": "cvb_01487", "results": {"spatial": "2"}}
+{"qid": "cvb_01489", "results": {"spatial": "1. The floor mat is closer to the camera than the chair."}}
+{"qid": "cvb_01490", "results": {"spatial": "1. A) door (B) lamp"}}
+{"qid": "cvb_01494", "results": {"spatial": "1. A lamp is closer to the camera taking this photo, as indicated by the red box."}}
+{"qid": "cvb_01497", "results": {"spatial": "1. The bookcase is closer to the camera, as it is highlighted by a red box."}}
+{"qid": "cvb_01499", "results": {"spatial": "1. The bookcase is closer to the camera taking this photo."}}
+{"qid": "cvb_01505", "results": {"spatial": "1. The refrigerator is closer to the camera taking this photo."}}
+{"qid": "cvb_01509", "results": {"spatial": "1. The bookcase is closer to the camera taking this photo."}}
+{"qid": "cvb_01511", "results": {"spatial": "1. A lamp is closer to the camera taking this photo, as indicated by the red box."}}
+{"qid": "cvb_01514", "results": {"spatial": "1. The lamp is closer to the camera taking this photo."}}
+{"qid": "cvb_01520", "results": {"spatial": "1. The pillow is closer to the camera taking this photo."}}
+{"qid": "cvb_01532", "results": {"spatial": "1. The lamp is closer to the camera taking the photo."}}
+{"qid": "cvb_01536", "results": {"spatial": "1. The bookcase is closer to the camera taking the photo, as indicated by the red box."}}
+{"qid": "cvb_01540", "results": {"spatial": "1. The bookcase is closer to the camera taking this photo, as indicated by the red box."}}
+{"qid": "cvb_01550", "results": {"spatial": "1. The books are closer to the camera than the chair."}}
+{"qid": "cvb_01555", "results": {"spatial": "1. A) blinds: The blinds are closer to the camera, as they are the objects that are being highlighted by the red box."}}
+{"qid": "cvb_01556", "results": {"spatial": "1. The door is closer to the camera taking this photo."}}
+{"qid": "cvb_01561", "results": {"spatial": "1. The door is closer to the camera taking this photo."}}
+{"qid": "cvb_01573", "results": {"spatial": "1. The pillow is closer to the camera taking this photo, as indicated by the red box."}}
+{"qid": "cvb_01577", "results": {"spatial": "1. The door is closer to the camera taking this photo, as indicated by the red box."}}
+{"qid": "cvb_01578", "results": {"spatial": "1. A lamp is closer to the camera taking this photo, as indicated by the red box."}}
+{"qid": "cvb_01586", "results": {"spatial": "1. The table is closer to the camera taking this photo, as indicated by the red box."}}
+{"qid": "cvb_01587", "results": {"spatial": "1. The table is closer to the camera taking this photo."}}
+{"qid": "cvb_01588", "results": {"spatial": "1. The door is closer to the camera taking this photo."}}
+{"qid": "cvb_01594", "results": {"spatial": "Based on the image, the door is closer to the camera than the shelves. The red box highlights the door, while the blue box highlights the shelves. The door is located on the left side of the image, while the shelves are on the right side. The door is also larger than the shelves, which further supports the idea that it is closer to the camera."}}
+{"qid": "cvb_01595", "results": {"spatial": "1. The table is closer to the camera taking this photo, as indicated by the red box."}}
+{"qid": "cvb_01602", "results": {"spatial": "1. The refrigerator is closer to the camera than the lamp."}}
+{"qid": "cvb_01615", "results": {"spatial": "1. The bookcase is closer to the camera taking this photo."}}
+{"qid": "cvb_01618", "results": {"spatial": "1. The table is closer to the camera taking this photo."}}
+{"qid": "cvb_01622", "results": {"spatial": "1. A lamp is closer to the camera taking this photo, as indicated by the red box."}}
+{"qid": "cvb_01632", "results": {"spatial": "1. The bookcase is closer to the camera taking this photo, as indicated by the red box."}}
+{"qid": "cvb_01645", "results": {"spatial": "1. The door is closer to the camera taking this photo."}}
+{"qid": "cvb_01650", "results": {"spatial": "1. The bin is closer to the camera, as indicated by the red box."}}
+{"qid": "cvb_01654", "results": {"spatial": "1. The television is closer to the camera taking the photo, as indicated by the red box."}}
+{"qid": "cvb_01656", "results": {"spatial": "1. The sofa is closer to the camera taking the photo, as indicated by the red box."}}
+{"qid": "cvb_01677", "results": {"spatial": "1. The bookcase is closer to the camera taking this photo."}}
+{"qid": "cvb_01678", "results": {"spatial": "1. A"}}
+{"qid": "cvb_01681", "results": {"spatial": "1. The bin is closer to the camera taking this photo."}}
+{"qid": "cvb_01687", "results": {"spatial": "1. Bottle"}}
+{"qid": "cvb_01690", "results": {"spatial": "1. The bin is closer to the camera taking the photo."}}
+{"qid": "cvb_01696", "results": {"spatial": "1. The bin is closer to the camera taking the photo."}}
+{"qid": "cvb_01703", "results": {"spatial": "1. A person is standing in a hallway, and a mirror is on the wall. The person is closer to the camera taking this photo, as indicated by the red box."}}
+{"qid": "cvb_01708", "results": {"spatial": "1. The chair is closer to the camera, as indicated by the red box."}}
+{"qid": "cvb_01719", "results": {"spatial": "1. B"}}
+{"qid": "cvb_01723", "results": {"spatial": "1. The picture is closer to the camera than the mouse."}}
+{"qid": "cvb_01724", "results": {"spatial": "1. The tissues are closer to the camera taking this photo."}}
+{"qid": "cvb_01725", "results": {"spatial": "1. The chair is closer to the camera than the picture."}}
+{"qid": "cvb_01730", "results": {"spatial": "1. The television is closer to the camera taking this photo, as indicated by the red box."}}
+{"qid": "cvb_01738", "results": {"spatial": "1. The potted plant is closer to the camera taking this photo."}}
+{"qid": "cvb_01748", "results": {"spatial": "1. The table is closer to the camera taking this photo, as it is highlighted by a blue box."}}
+{"qid": "cvb_01751", "results": {"spatial": "1. The bin is closer to the camera taking this photo."}}
+{"qid": "cvb_01767", "results": {"spatial": "1. The table is closer to the camera taking this photo."}}
+{"qid": "cvb_01768", "results": {"spatial": "1. The table is closer to the camera taking the photo."}}
+{"qid": "cvb_01780", "results": {"spatial": "1. A"}}
+{"qid": "cvb_01795", "results": {"spatial": "1. The chair is closer to the camera taking this photo, as it is highlighted by a red box."}}
+{"qid": "cvb_01796", "results": {"spatial": "1. The lamp is closer to the camera taking this photo, as it is highlighted by a red box."}}
+{"qid": "cvb_01808", "results": {"spatial": "1. The bin is closer to the camera taking the photo."}}
+{"qid": "cvb_01809", "results": {"spatial": "1. The desk is closer to the camera taking this photo."}}
+{"qid": "cvb_01810", "results": {"spatial": "1. The television is closer to the camera taking this photo."}}
+{"qid": "cvb_01812", "results": {"spatial": "1. The dresser is closer to the camera taking this photo."}}
+{"qid": "cvb_01819", "results": {"spatial": "0"}}
+{"qid": "cvb_01821", "results": {"spatial": "1. The chair is closer to the camera taking this photo."}}
+{"qid": "cvb_01828", "results": {"spatial": "1. The chair is closer to the camera taking the photo."}}
+{"qid": "cvb_01831", "results": {"spatial": "1. The bag is closer to the camera taking this photo."}}
+{"qid": "cvb_01838", "results": {"spatial": "1. The traffic cone is closer to the camera taking the photo."}}
+{"qid": "cvb_01842", "results": {"spatial": "1. The truck is closer to the camera taking this photo."}}
+{"qid": "cvb_01845", "results": {"spatial": "1. The car is closer to the camera taking this photo."}}
+{"qid": "cvb_01853", "results": {"spatial": "1. The pedestrian is closer to the camera taking this photo."}}
+{"qid": "cvb_01854", "results": {"spatial": "Based on the image, it is difficult to determine which object is closer to the camera taking the photo. The motorcycle is highlighted by a red box, and the pedestrian is highlighted by a blue box. However, without additional context or a clearer view of the scene, it is not possible to confidently determine which object is closer to the camera."}}
+{"qid": "cvb_01858", "results": {"spatial": "1. A pedestrian is crossing the street in front of the truck."}}
+{"qid": "cvb_01859", "results": {"spatial": "Based on the image, the car is closer to the camera taking the photo, as it is highlighted by a red box. The truck is further away and is highlighted by a blue box. The red box indicates that the car is closer to the viewer, while the blue box signifies that the truck is farther away."}}
+{"qid": "cvb_01861", "results": {"spatial": "1. A pedestrian is crossing the street.\n2. A barrier is present in the scene.\n\nBased on the image, the pedestrian is closer to the camera taking the photo, as they are crossing the street. The barrier is further away from the camera, as it is located near the pedestrian."}}
+{"qid": "cvb_01864", "results": {"spatial": "Based on the image details, it is difficult to determine the exact spatial relationship between the truck and the car. The truck is highlighted by a red box, while the car is highlighted by a blue box. However, without additional context or a clearer view of the scene, it is not possible to confidently determine which object is closer to the camera taking the photo."}}
+{"qid": "cvb_01866", "results": {"spatial": "Based on the image, the car is closer to the camera taking the photo, as it is highlighted by a blue box. The pedestrian is further away and is highlighted by a red box. The car is moving down the road, while the pedestrian is standing on the sidewalk."}}
+{"qid": "cvb_01869", "results": {"spatial": "1. The car is closer to the camera taking this photo."}}
+{"qid": "cvb_01873", "results": {"spatial": "The image shows a street scene with a pedestrian and a car. The pedestrian is closer to the camera, as indicated by the red box, while the car is farther away, as indicated by the blue box. The agents are unsure about the spatial relationship between the pedestrian and the car, as they are not certain about the exact distance between them."}}
+{"qid": "cvb_01874", "results": {"spatial": "1. A"}}
+{"qid": "cvb_01876", "results": {"spatial": "1. A"}}
+{"qid": "cvb_01877", "results": {"spatial": "In the image, there is a pedestrian crossing the street, and a bus is also present in the scene. The pedestrian is closer to the camera, as indicated by the red box, while the bus is farther away, as indicated by the blue box. The agents are unsure about the spatial relationship between the pedestrian and the bus, as it could be either the pedestrian is closer to the camera and the bus is farther away, or the bus is closer to the camera and the pedestrian is farther away."}}
+{"qid": "cvb_01878", "results": {"spatial": "1. The pedestrian is closer to the camera taking this photo."}}
+{"qid": "cvb_01880", "results": {"spatial": "1. The truck is closer to the camera taking this photo, as it is highlighted by a red box."}}
+{"qid": "cvb_01882", "results": {"spatial": "0"}}
+{"qid": "cvb_01884", "results": {"spatial": "Disagreement: Agents are unsure about the relative positions and sizes of the traffic cone and the truck, leading to different conclusions."}}
+{"qid": "cvb_01885", "results": {"spatial": "Based on the image, the bus is closer to the camera taking the photo, as it is in the foreground and occupies a larger portion of the frame. The traffic cone is further away, in the background, and is smaller in size. The bus is also more prominent in the image, as it is a larger vehicle and has more noticeable features. Therefore, the bus is the closer object to the camera, while the traffic cone is further away."}}
+{"qid": "cvb_01887", "results": {"spatial": "1. The motorcycle is closer to the camera taking this photo, as indicated by the red box."}}
+{"qid": "cvb_01890", "results": {"spatial": "1. The pedestrian is closer to the camera taking this photo."}}
+{"qid": "cvb_01892", "results": {"spatial": "Based on the image, the motorcycle is closer to the camera taking the photo, as it is highlighted by a red box. The bicycle, on the other hand, is further away and is highlighted by a blue box. This indicates that the motorcycle is closer to the viewer, while the bicycle is farther away in the scene."}}
+{"qid": "cvb_01893", "results": {"spatial": "In the image, there is a trailer (highlighted by a red box) and a pedestrian (highlighted by a blue box). The trailer is closer to the camera taking the photo, as it is in the foreground. The pedestrian is further away, in the background."}}
+{"qid": "cvb_01894", "results": {"spatial": "1. The barrier is closer to the camera taking this photo."}}
+{"qid": "cvb_01896", "results": {"spatial": "Based on the image, the bus is closer to the camera taking the photo, as it is highlighted by a red box. The trailer, on the other hand, is farther away and is highlighted by a blue box. This indicates that the bus is closer to the viewer, while the trailer is farther away in the scene."}}
+{"qid": "cvb_01899", "results": {"spatial": "Based on the image details, it is not possible to definitively determine which object is closer to the camera. The car is highlighted by a red box, while the pedestrian is highlighted by a blue box. The agents are unsure about the spatial relationship between the car and the pedestrian, as the image does not provide enough information to make a confident decision."}}
+{"qid": "cvb_01901", "results": {"spatial": "1. The pedestrian is closer to the camera taking this photo, as indicated by the red box."}}
+{"qid": "cvb_01904", "results": {"spatial": "1. The car is closer to the camera taking this photo, as indicated by the red box."}}
+{"qid": "cvb_01918", "results": {"spatial": "1. The car is closer to the camera taking this photo."}}
+{"qid": "cvb_01922", "results": {"spatial": "1. The pedestrian is closer to the camera taking this photo."}}
+{"qid": "cvb_01924", "results": {"spatial": "In the image, the bus is closer to the camera taking the photo, as it is highlighted by a red box. The traffic cone is further away and is highlighted by a blue box. This indicates that the bus is closer to the viewer, while the traffic cone is in the background."}}
+{"qid": "cvb_01925", "results": {"spatial": "1. The trailer is closer to the camera taking this photo, as indicated by the red box."}}
+{"qid": "cvb_01926", "results": {"spatial": "Based on the image, the truck is closer to the camera taking the photo, as it is highlighted by a red box. The pedestrian is further away, as they are highlighted by a blue box. The truck is located on the street, while the pedestrian is on the sidewalk."}}
+{"qid": "cvb_01932", "results": {"spatial": "1. The barrier is closer to the camera taking this photo."}}
+{"qid": "cvb_01939", "results": {"spatial": "Based on the image, the truck is closer to the camera taking the photo, as it is highlighted by a red box, while the bus is further away and highlighted by a blue box."}}
+{"qid": "cvb_01942", "results": {"spatial": "1. The bus is closer to the camera taking this photo, as indicated by the red box."}}
+{"qid": "cvb_01943", "results": {"spatial": "1. The motorcycle is closer to the camera taking this photo, as indicated by the red box."}}
+{"qid": "cvb_01944", "results": {"spatial": "Based on the image details, the bicycle is closer to the camera taking the photo. The bicycle is located near the center of the image, while the pedestrian is further away, closer to the right side of the image."}}
+{"qid": "cvb_01945", "results": {"spatial": "Question: Which object is closer to camera taking this photo, the pedestrian (highlighted by a red box) or the bus (highlighted by a blue box)?\n\nOptions: (A) pedestrian (B) bus\n\nDisagreement: Agents are unsure about the relative positions and sizes of the pedestrian and the bus, leading to conflicting answers."}}
+{"qid": "cvb_01950", "results": {"spatial": "0"}}
+{"qid": "cvb_01951", "results": {"spatial": "Based on the image, the car is closer to the camera taking the photo, as it is highlighted by a blue box. The trailer is further away and is highlighted by a red box. The agents' disagreement stems from the different perspectives and interpretations of the image, which can lead to varying conclusions about the relative positions and sizes of the car and trailer."}}
+{"qid": "cvb_01963", "results": {"spatial": "Based on the image, the bus is closer to the camera taking the photo, as it is highlighted by a red box. The truck is further away, as it is highlighted by a blue box."}}
+{"qid": "cvb_01965", "results": {"spatial": "Based on the image, the truck is closer to the camera taking the photo, as it is highlighted by a red box. The pedestrian is further away, and they are highlighted by a blue box. The truck is in the foreground, while the pedestrian is in the background."}}
+{"qid": "cvb_01969", "results": {"spatial": "1. The trailer is closer to the camera taking this photo."}}
+{"qid": "cvb_01974", "results": {"spatial": "In the image, the motorcycle is closer to the camera taking the photo, as it is highlighted by a red box. The bicycle, on the other hand, is further away and highlighted by a blue box. This indicates that the motorcycle is closer to the camera and the bicycle is further away, both in terms of distance and relative size."}}
+{"qid": "cvb_01990", "results": {"spatial": "1. The truck is closer to the camera taking this photo."}}
+{"qid": "cvb_01991", "results": {"spatial": "1. The car is closer to the camera taking this photo."}}
+{"qid": "cvb_01992", "results": {"spatial": "1. The car is closer to the camera taking this photo."}}
+{"qid": "cvb_01994", "results": {"spatial": "1. The car is closer to the camera taking this photo."}}
+{"qid": "cvb_01995", "results": {"spatial": "Based on the image, the truck is closer to the camera taking the photo, as it is highlighted by a red box. The trailer, on the other hand, is further away and is highlighted by a blue box. The truck is more prominent in the image, while the trailer is smaller and less noticeable."}}
+{"qid": "cvb_01999", "results": {"spatial": "1. The bicycle is closer to the camera, as it is highlighted by a red box."}}
+{"qid": "cvb_02001", "results": {"spatial": "1. The truck is closer to the camera taking this photo, as it is highlighted by a blue box."}}
+{"qid": "cvb_02003", "results": {"spatial": "Based on the image details, it is not possible to definitively determine the spatial relationship between the bicycle and the bus. The bicycle is located on the right side of the image, while the bus is on the left side. However, the exact distance between them cannot be determined from the image alone. The agents are unsure about the spatial relationship between the bicycle and the bus."}}
+{"qid": "cvb_02014", "results": {"spatial": "1. The car is closer to the camera taking this photo."}}
+{"qid": "cvb_02016", "results": {"spatial": "1. The truck is closer to the camera taking this photo."}}
+{"qid": "cvb_02020", "results": {"spatial": "1. The car is closer to the camera taking this photo, as it is highlighted by a red box."}}
+{"qid": "cvb_02021", "results": {"spatial": "1. The pedestrian is closer to the camera taking this photo."}}
+{"qid": "cvb_02022", "results": {"spatial": "1. The trailer is closer to the camera taking this photo, as indicated by the red box."}}
+{"qid": "cvb_02028", "results": {"spatial": "1. B"}}
+{"qid": "cvb_02029", "results": {"spatial": "1. The car is closer to the camera taking this photo."}}
+{"qid": "cvb_02031", "results": {"spatial": "Based on the image, the truck is closer to the camera taking the photo, as it is highlighted by a red box. The pedestrian is farther away from the camera, as they are highlighted by a blue box. The truck is located on the street, while the pedestrian is on the sidewalk. The traffic lights are also visible in the image, indicating that the scene takes place at an intersection."}}
+{"qid": "cvb_02035", "results": {"spatial": "Based on the image, the truck is closer to the camera taking the photo. The red box highlights the pedestrian, who is farther away and smaller in the image. The blue box highlights the truck, which is closer to the camera and larger in the image."}}
+{"qid": "cvb_02036", "results": {"spatial": "1. The traffic cone is closer to the camera taking the photo."}}
+{"qid": "cvb_02044", "results": {"spatial": "1. The lamp is closer to the shelves than the books."}}
+{"qid": "cvb_02049", "results": {"spatial": "1. The lamp is closer to the books (highlighted by a red box) than the chair (highlighted by a green box)."}}
+{"qid": "cvb_02054", "results": {"spatial": "1. The books are closer to the clothes (highlighted by a blue box) than the desk (highlighted by a green box)."}}
+{"qid": "cvb_02058", "results": {"spatial": "1. The bookcase is closer to the books than the table."}}
+{"qid": "cvb_02059", "results": {"spatial": "1. The chair is closer to the books, as indicated by the blue box."}}
+{"qid": "cvb_02064", "results": {"spatial": "1. The books are closer to the shelves than the desk."}}
+{"qid": "cvb_02070", "results": {"spatial": "1. The bookcase is closer to the desk than the books."}}
+{"qid": "cvb_02071", "results": {"spatial": "1. The books are closer to the desk (highlighted by a red box) than the shelves (highlighted by a green box)."}}
+{"qid": "cvb_02076", "results": {"spatial": "1. The desk is closer to the shelves, as indicated by the red box."}}
+{"qid": "cvb_02082", "results": {"spatial": "1. The lamp is closer to the books (highlighted by a red box) than the chair (highlighted by a green box)."}}
+{"qid": "cvb_02085", "results": {"spatial": "1. The shelves are closer to the desk than the books."}}
+{"qid": "cvb_02090", "results": {"spatial": "1. The shelves are closer to the desk than the books."}}
+{"qid": "cvb_02091", "results": {"spatial": "1. The books are closer to the shelves (red box) than the desk (green box)."}}
+{"qid": "cvb_02093", "results": {"spatial": "1. The door is closer to the table than the lamp."}}
+{"qid": "cvb_02094", "results": {"spatial": "1. The lamp is closer to the books than the door."}}
+{"qid": "cvb_02098", "results": {"spatial": "1. The lamp is closer to the books than to the table.\n2. The table is closer to the lamp than the books."}}
+{"qid": "cvb_02100", "results": {"spatial": "1. The television is closer to the chair (highlighted by a red box) than the lamp (highlighted by a green box)."}}
+{"qid": "cvb_02101", "results": {"spatial": "1. The lamp is closer to the shelves (highlighted by a red box) than the sofa (highlighted by a green box)."}}
+{"qid": "cvb_02105", "results": {"spatial": "1. The books are closer to the shelves than the lamp."}}
+{"qid": "cvb_02107", "results": {"spatial": "1. The table is closer to the books, as indicated by the red box."}}
+{"qid": "cvb_02111", "results": {"spatial": "1. The bookcase is closer to the table than the books."}}
+{"qid": "cvb_02118", "results": {"spatial": "1. The books are closer to the shelves (highlighted by a blue box) than the chair (highlighted by a green box)."}}
+{"qid": "cvb_02122", "results": {"spatial": "1. The door is closer to the books (highlighted by a red box) than the lamp (highlighted by a green box)."}}
+{"qid": "cvb_02129", "results": {"spatial": "1. The pillow is closer to the lamp (highlighted by a blue box) than the door (highlighted by a green box)."}}
+{"qid": "cvb_02131", "results": {"spatial": "1. The desk is closer to the shelves."}}
+{"qid": "cvb_02132", "results": {"spatial": "1. The lamp is closer to the shelves than the books."}}
+{"qid": "cvb_02134", "results": {"spatial": "1. The books are closer to the shelves than the lamp."}}
+{"qid": "cvb_02136", "results": {"spatial": "1. The table is closer to the books than the bookcase.\n2. The bookcase is closer to the books than the table."}}
+{"qid": "cvb_02137", "results": {"spatial": "1. The books are closer to the table (highlighted by a blue box) than the floor mat (highlighted by a green box)."}}
+{"qid": "cvb_02143", "results": {"spatial": "1. The table is closer to the lamp (highlighted by a blue box) than the door (highlighted by a green box)."}}
+{"qid": "cvb_02144", "results": {"spatial": "1. The desk is closer to the shelves."}}
+{"qid": "cvb_02145", "results": {"spatial": "1. The floor mat is closer to the table than the books."}}
+{"qid": "cvb_02147", "results": {"spatial": "1. The books are closer to the shelves than the lamp."}}
+{"qid": "cvb_02148", "results": {"spatial": "1. The lamp is closer to the books than the door."}}
+{"qid": "cvb_02150", "results": {"spatial": "1. The chair is closer to the door (highlighted by a blue box) than the refrigerator (highlighted by a green box).\n2. The refrigerator is closer to the door (highlighted by a blue box) than the chair (highlighted by a red box)."}}
+{"qid": "cvb_02152", "results": {"spatial": "1. The books are closer to the door."}}
+{"qid": "cvb_02156", "results": {"spatial": "1. The bookcase is closer to the table than the books."}}
+{"qid": "cvb_02158", "results": {"spatial": "1. The towel is closer to the blinds than the lamp."}}
+{"qid": "cvb_02159", "results": {"spatial": "1. The books (blue box) are closer to the lamp (red box) than the door (green box)."}}
+{"qid": "cvb_02161", "results": {"spatial": "1. The books are closer to the desk."}}
+{"qid": "cvb_02162", "results": {"spatial": "2"}}
+{"qid": "cvb_02166", "results": {"spatial": "1. The shelves are closer to the desk than the books."}}
+{"qid": "cvb_02174", "results": {"spatial": "1. The lamp is closer to the table than the television."}}
+{"qid": "cvb_02176", "results": {"spatial": "1. The clothes are closer to the books."}}
+{"qid": "cvb_02178", "results": {"spatial": "1. The books are closer to the desk (red box) than the shelves (green box)."}}
+{"qid": "cvb_02182", "results": {"spatial": "1. The chair is closer to the books than the desk."}}
+{"qid": "cvb_02185", "results": {"spatial": "1. The lamp is closer to the books, as indicated by the red box."}}
+{"qid": "cvb_02186", "results": {"spatial": "1. The television is closer to the lamp (red box) than the books (blue box)."}}
+{"qid": "cvb_02187", "results": {"spatial": "1. The lamp is closer to the shelves than the books."}}
+{"qid": "cvb_02188", "results": {"spatial": "1. The table is closer to the lamp than the door."}}
+{"qid": "cvb_02193", "results": {"spatial": "1. The books are closer to the table (highlighted by a red box) than the chair (highlighted by a green box)."}}
+{"qid": "cvb_02194", "results": {"spatial": "1. The books are closer to the lamp (highlighted by a red box).\n2. The door (highlighted by a green box) is farther away from the lamp."}}
+{"qid": "cvb_02197", "results": {"spatial": "1. The bookcase is closer to the door than the books.\n2. The books are closer to the bookcase than the door."}}
+{"qid": "cvb_02198", "results": {"spatial": "1. The books are closer to the pillow than the television."}}
+{"qid": "cvb_02204", "results": {"spatial": "1. The door is closer to the lamp than the refrigerator.\n2. The refrigerator is closer to the door than the lamp."}}
+{"qid": "cvb_02208", "results": {"spatial": "1. The books are closer to the shelves than the desk.\n2. The desk is closer to the shelves than the books.\n3. The books are closer to the shelves than the desk."}}
+{"qid": "cvb_02213", "results": {"spatial": "1. The desk is closer to the books than the table."}}
+{"qid": "cvb_02217", "results": {"spatial": "1. The lamp is closer to the books (highlighted by a red box) than the door (highlighted by a green box)."}}
+{"qid": "cvb_02218", "results": {"spatial": "1. The table is closer to the lamp than the books."}}
+{"qid": "cvb_02226", "results": {"spatial": "1. The lamp is closer to the door (highlighted by a blue box) than the table (highlighted by a green box)."}}
+{"qid": "cvb_02227", "results": {"spatial": "1. The books are closer to the shelves than the lamp."}}
+{"qid": "cvb_02228", "results": {"spatial": "1. The table is closer to the books, as indicated by the red box.\n2. The bookcase is closer to the books, as indicated by the green box."}}
+{"qid": "cvb_02230", "results": {"spatial": "1. The lamp is closer to the books than the chair."}}
+{"qid": "cvb_02232", "results": {"spatial": "1. The pillow is closer to the books, as indicated by the red box."}}
+{"qid": "cvb_02237", "results": {"spatial": "1. The pillow is closer to the door (highlighted by a red box) than the refrigerator (highlighted by a green box)."}}
+{"qid": "cvb_02239", "results": {"spatial": "1. The mouse is closer to the keyboard than the picture."}}
+{"qid": "cvb_02240", "results": {"spatial": "1. The bin is closer to the desk."}}
+{"qid": "cvb_02241", "results": {"spatial": "1. The night stand is closer to the lamp (highlighted by a blue box) than the dresser (highlighted by a green box)."}}
+{"qid": "cvb_02245", "results": {"spatial": "1. The night stand is closer to the lamp than the dresser.\n2. The dresser is closer to the bed than the night stand.\n3. The lamp is closer to the bed than the night stand."}}
+{"qid": "cvb_02246", "results": {"spatial": "1. The bottle is closer to the box.\n2. The cup is closer to the box.\n3. The cup is closer to the bottle."}}
+{"qid": "cvb_02247", "results": {"spatial": "1. The bag is closer to the green box.\n2. The stationery is closer to the blue box.\n3. The box is closer to the red box."}}
+{"qid": "cvb_02252", "results": {"spatial": "1. The bowl is closer to the microwave."}}
+{"qid": "cvb_02255", "results": {"spatial": "1. The bed is closer to the night stand."}}
+{"qid": "cvb_02257", "results": {"spatial": "1. The chair is closer to the stationery than the monitor.\n2. The monitor is closer to the chair than the stationery.\n3. The stationery is closer to the monitor than the chair."}}
+{"qid": "cvb_02261", "results": {"spatial": "1. The monitor is closer to the keyboard than the chair."}}
+{"qid": "cvb_02262", "results": {"spatial": "1. The bowl is closer to the microwave than the bin."}}
+{"qid": "cvb_02265", "results": {"spatial": "1. The monitor is closer to the mouse (highlighted by a red box) than the chair (highlighted by a green box).\n2. The monitor is closer to the mouse than the chair.\n3. The mouse is closer to the monitor than the chair."}}
+{"qid": "cvb_02266", "results": {"spatial": "1. The lamp is closer to the table than the night stand."}}
+{"qid": "cvb_02274", "results": {"spatial": "1. The stationery is closer to the shelves."}}
+{"qid": "cvb_02280", "results": {"spatial": "1. The stationery is closer to the books, as indicated by the red box.\n2. The shelves are farther away from the stationery, as indicated by the green box."}}
+{"qid": "cvb_02281", "results": {"spatial": "1. The monitor is closer to the keyboard than the chair."}}
+{"qid": "cvb_02282", "results": {"spatial": "1. The chair is closer to the rack (red box) than the books (green box)."}}
+{"qid": "cvb_02284", "results": {"spatial": "1. The lamp is closer to the clothes than the towel."}}
+{"qid": "cvb_02285", "results": {"spatial": "1. The bottle is closer to the monitor than the shelves."}}
+{"qid": "cvb_02291", "results": {"spatial": "1. The television is closer to the keyboard than the mouse."}}
+{"qid": "cvb_02296", "results": {"spatial": "1. The monitor is closer to the mouse (highlighted by a red box) than the chair (highlighted by a green box).\n2. The monitor is closer to the mouse (highlighted by a red box) than the chair (highlighted by a green box)."}}
+{"qid": "cvb_02298", "results": {"spatial": "1. The bottle is closer to the bowl (highlighted by a red box) than the bin (highlighted by a green box)."}}
+{"qid": "cvb_02300", "results": {"spatial": "1. The potted plant is closer to the lamp than the night stand.\n2. The night stand is closer to the lamp than the potted plant."}}
+{"qid": "cvb_02301", "results": {"spatial": "1. The chair is closer to the monitor than the printer.\n2. The printer is closer to the chair than the monitor."}}
+{"qid": "cvb_02304", "results": {"spatial": "1. Monitor: The monitor is located on the desk, and it is closer to the stationery.\n2. Chair: The chair is also on the desk, and it is closer to the monitor.\n\nBased on the image, the monitor is closer to the stationery, while the chair is closer to the monitor. The disagreement among agents may arise due to the perspective or angle from which the image is viewed."}}
+{"qid": "cvb_02307", "results": {"spatial": "1. The bottle is closer to the board than the clock.\n2. The clock is closer to the board than the bottle."}}
+{"qid": "cvb_02308", "results": {"spatial": "1. The monitor is closer to the keyboard than the bin.\n2. The keyboard is closer to the monitor than the bin.\n3. The bin is closer to the monitor than the keyboard."}}
+{"qid": "cvb_02318", "results": {"spatial": "1. The monitor is closer to the keyboard than the chair."}}
+{"qid": "cvb_02319", "results": {"spatial": "1. The lamp is closer to the night stand (highlighted by a blue box) than the dresser (highlighted by a green box)."}}
+{"qid": "cvb_02328", "results": {"spatial": "1. The chair is closer to the keyboard than the monitor."}}
+{"qid": "cvb_02329", "results": {"spatial": "1. The dresser is closer to the shelves (highlighted by a red box) than the night stand (highlighted by a green box)."}}
+{"qid": "cvb_02330", "results": {"spatial": "1. The night stand is located next to the dresser.\n2. The lamp is positioned near the dresser and the night stand."}}
+{"qid": "cvb_02333", "results": {"spatial": "1. The lamp is closer to the table (highlighted by a red box) than the night stand (highlighted by a green box)."}}
+{"qid": "cvb_02335", "results": {"spatial": "1. The keyboard is closer to the chair than the monitor.\n2. The monitor is closer to the keyboard than the chair.\n3. The chair is closer to the monitor than the keyboard."}}
+{"qid": "cvb_02336", "results": {"spatial": "1. The night stand is closer to the drawers, as indicated by the red box."}}
+{"qid": "cvb_02339", "results": {"spatial": "1. The cup is closer to the books than the remote."}}
+{"qid": "cvb_02341", "results": {"spatial": "1. The monitor is closer to the keyboard than the bin.\n2. The keyboard is closer to the monitor than the bin.\n3. The bin is closer to the monitor than the keyboard."}}
+{"qid": "cvb_02344", "results": {"spatial": "1. The bed is closer to the drawers (red box) than the lamp (green box)."}}
+{"qid": "cvb_02345", "results": {"spatial": "1. The bin is closer to the desk than the chair."}}
+{"qid": "cvb_02346", "results": {"spatial": "1. The night stand is closer to the drawers (highlighted by a red box) than the lamp (highlighted by a green box)."}}
+{"qid": "cvb_02348", "results": {"spatial": "1. The stationery is closer to the shelves (highlighted by a blue box) than the bin (highlighted by a green box)."}}
+{"qid": "cvb_02350", "results": {"spatial": "1. The bin is closer to the red box."}}
+{"qid": "cvb_02353", "results": {"spatial": "1. The printer is closer to the stationery."}}
+{"qid": "cvb_02356", "results": {"spatial": "2"}}
+{"qid": "cvb_02357", "results": {"spatial": "1. The monitor is closer to the mirror than the bin."}}
+{"qid": "cvb_02358", "results": {"spatial": "1. The cup is closer to the books than the remote."}}
+{"qid": "cvb_02359", "results": {"spatial": "1. The bowl is closer to the microwave, which is highlighted by a green box."}}
+{"qid": "cvb_02365", "results": {"spatial": "1. The monitor is closer to the chair than the printer."}}
+{"qid": "cvb_02366", "results": {"spatial": "1. The bowl is closer to the microwave."}}
+{"qid": "cvb_02387", "results": {"spatial": "1. The stationery is closer to the books, as indicated by the red box.\n2. The shelves are farther away from the stationery, as indicated by the green box."}}
+{"qid": "cvb_02388", "results": {"spatial": "1. The sofa is closer to the table than the printer."}}
+{"qid": "cvb_02389", "results": {"spatial": "1. The potted plant is closer to the cup."}}
+{"qid": "cvb_02390", "results": {"spatial": "1. The bin is closer to the stationery than the monitor."}}
+{"qid": "cvb_02394", "results": {"spatial": "1. The monitor is closer to the box than the chair."}}
+{"qid": "cvb_02395", "results": {"spatial": "1. The monitor is closer to the keyboard than the chair.\n2. The chair is closer to the keyboard than the monitor."}}
+{"qid": "cvb_02398", "results": {"spatial": "1. The monitor is closer to the printer than the chair."}}
+{"qid": "cvb_02403", "results": {"spatial": "1. Bottle: The bottle is closer to the monitor than the shelves."}}
+{"qid": "cvb_02406", "results": {"spatial": "1. The sofa is closer to the table than the printer."}}
+{"qid": "cvb_02407", "results": {"spatial": "1. The dresser is closer to the shelves (red box) than the night stand (green box)."}}
+{"qid": "cvb_02409", "results": {"spatial": "1. The chair is closer to the bowl than the toys."}}
+{"qid": "cvb_02412", "results": {"spatial": "1. The bin is closer to the printer than the monitor."}}
+{"qid": "cvb_02413", "results": {"spatial": "1. The lamp is closer to the night stand (highlighted by a red box) than the chair (highlighted by a green box)."}}
+{"qid": "cvb_02418", "results": {"spatial": "1. The lamp is closer to the table (highlighted by a blue box) than the night stand (highlighted by a green box)."}}
+{"qid": "cvb_02420", "results": {"spatial": "1. The bin is closer to the books than the shelves."}}
+{"qid": "cvb_02422", "results": {"spatial": "1. The kitchen pan is closer to the glass, as indicated by the red box."}}
+{"qid": "cvb_02423", "results": {"spatial": "1. The towel is closer to the clothes (highlighted by a red box) than the lamp (highlighted by a green box)."}}
+{"qid": "cvb_02427", "results": {"spatial": "1. The night stand is closer to the lamp than the dresser."}}
+{"qid": "cvb_02429", "results": {"spatial": "1. The mouse is closer to the keyboard, as indicated by the red box.\n2. The picture is closer to the mouse, as indicated by the green box."}}
+{"qid": "cvb_02432", "results": {"spatial": "1. The bin is closer to the tray (highlighted by a blue box) than the box (highlighted by a green box)."}}
+{"qid": "cvb_02434", "results": {"spatial": "1. The bottle is closer to the cup.\n2. The box is closer to the bottle.\n3. The cup is closer to the box."}}
+{"qid": "cvb_02436", "results": {"spatial": "1. The bin is closer to the stationery."}}
+{"qid": "cvb_02438", "results": {"spatial": "1. The pedestrian is closer to the bus than the truck.\n2. The truck is closer to the bus than the pedestrian.\n\nBased on the image, the pedestrian is closer to the bus than the truck. The pedestrian is located on the left side of the image, while the truck is on the right side. The bus is in the middle of the image, and the pedestrian is closer to it than the truck."}}
+{"qid": "cvb_02439", "results": {"spatial": "1. The traffic cone is closer to the bicycle (highlighted by a blue box) than the pedestrian (highlighted by a green box)."}}
+{"qid": "cvb_02441", "results": {"spatial": "1. The truck is closer to the trailer than the pedestrian.\n2. The pedestrian is closer to the truck than the trailer."}}
+{"qid": "cvb_02442", "results": {"spatial": "1. The truck is closer to the bus than the trailer.\n2. The trailer is closer to the truck than the bus.\n\nBased on the image, the truck is closer to the bus than the trailer. The truck is parked near the bus, while the trailer is further away. The bus is also closer to the truck than the trailer."}}
+{"qid": "cvb_02446", "results": {"spatial": "1. The pedestrian is closer to the truck than the traffic cone.\n2. The truck is closer to the traffic cone than the pedestrian.\n3. The traffic cone is closer to the pedestrian than the truck."}}
+{"qid": "cvb_02447", "results": {"spatial": "1. The traffic cone is closer to the car."}}
+{"qid": "cvb_02448", "results": {"spatial": "1. The bicycle is closer to the car (highlighted by a blue box) than the pedestrian (highlighted by a green box).\n2. The pedestrian is closer to the bicycle (highlighted by a red box) than the car."}}
+{"qid": "cvb_02449", "results": {"spatial": "1. The car is closer to the traffic cone than the trailer."}}
+{"qid": "cvb_02452", "results": {"spatial": "1. The pedestrian is closer to the trailer (highlighted by a blue box) than the bus (highlighted by a green box).\n2. The bus is further away from the pedestrian than the trailer."}}
+{"qid": "cvb_02458", "results": {"spatial": "1. The bicycle is closer to the truck than the pedestrian.\n2. The pedestrian is closer to the bicycle than the truck.\n\nIn the image, there is a bicycle, a truck, and a pedestrian on the street. The bicycle is closer to the truck than the pedestrian, as indicated by the red box. The pedestrian is closer to the bicycle than the truck, as indicated by the green box. The agents disagree on the relative distances between these objects, which can lead to confusion or misunderstandings."}}
+{"qid": "cvb_02462", "results": {"spatial": "1. The car is closer to the bus (blue box) than the trailer (green box).\n2. The bus is closer to the car (red box) than the trailer (green box)."}}
+{"qid": "cvb_02463", "results": {"spatial": "1. The traffic cone is closer to the barrier than the motorcycle.\n2. The barrier is closer to the traffic cone than the motorcycle."}}
+{"qid": "cvb_02464", "results": {"spatial": "1. The bus is closer to the motorcycle than the bicycle.\n2. The bicycle is closer to the motorcycle than the bus."}}
+{"qid": "cvb_02466", "results": {"spatial": "1. The bicycle is closer to the truck than the pedestrian.\n2. The pedestrian is closer to the truck than the bicycle."}}
+{"qid": "cvb_02467", "results": {"spatial": "1. The pedestrian is closer to the traffic cone than the truck.\n2. The truck is closer to the pedestrian than the traffic cone."}}
+{"qid": "cvb_02469", "results": {"spatial": "1. The car is closer to the bicycle than the barrier.\n2. The bicycle is closer to the car than the barrier.\n3. The barrier is closer to the car than the bicycle."}}
+{"qid": "cvb_02470", "results": {"spatial": "1. The car is closer to the trailer than the truck.\n2. The truck is closer to the car than the trailer.\n3. The car is closer to the trailer than the truck.\n4. The truck is closer to the car than the trailer.\n\nThe image shows a car, a truck, and a trailer on a street. The car is positioned behind the truck, and the trailer is attached to the truck. The agents are unsure about the relative distances between the car, truck, and trailer based on the bounding boxes and spatial arrangement."}}
+{"qid": "cvb_02476", "results": {"spatial": "1. The car is closer to the trailer than the barrier.\n2. The barrier is closer to the trailer than the car.\n3. The car is closer to the barrier than the trailer.\n4. The barrier is closer to the car than the trailer.\n\nThe image shows a street with a car, a trailer, and a barrier. The car is parked near the trailer, while the barrier is located further away. The agents are unsure about the relative distances between the car, barrier, and trailer."}}
+{"qid": "cvb_02477", "results": {"spatial": "1. The motorcycle is closer to the car (highlighted by a blue box) than the bus (highlighted by a green box).\n2. The car is closer to the motorcycle (highlighted by a red box) than the bus.\n3. The bus is farther away from both the motorcycle and the car."}}
+{"qid": "cvb_02479", "results": {"spatial": "1. The traffic cone is closer to the pedestrian than the bicycle.\n2. The pedestrian is closer to the traffic cone than the bicycle."}}
+{"qid": "cvb_02480", "results": {"spatial": "1. The bicycle is closer to the car (highlighted by a blue box) than the bus (highlighted by a green box)."}}
+{"qid": "cvb_02481", "results": {"spatial": "1. The truck is closer to the barrier than the trailer."}}
+{"qid": "cvb_02482", "results": {"spatial": "1. The car is closer to the barrier than the truck.\n2. The truck is closer to the car than the barrier."}}
+{"qid": "cvb_02483", "results": {"spatial": "1. The trailer is closer to the barrier."}}
+{"qid": "cvb_02485", "results": {"spatial": "1. The bus is closer to the traffic cone than the trailer."}}
+{"qid": "cvb_02486", "results": {"spatial": "1. The car is closer to the truck (highlighted by a blue box) than the trailer (highlighted by a green box).\n2. The truck is closer to the car (highlighted by a red box) than the trailer.\n3. The trailer is farther away from both the car and the truck."}}
+{"qid": "cvb_02487", "results": {"spatial": "1. The pedestrian is closer to the barrier than the car.\n2. The car is closer to the pedestrian than the barrier.\n3. The pedestrian is farther from the barrier than the car.\n4. The car is farther from the barrier than the pedestrian."}}
+{"qid": "cvb_02491", "results": {"spatial": "1. The truck is closer to the pedestrian than the bus.\n2. The bus is closer to the pedestrian than the truck."}}
+{"qid": "cvb_02494", "results": {"spatial": "1. The motorcycle is closer to the pedestrian than the truck."}}
+{"qid": "cvb_02496", "results": {"spatial": "1. The pedestrian is closer to the motorcycle than the car.\n2. The car is closer to the pedestrian than the motorcycle."}}
+{"qid": "cvb_02497", "results": {"spatial": "1. The car (highlighted by a blue box) is closer to the truck (highlighted by a red box) than the traffic cone (highlighted by a green box)."}}
+{"qid": "cvb_02498", "results": {"spatial": "1. The pedestrian is closer to the motorcycle than the truck.\n2. The truck is farther away from the pedestrian than the motorcycle.\n\nBased on the image, the pedestrian is walking on the sidewalk, while the motorcycle and truck are parked on the street. The pedestrian is closer to the motorcycle, which is parked near the sidewalk, than the truck, which is farther away from the sidewalk."}}
+{"qid": "cvb_02499", "results": {"spatial": "1. The bicycle is closer to the barrier than the pedestrian."}}
+{"qid": "cvb_02502", "results": {"spatial": "1. The traffic cone is closer to the barrier than the pedestrian."}}
+{"qid": "cvb_02510", "results": {"spatial": "1. The traffic cone is closer to the car (highlighted by a green box) than the trailer (highlighted by a blue box).\n2. The car is closer to the traffic cone than the trailer."}}
+{"qid": "cvb_02511", "results": {"spatial": "1. The motorcycle is closer to the car (highlighted by a blue box) than the bus (highlighted by a green box)."}}
+{"qid": "cvb_02514", "results": {"spatial": "1. The car is closer to the traffic cone."}}
+{"qid": "cvb_02515", "results": {"spatial": "1. The traffic cone is closer to the car (highlighted by a blue box) than the truck (highlighted by a green box)."}}
+{"qid": "cvb_02517", "results": {"spatial": "1. The car is closer to the traffic cone than the bus.\n2. The traffic cone is closer to the car than the bus."}}
+{"qid": "cvb_02518", "results": {"spatial": "1. The truck is closer to the bicycle than the trailer.\n2. The trailer is closer to the bicycle than the truck."}}
+{"qid": "cvb_02519", "results": {"spatial": "1. The car is closer to the bicycle than the bus."}}
+{"qid": "cvb_02520", "results": {"spatial": "1. The bicycle is closer to the motorcycle than the truck.\n2. The motorcycle is closer to the truck than the bicycle.\n3. The truck is closer to the bicycle than the motorcycle."}}
+{"qid": "cvb_02521", "results": {"spatial": "1. The car is closer to the bus than the pedestrian."}}
+{"qid": "cvb_02526", "results": {"spatial": "1. The pedestrian is closer to the barrier (blue box) than the truck (green box).\n2. The truck is closer to the pedestrian (red box) than the barrier (blue box)."}}
+{"qid": "cvb_02529", "results": {"spatial": "1. The motorcycle is closer to the barrier (highlighted by a blue box).\n2. The truck (highlighted by a green box) is further away from the motorcycle."}}
+{"qid": "cvb_02532", "results": {"spatial": "1. The car is closer to the bicycle than the motorcycle.\n2. The car is closer to the motorcycle than the bicycle."}}
+{"qid": "cvb_02534", "results": {"spatial": "1. The trailer is closer to the barrier (highlighted by a red box) than the truck (highlighted by a green box)."}}
+{"qid": "cvb_02535", "results": {"spatial": "1. The car is closer to the bus (highlighted by a blue box) than the trailer (highlighted by a green box).\n2. The bus is closer to the car than the trailer.\n3. The trailer is the furthest object from the car."}}
+{"qid": "cvb_02536", "results": {"spatial": "1. The bus is closer to the trailer than the pedestrian.\n2. The pedestrian is closer to the bus than the trailer."}}
+{"qid": "cvb_02538", "results": {"spatial": "1. The traffic cone is closer to the barrier (highlighted by a red box) than the trailer (highlighted by a green box)."}}
+{"qid": "cvb_02540", "results": {"spatial": "1. The motorcycle is closer to the traffic cone (highlighted by a red box) than the bicycle (highlighted by a green box)."}}
+{"qid": "cvb_02541", "results": {"spatial": "1. The car is closer to the bicycle than the pedestrian.\n2. The pedestrian is closer to the bicycle than the car.\n3. The car is closer to the pedestrian than the bicycle.\n\nBased on the image, it is difficult to determine the exact distances between the objects. The car, bicycle, and pedestrian are all in the same scene, but their relative positions are not clearly distinguishable. The agents' disagreement highlights the uncertainty in determining the distances between these objects."}}
+{"qid": "cvb_02542", "results": {"spatial": "1. The traffic cone is closer to the truck."}}
+{"qid": "cvb_02547", "results": {"spatial": "1. The car is closer to the bicycle than the bus.\n2. The bicycle is closer to the bus than the car."}}
+{"qid": "cvb_02552", "results": {"spatial": "1. The trailer is closer to the traffic cone than the bus.\n2. The bus is closer to the traffic cone than the trailer."}}
+{"qid": "cvb_02553", "results": {"spatial": "1. The motorcycle is closer to the pedestrian than the car."}}
+{"qid": "cvb_02555", "results": {"spatial": "1. The traffic cone is closer to the trailer (highlighted by a blue box) than the barrier (highlighted by a green box)."}}
+{"qid": "cvb_02556", "results": {"spatial": "1. The car is closer to the motorcycle than the bicycle.\n2. The bicycle is further away from the car than the motorcycle."}}
+{"qid": "cvb_02566", "results": {"spatial": "1. The truck is closer to the bus than the car.\n2. The car is closer to the truck than the bus.\n\nBased on the image, the truck is positioned between the bus and the car. The bus is on the left side of the image, and the car is on the right side. The truck is closer to the bus than the car, but it is not possible to determine the exact distances between the objects without more information."}}
+{"qid": "cvb_02567", "results": {"spatial": "1. The motorcycle is closer to the bicycle than the bus.\n2. The bicycle is closer to the motorcycle than the bus.\n3. The bus is closer to the motorcycle than the bicycle."}}
+{"qid": "cvb_02569", "results": {"spatial": "1. The car is closer to the trailer than the pedestrian.\n2. The pedestrian is walking near the car and the trailer."}}
+{"qid": "cvb_02570", "results": {"spatial": "1. The truck is closer to the barrier (highlighted by a red box) than the bus (highlighted by a blue box)."}}
+{"qid": "cvb_02571", "results": {"spatial": "1. The bicycle is closer to the barrier than the pedestrian."}}
+{"qid": "cvb_02573", "results": {"spatial": "1. The truck is closer to the bus than the traffic cone.\n2. The bus is closer to the traffic cone than the truck.\n3. The traffic cone is closer to the truck than the bus."}}
+{"qid": "cvb_02576", "results": {"spatial": "1. The car is closer to the trailer than the truck.\n2. The truck is closer to the car than the trailer."}}
+{"qid": "cvb_02578", "results": {"spatial": "1. The trailer is closer to the bus than the truck.\n2. The truck is closer to the bus than the trailer.\n\nBased on the image, the trailer is closer to the bus than the truck. The red box highlights the bus, while the blue box highlights the trailer. The green box highlights the truck. The bus is positioned between the truck and the trailer, but the trailer is closer to the bus."}}
+{"qid": "cvb_02579", "results": {"spatial": "1. The car is closer to the truck than the bus.\n2. The bus is closer to the truck than the car.\n3. The car is closer to the bus than the truck."}}
+{"qid": "cvb_02580", "results": {"spatial": "1. The truck is closer to the trailer than the barrier.\n2. The trailer is closer to the truck than the barrier.\n3. The barrier is closer to the truck than the trailer."}}
+{"qid": "cvb_02581", "results": {"spatial": "1. The pedestrian is closer to the bus (highlighted by a blue box) than the truck (highlighted by a green box).\n2. The truck is further away from the pedestrian than the bus."}}
+{"qid": "cvb_02584", "results": {"spatial": "1. The car is closer to the motorcycle than the pedestrian.\n2. The motorcycle is closer to the pedestrian than the car.\n3. The pedestrian is closer to the car than the motorcycle."}}
+{"qid": "cvb_02591", "results": {"spatial": "1. The car is closer to the bicycle and the motorcycle.\n2. The bicycle is closer to the car than the motorcycle.\n3. The motorcycle is further away from the car than the bicycle.\n\nBased on the image, the car is positioned between the bicycle and the motorcycle. The bicycle is closer to the car than the motorcycle, but the exact distances between these objects cannot be determined with certainty. The agents' disagreement stems from the image's perspective, which may not provide enough information to accurately estimate the real-world distances between the objects."}}
+{"qid": "cvb_02592", "results": {"spatial": "1. The pedestrian is closer to the trailer (highlighted by a blue box) than to the bus (highlighted by a green box)."}}
+{"qid": "cvb_02593", "results": {"spatial": "1. The pedestrian is closer to the car (highlighted by a blue box) than the traffic cone (highlighted by a green box).\n2. The traffic cone is closer to the pedestrian (highlighted by a red box) than the car."}}
+{"qid": "cvb_02594", "results": {"spatial": "1. The car is closer to the barrier than the trailer.\n2. The trailer is closer to the car than the barrier."}}
+{"qid": "cvb_02595", "results": {"spatial": "1. The barrier is closer to the trailer than the car.\n2. The car is closer to the trailer than the barrier."}}
+{"qid": "cvb_02597", "results": {"spatial": "1. The car is closer to the truck than the bus.\n2. The truck is closer to the car than the bus.\n3. The bus is farther away from both the car and the truck."}}
+{"qid": "cvb_02598", "results": {"spatial": "1. The car is closer to the traffic cone than the bus.\n2. The bus is closer to the traffic cone than the car."}}
+{"qid": "cvb_02599", "results": {"spatial": "1. The bicycle is closer to the pedestrian than the truck.\n2. The truck is closer to the bicycle than the pedestrian."}}
+{"qid": "cvb_02603", "results": {"spatial": "1. The motorcycle is closer to the pedestrian.\n2. The bus is farther away from the motorcycle."}}
+{"qid": "cvb_02604", "results": {"spatial": "1. The pedestrian is closer to the barrier than the truck.\n2. The truck is closer to the pedestrian than the barrier."}}
+{"qid": "cvb_02605", "results": {"spatial": "1. The bicycle is closer to the truck than the pedestrian.\n2. The pedestrian is closer to the truck than the bicycle.\n3. The bicycle is closer to the truck than the pedestrian.\n4. The pedestrian is closer to the truck than the bicycle.\n\nBased on the image, the bicycle is closer to the truck than the pedestrian."}}
+{"qid": "cvb_02609", "results": {"spatial": "1. The traffic cone is closer to the barrier than the car."}}
+{"qid": "cvb_02610", "results": {"spatial": "1. The pedestrian is closer to the barrier (blue box) than the trailer (green box).\n2. The barrier (blue box) is closer to the pedestrian (red box) than the trailer (green box)."}}
+{"qid": "cvb_02611", "results": {"spatial": "1. The pedestrian is closer to the bus (highlighted by a blue box) than the trailer (highlighted by a green box).\n2. The bus is closer to the pedestrian than the trailer."}}
+{"qid": "cvb_02616", "results": {"spatial": "1. The truck is closer to the trailer than the barrier.\n2. The trailer is closer to the truck than the barrier.\n3. The barrier is closer to the truck than the trailer."}}
+{"qid": "cvb_02619", "results": {"spatial": "1. The traffic cone is closer to the trailer than the bus."}}
+{"qid": "cvb_02621", "results": {"spatial": "1. The car is closer to the motorcycle than the pedestrian.\n2. The pedestrian is closer to the motorcycle than the car.\n3. The car is closer to the pedestrian than the motorcycle."}}
+{"qid": "cvb_02623", "results": {"spatial": "1. The traffic cone is closer to the trailer than the car.\n2. The car is closer to the trailer than the traffic cone."}}
+{"qid": "cvb_02624", "results": {"spatial": "1. The truck is closer to the bicycle than the pedestrian.\n2. The bicycle is closer to the pedestrian than the truck.\n3. The pedestrian is closer to the truck than the bicycle."}}
+{"qid": "cvb_02626", "results": {"spatial": "1. The car is closer to the traffic cone than the bus."}}
+{"qid": "cvb_02627", "results": {"spatial": "1. The pedestrian is closer to the car (highlighted by a blue box) than the truck (highlighted by a green box).\n2. The pedestrian is not directly next to the truck, but it is closer to the truck than the car."}}
+{"qid": "cvb_02632", "results": {"spatial": "1. The pedestrian is closer to the car (red box) than the bus (green box).\n2. The pedestrian is farther from the bus (green box) than the car (red box)."}}
+{"qid": "cvb_02633", "results": {"spatial": "1. The truck is closer to the trailer than the bus."}}
+{"qid": "cvb_02634", "results": {"spatial": "1. The pedestrian is closer to the traffic cone than the bus.\n2. The bus is closer to the pedestrian than the traffic cone."}}

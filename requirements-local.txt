@@ -1,0 +1,9 @@
+# For running the launcher, analyses and figures locally or in Colab (CPU).
+# GPU dependencies (vLLM, transformers, ultralytics, llama-cpp-python) are pinned inside
+# dart_staged/modal_app.py and installed in Modal's containers, not locally.
+modal>=1.0
+json_repair
+pillow
+numpy
+matplotlib
+scipy

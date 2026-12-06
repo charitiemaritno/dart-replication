@@ -1,0 +1,279 @@
+{"qid": "2DQex53EkNGH2cfo3WPuPn", "results": {"grounder": "The grounding expert found nothing."}}
+{"qid": "2GhdXLaZFBYHSip4rvYKfK", "results": {"grounder": "The grounding expert found nothing."}}
+{"qid": "2LCLpdpD3yy2dgH5tQbcFe", "results": {"grounder": "The grounding expert found nothing."}}
+{"qid": "2U3SiXdyEgJBHNThL4YbPz", "results": {"grounder": "The grounding expert found nothing."}}
+{"qid": "2etjUMchktfSY5fgGg5msL", "results": {"grounder": "The grounding expert found nothing."}}
+{"qid": "2rC38fZh4n6ZXcyrUEKukj", "results": {"grounder": "The grounding expert found nothing."}}
+{"qid": "2yWyzYRyZuYH2ZB49WNACa", "results": {"grounder": "The grounding expert found nothing."}}
+{"qid": "3X8TsFBRS7mBsBbyFDzRdb", "results": {"grounder": "The grounding expert found nothing."}}
+{"qid": "3asRExdxmWQtJw4sv49AGZ", "results": {"grounder": "The grounding expert found nothing."}}
+{"qid": "3cCvfCWnLfrmqYEaFzb2Xm", "results": {"grounder": "The grounding expert found nothing."}}
+{"qid": "49CisPCc2LiA5TUAdHZgXe", "results": {"grounder": "The grounding expert found nothing."}}
+{"qid": "4C2cZitDfGX5ytw6YTcxiL", "results": {"spatial": "1. The kitchen area is likely in front of the rug, as the image shows a kitchen with a stove, sink, and various appliances."}}
+{"qid": "4FBqxbmT4zCDwWzm3gH7LY", "results": {"grounder": "The grounding expert found nothing."}}
+{"qid": "4H7KMfvPvCTSvtf8Uyp55D", "results": {"grounder": "The grounding expert found nothing."}}
+{"qid": "4Z7WvuLTj7VUpVtLL2W2g7", "results": {"grounder": "The grounding expert found nothing."}}
+{"qid": "4jnshoBeGDGmRjspTuvr29", "results": {"grounder": "The grounding expert found nothing."}}
+{"qid": "4wVv7CDVuQNaz7LLHDg89t", "results": {"grounder": "The grounding expert found a parking bike parking with score 0.38. "}}
+{"qid": "4xBq7ak8qCE92z8vddKXtu", "results": {"spatial": "1. East"}}
+{"qid": "5AhBQW2ucGSwJbPTtXHTFd", "results": {"grounder": "The grounding expert found nothing."}}
+{"qid": "5TbBvzzr5N35YUs7yBd7Ah", "results": {"grounder": "The grounding expert found nothing."}}
+{"qid": "5XBmJitjSm9g7SQqNxYpe7", "results": {"grounder": "The grounding expert found nothing."}}
+{"qid": "5aXXZiPUcUzScs2do5tjYs", "results": {"grounder": "The grounding expert found nothing."}}
+{"qid": "5cNGmGcUxJP7rwHnc6BXrs", "results": {"grounder": "The grounding expert found nothing."}}
+{"qid": "5oBisjqVjcXEXGkd2uKPDe", "results": {"grounder": "The grounding expert found nothing."}}
+{"qid": "5z9Zmf4GRKoCa7igqv4Ef7", "results": {"grounder": "The grounding expert found nothing."}}
+{"qid": "6Ps8BgA4pbvK4eKToCDQqu", "results": {"grounder": "The grounding expert found nothing."}}
+{"qid": "6fCWweqmigW6UaiyaHq4Sy", "results": {"grounder": "The grounding expert found a player with score 0.31. "}}
+{"qid": "6kv3CWDoRDsm2DnUCHRgmk", "results": {"spatial": "1. The dog is sitting on a chair.\n2. The dog is sitting on a chair in a living room."}}
+{"qid": "6vnibNuMQyy5nWAxNEGTgj", "results": {"grounder": "The grounding expert found nothing."}}
+{"qid": "6xTMCHe4ABbm6NDntoEkLJ", "results": {"grounder": "The grounding expert found nothing."}}
+{"qid": "73ixwXaUcqfgsJYLzCABWC", "results": {"grounder": "The grounding expert found nothing."}}
+{"qid": "7CWwGUgRqbPEiGcZEzFVEF", "results": {"grounder": "The grounding expert found nothing."}}
+{"qid": "7KNmiZTYRQBHMJKJ9zkAjR", "results": {"grounder": "The grounding expert found nothing."}}
+{"qid": "7NbKNXQWBYJ8HTRo2J8CoU", "results": {"grounder": "The grounding expert found nothing."}}
+{"qid": "7NxakvvZZEHKsh8MbNHHvz", "results": {"grounder": "The grounding expert found nothing."}}
+{"qid": "7ZA9sk8eRjBsisqK4EgQM2", "results": {"grounder": "The grounding expert found nothing."}}
+{"qid": "8KFq64eMdw4qeAp2JXe96r", "results": {"grounder": "The grounding expert found nothing."}}
+{"qid": "8KqQoveNzvvZSgxxPeepUY", "results": {"spatial": "1. Bus"}}
+{"qid": "8LVHUcGX7daYbXPh59c8pW", "results": {"detector": "The object detector found 7 cars (boxes [x1, y1, x2, y2], normalised: [0.77, 0.81, 0.81, 0.85]; [0.59, 0.81, 0.62, 0.85]; [0.81, 0.81, 0.85, 0.85]; [0.86, 0.79, 0.92, 0.85]; [0.92, 0.8, 0.97, 0.85]; [0.74, 0.8, 0.78, 0.83]; [0.45, 0.8, 0.52, 0.83]), 1 airplane (boxes [x1, y1, x2, y2], normalised: [0.02, 0.23, 0.98, 0.79])."}}
+{"qid": "8Q69Bei8UReA69MSuQAcLT", "results": {"grounder": "The grounding expert found nothing."}}
+{"qid": "8enBCTrMj57db8JVq9wyPq", "results": {"grounder": "The grounding expert found nothing."}}
+{"qid": "8k5Wnk4jb9ZzTN8EHrqNS3", "results": {"grounder": "The grounding expert found nothing."}}
+{"qid": "8qqTsLQFXdEDT9oeVgZekp", "results": {"grounder": "The grounding expert found nothing."}}
+{"qid": "8xMtKKAZ5RHWjwMgCuYjWV", "results": {"grounder": "The grounding expert found a tomato with score 0.33. "}}
+{"qid": "9HoQP5bpke2rstGjD8AG7Y", "results": {"spatial": "1. The appliance unhooked and placed by the sink is a dishwasher.", "detector": "The object detector found 1 oven (boxes [x1, y1, x2, y2], normalised: [0.43, 0.36, 0.6, 0.74]), 1 refrigerator (boxes [x1, y1, x2, y2], normalised: [0.1, 0.17, 0.23, 0.75])."}}
+{"qid": "9PZxoQZCdEn8VijhqTfENe", "results": {"grounder": "The grounding expert found a fork knife with score 0.36. "}}
+{"qid": "9R6ddmMNiye654hqqPZ2eE", "results": {"grounder": "The grounding expert found nothing."}}
+{"qid": "9ZB4WcL9Sbo3L6ZPkaqzKY", "results": {"detector": "The object detector found 4 cups (boxes [x1, y1, x2, y2], normalised: [0.01, 0.14, 0.17, 0.32]; [0.76, 0.08, 0.89, 0.22]; [0.93, 0.18, 1.0, 0.4]; [0.0, 0.22, 0.05, 0.47]), 3 pizzas (boxes [x1, y1, x2, y2], normalised: [0.17, 0.37, 0.75, 0.55]; [0.32, 0.65, 0.98, 0.85]; [0.52, 0.17, 0.7, 0.21]), 1 fork (boxes [x1, y1, x2, y2], normalised: [0.56, 0.8, 0.78, 1.0]), 1 person (boxes [x1, y1, x2, y2], normalised: [0.08, 0.0, 0.77, 0.22]), 1 dining table (boxes [x1, y1, x2, y2], normalised: [0.0, 0.15, 1.0, 0.98]), 1 bowl (boxes [x1, y1, x2, y2], normalised: [0.89, 0.52, 1.0, 0.66]), 1 chair (boxes [x1, y1, x2, y2], normalised: [0.0, 0.01, 0.21, 0.13])."}}
+{"qid": "ADSaLsXSNftfMMYWMKKqCS", "results": {"spatial": "1. The couch is located under the window."}}
+{"qid": "AHYLVWQ4whMVkWeDJiisi9", "results": {"grounder": "The grounding expert found nothing."}}
+{"qid": "ANKUidMb7wYYN6GuJ8eERw", "results": {"grounder": "The grounding expert found nothing."}}
+{"qid": "AvSkehQk4bMedgX65PDsAj", "results": {"spatial": "1. Snowboarder in the middle of the scene, who is standing up and looking at the camera.\n2. Snowboarder who is sitting down in the snow, with a snowboard attached to his feet."}}
+{"qid": "AyYa5v5HCXAjDeLXgP2CN5", "results": {"grounder": "The grounding expert found nothing."}}
+{"qid": "BNpoJaz9Qu7KQ87FoFfRab", "results": {"grounder": "The grounding expert found nothing."}}
+{"qid": "BPPnGELjMEGtrmqgkrBt6V", "results": {"grounder": "The grounding expert found nothing."}}
+{"qid": "BRxXgf2dHwtY3SuRcmvv8Q", "results": {"spatial": "1. The red car is closest to the transport hub."}}
+{"qid": "BSZ9GqpZWjmXRxdbn5nTjf", "results": {"grounder": "The grounding expert found nothing."}}
+{"qid": "BWmRhAFKF4KHK6QqPKS5Q3", "results": {"grounder": "The grounding expert found nothing."}}
+{"qid": "BhVeP3bxgcP5SjZLEfrm9y", "results": {"grounder": "The grounding expert found nothing."}}
+{"qid": "Bp5VwMuky5fXJPzp54X6XE", "results": {"grounder": "The grounding expert found nothing."}}
+{"qid": "BuWxzrpFRXqSj8UjZannxM", "results": {"grounder": "The grounding expert found a sip with score 0.36. "}}
+{"qid": "C9AXp35Pm8iw5MANqbWmyR", "results": {"grounder": "The grounding expert found nothing."}}
+{"qid": "CKSUnA8f2e4FZyu5pXFuhm", "results": {"detector": "The object detector found 2 laptops (boxes [x1, y1, x2, y2], normalised: [0.0, 0.4, 0.34, 0.94]; [0.19, 0.07, 0.93, 0.59]), 2 keyboards (boxes [x1, y1, x2, y2], normalised: [0.3, 0.77, 0.67, 0.98]; [0.6, 0.43, 0.76, 0.51]), 2 tvs (boxes [x1, y1, x2, y2], normalised: [0.5, 0.06, 0.89, 0.45]; [0.18, 0.11, 0.52, 0.44]), 1 mouse (boxes [x1, y1, x2, y2], normalised: [0.77, 0.83, 0.83, 0.94]), 1 cell phone (boxes [x1, y1, x2, y2], normalised: [0.85, 0.85, 0.92, 0.96]), 1 person (boxes [x1, y1, x2, y2], normalised: [0.61, 0.21, 0.67, 0.34])."}}
+{"qid": "CKoy38QkqTRSirL8yyeimY", "results": {"detector": "The object detector found 9 persons (boxes [x1, y1, x2, y2], normalised: [0.61, 0.4, 0.97, 0.99]; [0.18, 0.4, 0.44, 0.99]; [0.36, 0.16, 0.48, 0.56]; [0.55, 0.33, 0.72, 0.68]; [0.57, 0.36, 0.79, 0.79]; [0.34, 0.35, 0.47, 0.64]; [0.0, 0.14, 0.23, 0.99]; [0.16, 0.33, 0.27, 0.76]; [0.13, 0.14, 0.23, 0.68]), 2 cups (boxes [x1, y1, x2, y2], normalised: [0.49, 0.77, 0.53, 0.9]; [0.57, 0.71, 0.61, 0.84]), 2 wine glasss (boxes [x1, y1, x2, y2], normalised: [0.57, 0.71, 0.61, 0.84]; [0.42, 0.6, 0.44, 0.72]), 1 dining table (boxes [x1, y1, x2, y2], normalised: [0.32, 0.57, 0.72, 0.99]), 1 chair (boxes [x1, y1, x2, y2], normalised: [0.12, 0.65, 0.2, 1.0]), 1 pizza (boxes [x1, y1, x2, y2], normalised: [0.59, 0.84, 0.69, 0.92]), 1 bottle (boxes [x1, y1, x2, y2], normalised: [0.5, 0.53, 0.52, 0.59])."}}
+{"qid": "CQ7rcUkY5B9MZfB9yoU6ei", "results": {"spatial": "1. Underground: The railcar is traveling underground, as it is a subway train.\n2. Below street-level: The railcar is below street-level, as it is a subway train.\n3. Elevated: The railcar is elevated, as it is a subway train.\n\nThe correct answer is that the railcar is underground, as it is a subway train."}}
+{"qid": "ChoLNyVYCocjeYqDJQYMoe", "results": {"grounder": "The grounding expert found nothing."}}
+{"qid": "CjTrsVaGpA8tU9gav5uAkC", "results": {"grounder": "The grounding expert found nothing."}}
+{"qid": "Cr6fmmEARGDPSbQvpNN4xY", "results": {"grounder": "The grounding expert found nothing."}}
+{"qid": "Cy5KPSnpjZdbRiQsbPug95", "results": {"grounder": "The grounding expert found a a with score 0.31. "}}
+{"qid": "D6DfPGuGowm35cTuQhvw4s", "results": {"grounder": "The grounding expert found nothing."}}
+{"qid": "DAEcXR5DWNgEcEVRqA4xFS", "results": {"grounder": "The grounding expert found nothing."}}
+{"qid": "DR94rYWve8KwpGjAtovqZt", "results": {"grounder": "The grounding expert found nothing."}}
+{"qid": "DTAw9Vu8CLWbzUAg6m8okx", "results": {"grounder": "The grounding expert found a purse with score 0.37. "}}
+{"qid": "DcKwtSxfdjTch9RvAuEpNH", "results": {"grounder": "The grounding expert found nothing."}}
+{"qid": "DjXHKc7B4xBT6qMsDFXXjt", "results": {"grounder": "The grounding expert found nothing."}}
+{"qid": "DxR6agStFKhyFqTSYRUgPa", "results": {"grounder": "The grounding expert found a uniform with score 0.32. "}}
+{"qid": "E6vGrKzLTzqabYt55Ksc2N", "results": {"spatial": "0.28, 0.28, 0.82, 0.77]"}}
+{"qid": "E7LafAUEeJM9NiMjemXwRW", "results": {"grounder": "The grounding expert found nothing."}}
+{"qid": "E9JLQaGpyoZudcYaQCrzvA", "results": {"spatial": "1. The cat has his paw up against a desk."}}
+{"qid": "E9Tea7kyCg7eW4bPeT5W83", "results": {"grounder": "The grounding expert found nothing."}}
+{"qid": "EAYTJseBUauGLMkCTZdhtU", "results": {"grounder": "The grounding expert found nothing."}}
+{"qid": "EDFzCznf6oQmdpV8T8S7vU", "results": {"detector": "The object detector found 11 persons (boxes [x1, y1, x2, y2], normalised: [0.61, 0.74, 0.68, 0.96]; [0.03, 0.79, 0.05, 0.87]; [0.2, 0.78, 0.22, 0.86]; [0.14, 0.78, 0.16, 0.87]; [0.39, 0.79, 0.41, 0.85]; [0.41, 0.79, 0.43, 0.84]; [0.47, 0.79, 0.49, 0.85]; [0.77, 0.79, 0.79, 0.84]; [0.38, 0.79, 0.39, 0.85]; [0.44, 0.79, 0.45, 0.85]; [0.37, 0.79, 0.38, 0.85]), 2 trucks (boxes [x1, y1, x2, y2], normalised: [0.87, 0.71, 1.0, 0.84]; [0.84, 0.75, 0.9, 0.83]), 2 buss (boxes [x1, y1, x2, y2], normalised: [0.03, 0.73, 0.2, 0.84]; [0.0, 0.74, 0.03, 0.84]), 1 bicycle (boxes [x1, y1, x2, y2], normalised: [0.57, 0.83, 0.72, 1.0]), 1 clock (boxes [x1, y1, x2, y2], normalised: [0.11, 0.26, 0.15, 0.32]), 1 backpack (boxes [x1, y1, x2, y2], normalised: [0.67, 0.85, 0.71, 0.9])."}}
+{"qid": "EER9xudvx7aG37Zbaewxkw", "results": {"grounder": "The grounding expert found nothing."}}
+{"qid": "EJ5nAfveNYp6rFYz46Dqkw", "results": {"spatial": "1. The stuffed animal is touching a wall.\n2. The stuffed animal is touching a screen."}}
+{"qid": "EbanZVDGxGTAinaVAiseKZ", "results": {"detector": "The object detector found 4 chairs (boxes [x1, y1, x2, y2], normalised: [0.73, 0.6, 0.86, 0.94]; [0.84, 0.72, 1.0, 1.0]; [0.16, 0.59, 0.28, 0.87]; [0.03, 0.7, 0.22, 1.0]), 4 bottles (boxes [x1, y1, x2, y2], normalised: [0.09, 0.42, 0.12, 0.54]; [0.06, 0.42, 0.09, 0.54]; [0.0, 0.42, 0.03, 0.57]; [0.03, 0.43, 0.06, 0.55]), 1 vase (boxes [x1, y1, x2, y2], normalised: [0.47, 0.73, 0.54, 0.88]), 1 dining table (boxes [x1, y1, x2, y2], normalised: [0.02, 0.67, 0.84, 1.0])."}}
+{"qid": "EmU9DKov4EwRDaZuKvzAXj", "results": {"grounder": "The grounding expert found nothing."}}
+{"qid": "EsctZHEwzyvi6A7K55acJq", "results": {"grounder": "The grounding expert found a suitcase with score 0.37. "}}
+{"qid": "EtRReER5fXmbnTmQTzM7Di", "results": {"spatial": "1. Beach\n2. Swimming pool\n3. Ocean\n4. Lake\n5. River\n\nAnswer: 1. Beach"}}
+{"qid": "F3q8NaAw4x5Lc7KhdgvoDy", "results": {"grounder": "The grounding expert found nothing."}}
+{"qid": "FCXFfhVqdfimMXqx3Vx8b5", "results": {"grounder": "The grounding expert found nothing."}}
+{"qid": "FFw7axjcwgXQxHygov52fm", "results": {"grounder": "The grounding expert found a skate with score 0.3. "}}
+{"qid": "FHmsKMqftMV2bbhT63TCep", "results": {"grounder": "The grounding expert found nothing."}}
+{"qid": "FNM9a4zAgBwoRawSUrMxPB", "results": {"grounder": "The grounding expert found nothing."}}
+{"qid": "FtGwEGsss4Cqe38LrFBgj3", "results": {"spatial": "1. The cat is located in a house, specifically on the floor."}}
+{"qid": "G7durJhNy8kAYScbWXjvyQ", "results": {"grounder": "The grounding expert found nothing."}}
+{"qid": "GDYFtTMthQh2SHrVrKvynR", "results": {"grounder": "The grounding expert found nothing."}}
+{"qid": "GGnMBYFpNz6ukDqFQ7Cdgx", "results": {"spatial": "1. The people are waiting to cross the street at the crosswalk.\n2. The crosswalk is located near the fire hydrant and the bench."}}
+{"qid": "GTZGtuDSqd76CSi8NDrEKx", "results": {"spatial": "1. On the road\n2. In the middle of the road"}}
+{"qid": "Gd2FCTGcKM4yuJrprWpsyp", "results": {"grounder": "The grounding expert found nothing."}}
+{"qid": "GfXMvDmY2rQYcnA8kLrFvf", "results": {"grounder": "The grounding expert found nothing."}}
+{"qid": "GkrGRjhVED6WinovPED8iZ", "results": {"grounder": "The grounding expert found nothing."}}
+{"qid": "GrkdG8hexJX5weRDGtgQNj", "results": {"grounder": "The grounding expert found nothing."}}
+{"qid": "GzEbcQExF4cHmrhk7rdnce", "results": {"grounder": "The grounding expert found nothing."}}
+{"qid": "GzwDohFGAzDgkHBGFKfCTF", "results": {"grounder": "The grounding expert found a row of of keyboard with score 0.36. "}}
+{"qid": "H6NnKaLeBganALK78FdQq7", "results": {"grounder": "The grounding expert found nothing."}}
+{"qid": "H7QnkgRHJJYQpjyyG3Szfc", "results": {"grounder": "The grounding expert found nothing."}}
+{"qid": "H8bbnrXJwvzCPyGsK48h8c", "results": {"grounder": "The grounding expert found nothing."}}
+{"qid": "HGUuQneRyMcmypY3dX7XUi", "results": {"grounder": "The grounding expert found nothing."}}
+{"qid": "HJeQNjpkTJrL7EnPntSa4w", "results": {"grounder": "The grounding expert found a clock clock clock with score 0.32. "}}
+{"qid": "HJh9bXtpMyBNmsmBa6CH4p", "results": {"spatial": "2", "detector": "The object detector found 2 chairs (boxes [x1, y1, x2, y2], normalised: [0.55, 0.53, 0.68, 0.71]; [0.7, 0.47, 0.8, 0.63]), 1 couch (boxes [x1, y1, x2, y2], normalised: [0.46, 0.61, 0.68, 0.9]), 1 bowl (boxes [x1, y1, x2, y2], normalised: [0.2, 0.56, 0.24, 0.6])."}}
+{"qid": "HMuwvp694v2XuNGWtSht8h", "results": {"detector": "The object detector found 9 persons (boxes [x1, y1, x2, y2], normalised: [0.06, 0.44, 0.29, 0.97]; [0.87, 0.28, 1.0, 0.92]; [0.67, 0.49, 0.79, 0.91]; [0.34, 0.42, 0.46, 0.92]; [0.73, 0.49, 0.91, 0.86]; [0.19, 0.46, 0.38, 0.95]; [0.45, 0.42, 0.53, 0.9]; [0.52, 0.43, 0.62, 0.92]; [0.58, 0.44, 0.7, 0.93]), 2 buss (boxes [x1, y1, x2, y2], normalised: [0.31, 0.19, 0.69, 0.89]; [0.32, 0.18, 0.69, 0.49])."}}
+{"qid": "HRRChNRZfHh9JRVSVaZvt7", "results": {"grounder": "The grounding expert found nothing."}}
+{"qid": "J4WUAZW5eUveUgDRSq3r7y", "results": {"detector": "The object detector found 11 sheeps (boxes [x1, y1, x2, y2], normalised: [0.77, 0.43, 0.9, 0.71]; [0.06, 0.45, 0.19, 0.73]; [0.17, 0.45, 0.37, 0.72]; [0.84, 0.51, 0.98, 0.71]; [0.65, 0.51, 0.72, 0.7]; [0.54, 0.53, 0.62, 0.73]; [0.42, 0.45, 0.55, 0.73]; [0.9, 0.44, 1.0, 0.63]; [0.55, 0.45, 0.7, 0.63]; [0.0, 0.48, 0.08, 0.77]; [0.32, 0.46, 0.47, 0.73])."}}
+{"qid": "JTLLmy2W6V6VETwzhkgDPh", "results": {"detector": "The object detector found 1 pizza (boxes [x1, y1, x2, y2], normalised: [0.29, 0.44, 0.98, 0.88]), 1 bottle (boxes [x1, y1, x2, y2], normalised: [0.4, 0.17, 0.54, 0.47]), 1 dining table (boxes [x1, y1, x2, y2], normalised: [0.01, 0.15, 1.0, 0.98])."}}
+{"qid": "JuxtrucqNyPwRLsANkhiRw", "results": {"grounder": "The grounding expert found nothing."}}
+{"qid": "JzruB6ybwPgmhZ5euNweVS", "results": {"grounder": "The grounding expert found nothing."}}
+{"qid": "K7FEvSfPCq94Y7Uzwvju4J", "results": {"grounder": "The grounding expert found nothing."}}
+{"qid": "K7TG3WAZ6ViJaprGP2QFb3", "results": {"grounder": "The grounding expert found a ##chai with score 0.32. "}}
+{"qid": "K9gu6pYzJwwNr2JdCnrRyW", "results": {"grounder": "The grounding expert found nothing."}}
+{"qid": "KADU4VuTNvJcaxfcuSWg5s", "results": {"grounder": "The grounding expert found nothing."}}
+{"qid": "KDt9uiMSWXdfqZg8DkfQYP", "results": {"grounder": "The grounding expert found a bed with score 0.37. "}}
+{"qid": "KJfQQQhNGQydZ2gdW6dv9A", "results": {"grounder": "The grounding expert found nothing."}}
+{"qid": "KgfkfPqD2aDFJjnZh69oyM", "results": {"grounder": "The grounding expert found nothing."}}
+{"qid": "KtndapoEif4gqUGbYMKim6", "results": {"grounder": "The grounding expert found nothing."}}
+{"qid": "KwuvnUibgJ9zWpif3UzUtJ", "results": {"grounder": "The grounding expert found nothing."}}
+{"qid": "LHVciAWegjMeYHxTjEpTPc", "results": {"grounder": "The grounding expert found nothing."}}
+{"qid": "LJ4sDDbqD2hawGCiejEBpQ", "results": {"grounder": "The grounding expert found nothing."}}
+{"qid": "LpbiGZE3yGNeqQXPc8cB7v", "results": {"grounder": "The grounding expert found nothing."}}
+{"qid": "LygyAJXhmSDTBfc6cAtztt", "results": {"grounder": "The grounding expert found nothing."}}
+{"qid": "M24oDREQRXZxbPHeX82hTm", "results": {"grounder": "The grounding expert found nothing."}}
+{"qid": "M46zwhVtTDuYcfKTvw5Bsk", "results": {"grounder": "The grounding expert found nothing."}}
+{"qid": "MNd63HUuxoKR7oBz6d3zA5", "results": {"grounder": "The grounding expert found nothing."}}
+{"qid": "MuwkW3j4kYfEZXwWuicLjv", "results": {"spatial": "1. The person is holding the edge of the pizza."}}
+{"qid": "MvjdGpXqcdaADbsGwjo2Bm", "results": {"grounder": "The grounding expert found nothing."}}
+{"qid": "NFhBeZhrxD3NQADiCfwi92", "results": {"grounder": "The grounding expert found nothing."}}
+{"qid": "NMaWJvLKEHntrF2zNxigMq", "results": {"grounder": "The grounding expert found nothing."}}
+{"qid": "NvwixocPuSU8e4uyGqdY9X", "results": {"grounder": "The grounding expert found nothing."}}
+{"qid": "P8dF9URdgyA2NX7Na7Cc2K", "results": {"grounder": "The grounding expert found nothing."}}
+{"qid": "PBPtqNj8ChAWcqKW5qxQvR", "results": {"grounder": "The grounding expert found nothing."}}
+{"qid": "PCU3paJyftQe8M3s4T6ZVd", "results": {"grounder": "The grounding expert found nothing."}}
+{"qid": "PGrM6kp6herk4ducZoyUUd", "results": {"spatial": "1. The fork is placed on the plate, with its tines pointing towards the fish and broccoli."}}
+{"qid": "PPGK4QYUUdYhLhBKKfPCp3", "results": {"grounder": "The grounding expert found nothing."}}
+{"qid": "PrbWUDZrELd3nWMbQ72MSD", "results": {"grounder": "The grounding expert found nothing."}}
+{"qid": "Q6BuYZYZySn9YZXf8iBwXD", "results": {"detector": "The object detector found 3 persons (boxes [x1, y1, x2, y2], normalised: [0.3, 0.18, 0.48, 0.56]; [0.91, 0.52, 0.96, 0.67]; [0.08, 0.53, 0.11, 0.63]), 2 skateboards (boxes [x1, y1, x2, y2], normalised: [0.32, 0.45, 0.51, 0.58]; [0.92, 0.66, 0.95, 0.68])."}}
+{"qid": "QBfzUChLwDv8fW2akWWDxP", "results": {"grounder": "The grounding expert found nothing."}}
+{"qid": "QJvRFzyGr6FEDrTqLohf7D", "results": {"grounder": "The grounding expert found nothing."}}
+{"qid": "QU5GGV7TZU2xWvdPz946Ka", "results": {"grounder": "The grounding expert found nothing."}}
+{"qid": "QWLm7RxL6afwhBVm2WiMV7", "results": {"grounder": "The grounding expert found a hat shirt with score 0.33. "}}
+{"qid": "Qv49BJttrdU8moobFFSe58", "results": {"grounder": "The grounding expert found a hurdle with score 0.32. "}}
+{"qid": "Rpy3Dcuk4GLi5NsNq5Xzgt", "results": {"grounder": "The grounding expert found nothing."}}
+{"qid": "RxjgZeBYRVwq53iUfWx6pU", "results": {"grounder": "The grounding expert found nothing."}}
+{"qid": "S5T6eMemksb6hVpMnB8hYf", "results": {"grounder": "The grounding expert found nothing."}}
+{"qid": "SA8eYDyzQYZXZRykahrGmf", "results": {"spatial": "1. On his left hand"}}
+{"qid": "SDfSmLAeRRq77jeB3mdieQ", "results": {"grounder": "The grounding expert found a bag with score 0.41. "}}
+{"qid": "SgSpH9dKik4F3kZ9pu2EbH", "results": {"grounder": "The grounding expert found nothing."}}
+{"qid": "SgqV4mnErEwU75PNQtwqpo", "results": {"detector": "The object detector found 8 cars (boxes [x1, y1, x2, y2], normalised: [0.39, 0.5, 0.54, 0.56]; [0.82, 0.48, 1.0, 0.55]; [0.71, 0.48, 0.81, 0.52]; [0.66, 0.48, 0.72, 0.52]; [0.61, 0.49, 0.66, 0.52]; [0.39, 0.48, 0.44, 0.52]; [0.82, 0.47, 0.94, 0.5]; [0.53, 0.47, 0.61, 0.51]), 3 persons (boxes [x1, y1, x2, y2], normalised: [0.0, 0.49, 0.14, 0.87]; [0.14, 0.5, 0.29, 0.81]; [0.23, 0.5, 0.31, 0.76])."}}
+{"qid": "SmTPg7HCekgNrHgwnvvYFm", "results": {"detector": "The object detector found 11 cups (boxes [x1, y1, x2, y2], normalised: [0.46, 0.65, 0.72, 1.0]; [0.64, 0.53, 0.88, 0.93]; [0.8, 0.45, 1.0, 0.8]; [0.08, 0.11, 0.21, 0.33]; [0.3, 0.07, 0.4, 0.26]; [0.0, 0.14, 0.1, 0.38]; [0.87, 0.2, 1.0, 0.42]; [0.19, 0.09, 0.31, 0.29]; [0.59, 0.0, 0.63, 0.06]; [0.92, 0.38, 1.0, 0.49]; [0.5, 0.0, 0.54, 0.05]), 3 dining tables (boxes [x1, y1, x2, y2], normalised: [0.0, 0.09, 1.0, 0.99]; [0.02, 0.0, 0.74, 0.13]; [0.39, 0.02, 0.74, 0.12]), 2 chairs (boxes [x1, y1, x2, y2], normalised: [0.58, 0.11, 0.78, 0.24]; [0.76, 0.0, 0.89, 0.2]), 2 sandwichs (boxes [x1, y1, x2, y2], normalised: [0.16, 0.42, 0.57, 0.65]; [0.47, 0.33, 0.81, 0.54]), 1 book (boxes [x1, y1, x2, y2], normalised: [0.0, 0.6, 0.31, 1.0]), 1 person (boxes [x1, y1, x2, y2], normalised: [0.05, 0.0, 0.29, 0.12])."}}
+{"qid": "SoTQafEnfUD2Y8PJj7uSH5", "results": {"grounder": "The grounding expert found nothing."}}
+{"qid": "SsQakUmPuH7a7w6tvHfNjc", "results": {"grounder": "The grounding expert found nothing."}}
+{"qid": "T9KmhNREm5oz68KpHDp4jR", "results": {"grounder": "The grounding expert found nothing."}}
+{"qid": "TAwFJVcYrztESePxFhSyAt", "results": {"grounder": "The grounding expert found a baseball with score 0.31. "}}
+{"qid": "TP6CLZw55zqvf7ysJUnG2B", "results": {"grounder": "The grounding expert found nothing."}}
+{"qid": "TU3Jt6U4vLxsHp26fpMWW8", "results": {"grounder": "The grounding expert found a board board with score 0.37. "}}
+{"qid": "UCbMvJEQ5bXNnFJMtybA48", "results": {"grounder": "The grounding expert found a screen with score 0.37. "}}
+{"qid": "UPhByDxcyegyWfhgbrkTZD", "results": {"grounder": "The grounding expert found nothing."}}
+{"qid": "UXBfDe6BkYdbApxVPSdmVo", "results": {"grounder": "The grounding expert found nothing."}}
+{"qid": "UXR5X7hqtMs7BPFyniqscB", "results": {"grounder": "The grounding expert found nothing."}}
+{"qid": "UYMVq2rDCFNVv8gsP6dhdH", "results": {"grounder": "The grounding expert found nothing."}}
+{"qid": "UYqcgLGSbQXzeDLUj6rZej", "results": {"grounder": "The grounding expert found nothing."}}
+{"qid": "UcsK83RofE8rYDQoLmWhwK", "results": {"grounder": "The grounding expert found nothing."}}
+{"qid": "UdzPZ8vzkJg3Bp2pMQP5f2", "results": {"grounder": "The grounding expert found nothing."}}
+{"qid": "UkgASD3jXFSiGpwBf8Nf5y", "results": {"spatial": "1. The line the horse is walking on separates the street from the sidewalk."}}
+{"qid": "UpTNoSajrD27GvfoAdVnsC", "results": {"detector": "The object detector found 4 suitcases (boxes [x1, y1, x2, y2], normalised: [0.0, 0.48, 0.27, 1.0]; [0.64, 0.27, 0.95, 0.65]; [0.0, 0.01, 0.27, 0.52]; [0.65, 0.6, 1.0, 0.97]), 2 ties (boxes [x1, y1, x2, y2], normalised: [0.47, 0.01, 0.65, 0.99]; [0.25, 0.0, 0.48, 0.99])."}}
+{"qid": "UrWnWqFNL2XNxWBvkt3nLp", "results": {"grounder": "The grounding expert found nothing."}}
+{"qid": "UuYwpccc3LhURGU3XWuW7i", "results": {"spatial": "1. The photographer is standing in front of the bathroom mirror."}}
+{"qid": "VTaZmd6DdBAihiinbqNMqk", "results": {"detector": "The object detector found 6 chairs (boxes [x1, y1, x2, y2], normalised: [0.11, 0.17, 0.27, 0.58]; [0.31, 0.49, 0.5, 0.95]; [0.58, 0.37, 0.71, 0.84]; [0.42, 0.32, 0.53, 0.41]; [0.86, 0.54, 1.0, 0.86]; [0.21, 0.19, 0.33, 0.4]), 2 potted plants (boxes [x1, y1, x2, y2], normalised: [0.87, 0.34, 1.0, 0.57]; [0.75, 0.25, 0.87, 0.41]), 2 vases (boxes [x1, y1, x2, y2], normalised: [0.92, 0.49, 0.99, 0.57]; [0.79, 0.35, 0.83, 0.41]), 1 dining table (boxes [x1, y1, x2, y2], normalised: [0.21, 0.38, 0.6, 0.92])."}}
+{"qid": "Vaycw3C7ENGUZ9YnzCz5TU", "results": {"grounder": "The grounding expert found nothing."}}
+{"qid": "VgxPdtgxpLKqHGCvaCyHcC", "results": {"spatial": "1. The bus is parked next to a sidewalk."}}
+{"qid": "VnzsUW53NRP8HWxzudb4wB", "results": {"grounder": "The grounding expert found nothing."}}
+{"qid": "W3BhSzei6UhVZbxEqQYt5Y", "results": {"detector": "The object detector found 5 motorcycles (boxes [x1, y1, x2, y2], normalised: [0.75, 0.4, 0.81, 0.46]; [0.9, 0.42, 0.97, 0.5]; [0.62, 0.37, 0.69, 0.45]; [0.37, 0.52, 0.41, 0.59]; [0.27, 0.6, 0.3, 0.69]), 3 buss (boxes [x1, y1, x2, y2], normalised: [0.59, 0.64, 0.85, 0.88]; [0.47, 0.57, 0.67, 0.77]; [0.79, 0.78, 1.0, 1.0]), 3 persons (boxes [x1, y1, x2, y2], normalised: [0.86, 0.59, 0.9, 0.71]; [0.93, 0.35, 0.97, 0.43]; [0.81, 0.6, 0.85, 0.69]), 2 cars (boxes [x1, y1, x2, y2], normalised: [0.02, 0.34, 0.15, 0.46]; [0.24, 0.1, 0.4, 0.21]), 1 truck (boxes [x1, y1, x2, y2], normalised: [0.24, 0.1, 0.4, 0.21]), 1 bicycle (boxes [x1, y1, x2, y2], normalised: [0.51, 0.45, 0.54, 0.52])."}}
+{"qid": "W9SuEnjPaJ2SReannrgG2Y", "results": {"grounder": "The grounding expert found nothing."}}
+{"qid": "W9gwHYkWiZQ9fTUbF6rJUt", "results": {"grounder": "The grounding expert found nothing."}}
+{"qid": "WBdKcgLeFsoBqW8cqnzsLe", "results": {"grounder": "The grounding expert found nothing."}}
+{"qid": "WT3fLQWr4Wnj9LaQJ68rri", "results": {"grounder": "The grounding expert found nothing."}}
+{"qid": "WhPka9j3UV3XKdiqHbupMJ", "results": {"spatial": "1. Hair of the person taking the picture."}}
+{"qid": "Wug9d3qD8PXM2ugMWrbNA5", "results": {"grounder": "The grounding expert found nothing."}}
+{"qid": "XKEx8mEicRSJCpNMsDxGpS", "results": {"grounder": "The grounding expert found nothing."}}
+{"qid": "XSdfYndeSP25Dm2T5e5Bd4", "results": {"grounder": "The grounding expert found a human with score 0.33. "}}
+{"qid": "XogitwSQqMuD3ABqp25hgF", "results": {"grounder": "The grounding expert found nothing."}}
+{"qid": "XpWyazzxv9nAYHcqKswwD7", "results": {"spatial": "1. Microwave: The microwave is placed on top of the refrigerator."}}
+{"qid": "YjzdYbFMe3DLJstKyxejEm", "results": {"grounder": "The grounding expert found nothing."}}
+{"qid": "YkmMkPR5sqwoebanrtJNBw", "results": {"grounder": "The grounding expert found nothing."}}
+{"qid": "Z2wV882FxEjxwqFcbMRM9K", "results": {"grounder": "The grounding expert found nothing."}}
+{"qid": "Z5m3QsQ5uikUE6AwWUufzg", "results": {"grounder": "The grounding expert found a utility storage with score 0.31. "}}
+{"qid": "ZBgPFjmtW5mTt7Njdwv6oV", "results": {"grounder": "The grounding expert found nothing."}}
+{"qid": "ZDyf8aLqsUSUVCTRMk6zAu", "results": {"grounder": "The grounding expert found nothing."}}
+{"qid": "ZWw8aaWWifdcZdMU7Pmgcg", "results": {"spatial": "13"}}
+{"qid": "ZYdDiWXC3SqAFxW7ANe8Tk", "results": {"grounder": "The grounding expert found nothing."}}
+{"qid": "Zkx2Q6dT8tpX5CaHAVoLzA", "results": {"grounder": "The grounding expert found nothing."}}
+{"qid": "aJHeEgCPQ2LCEwtsZWbd9Q", "results": {"grounder": "The grounding expert found nothing."}}
+{"qid": "aWbDSeQbZjRdUSg42vfGyi", "results": {"grounder": "The grounding expert found nothing."}}
+{"qid": "aoF64JjYJnKQaPaTyshZh9", "results": {"grounder": "The grounding expert found nothing."}}
+{"qid": "bDXLr8CDvR6oDCL2xMHV3v", "results": {"grounder": "The grounding expert found nothing."}}
+{"qid": "bFHUSwTBE33hag9jVm6iJr", "results": {"grounder": "The grounding expert found a fork knife with score 0.34. "}}
+{"qid": "bTRUSAypEjzP5XWNW954RK", "results": {"grounder": "The grounding expert found nothing."}}
+{"qid": "bWUR6AzW6CejWi3EG2PZfT", "results": {"grounder": "The grounding expert found nothing."}}
+{"qid": "bcXERNeXxn8CmkodKezv7X", "results": {"grounder": "The grounding expert found a of with score 0.33. "}}
+{"qid": "bezNeT66zH5bmV9XRsGhcf", "results": {"spatial": "1. The man in the blue jacket is climbing a snow-covered mountain.\n2. The man in the blue jacket is climbing a hill.\n3. The man in the blue jacket is climbing a mountain."}}
+{"qid": "bf6qUEbh434BJZ3d4MWsU9", "results": {"grounder": "The grounding expert found nothing."}}
+{"qid": "bgFM5EQ66AGQWorBoJzymJ", "results": {"detector": "The object detector found 1 person (boxes [x1, y1, x2, y2], normalised: [0.07, 0.32, 0.85, 1.0]), 1 tie (boxes [x1, y1, x2, y2], normalised: [0.39, 0.56, 0.73, 0.8])."}}
+{"qid": "bkDub4yWQqeZVboUxpBCAd", "results": {"grounder": "The grounding expert found a ##sp board with score 0.32. "}}
+{"qid": "bp87frxTcBx6bA7KtzDFp7", "results": {"grounder": "The grounding expert found nothing."}}
+{"qid": "cFQCDdKxosyJPfNAGYAd3o", "results": {"grounder": "The grounding expert found nothing."}}
+{"qid": "chXZTHvYp7pFsdQhLyAC9F", "results": {"grounder": "The grounding expert found nothing."}}
+{"qid": "dLGivwZ7fRpiDAqxkDxd5X", "results": {"grounder": "The grounding expert found a bike with score 0.35. "}}
+{"qid": "ddjEou8vsFUmvEAvgXxh8n", "results": {"grounder": "The grounding expert found nothing."}}
+{"qid": "dhJDsvTigyVh6W3kHQcMLa", "results": {"grounder": "The grounding expert found nothing."}}
+{"qid": "dwxReu6Xio6pQQxjps3Xtj", "results": {"grounder": "The grounding expert found nothing."}}
+{"qid": "dzMDeKZdrfarPRuDMg5DPE", "results": {"grounder": "The grounding expert found nothing."}}
+{"qid": "eJTAScNwDH8iedN247LDBV", "results": {"grounder": "The grounding expert found a shirt with score 0.36. The grounding expert found a shirt with score 0.31. "}}
+{"qid": "eNrkV5MyWHSeR6F7jbf3Fm", "results": {"grounder": "The grounding expert found nothing.", "detector": "The object detector found 2 cats (boxes [x1, y1, x2, y2], normalised: [0.02, 0.12, 0.5, 0.98]; [0.53, 0.05, 1.0, 0.78]), 1 remote (boxes [x1, y1, x2, y2], normalised: [0.06, 0.15, 0.27, 0.25]), 1 couch (boxes [x1, y1, x2, y2], normalised: [0.01, 0.0, 0.99, 0.99])."}}
+{"qid": "eiTuwtpwaP6LXCBDdhRfUU", "results": {"grounder": "The grounding expert found a grill with score 0.36. "}}
+{"qid": "eknnNjTPL6m3PBzaxLZbbh", "results": {"spatial": "1. The book is placed on a table."}}
+{"qid": "f6veAkmc4fZwqbVmqZxs7z", "results": {"spatial": "1. Front passenger seat"}}
+{"qid": "fLRvDM4xG4ag8n4JC6CUQz", "results": {"grounder": "The grounding expert found nothing."}}
+{"qid": "feGFfp3nMKyVUYRboCosh9", "results": {"grounder": "The grounding expert found nothing."}}
+{"qid": "fucubLgW4kCAtRkT6nDaPa", "results": {"grounder": "The grounding expert found nothing."}}
+{"qid": "g5VNWgEAqTK8RdPgfGh9NX", "results": {"grounder": "The grounding expert found nothing."}}
+{"qid": "gBMjiGJJSm7nuM2hmvxURC", "results": {"grounder": "The grounding expert found a soda soda with score 0.3. "}}
+{"qid": "gHfctVt5jWCGmTwQyDgebm", "results": {"grounder": "The grounding expert found nothing."}}
+{"qid": "gNrbLyhKYG8AMtxJTgB7E2", "results": {"grounder": "The grounding expert found a rack with score 0.39. "}}
+{"qid": "gaHwkDQUiMLveSnrXFQMms", "results": {"grounder": "The grounding expert found nothing."}}
+{"qid": "geoznuKRiPX5hf2he5EgpS", "results": {"detector": "The object detector found 3 cows (boxes [x1, y1, x2, y2], normalised: [0.76, 0.49, 0.94, 0.69]; [0.8, 0.42, 0.98, 0.68]; [0.57, 0.44, 0.67, 0.56])."}}
+{"qid": "h4PoYae2w6GRRu2npXvwuK", "results": {"grounder": "The grounding expert found a human with score 0.32. "}}
+{"qid": "h74gXxfogmocHgcRdcoHEg", "results": {"grounder": "The grounding expert found a cut up next with score 0.34. "}}
+{"qid": "hTNJXskvyVHvfhYb7Mdp7X", "results": {"grounder": "The grounding expert found a van car with score 0.34. "}}
+{"qid": "hYJoVHmJ5wehgSYxxAt2Eb", "results": {"grounder": "The grounding expert found nothing."}}
+{"qid": "hgamoABdWM75WAPWU2rCdT", "results": {"grounder": "The grounding expert found nothing."}}
+{"qid": "iEUBT5a5ajx5MR33EMkQVr", "results": {"grounder": "The grounding expert found nothing."}}
+{"qid": "j6AP78GdCUYqzaxWmNS5MX", "results": {"grounder": "The grounding expert found nothing."}}
+{"qid": "j6q58xPaDShNBgnj2kKpAP", "results": {"grounder": "The grounding expert found nothing."}}
+{"qid": "jKMHHLCYMYAARWrY2r4KHW", "results": {"spatial": "0"}}
+{"qid": "jMvTvShVbt7rP82s3rRXxf", "results": {"grounder": "The grounding expert found nothing."}}
+{"qid": "jQLQXdTab2NMEr4CHskSjQ", "results": {"grounder": "The grounding expert found a motorcycle with score 0.33. The grounding expert found a motorcycle with score 0.33. "}}
+{"qid": "jQjEGnnPzL4AVqfBAfHvjq", "results": {"grounder": "The grounding expert found nothing."}}
+{"qid": "jRxbsCVJxNtUMvsEBfpTaE", "results": {"grounder": "The grounding expert found nothing."}}
+{"qid": "jb2M9hwaHvK2itZac5i4tb", "results": {"grounder": "The grounding expert found nothing."}}
+{"qid": "jtqcU9Q9ToadtKDFM8p7mP", "results": {"grounder": "The grounding expert found a fried with score 0.31. "}}
+{"qid": "jyrnj3VZZGHVf5gYxzYmxA", "results": {"grounder": "The grounding expert found nothing."}}
+{"qid": "k3XafzjyDZn8GCzcH9BE5g", "results": {"spatial": "12"}}
+{"qid": "kLeQDtR5HUh6L8dbvEzhGe", "results": {"spatial": "1. The appliance next to the highly decorated refrigerator is a stove.", "grounder": "The grounding expert found nothing."}}
+{"qid": "kgUHGxPt2H4SrR5Nb9be44", "results": {"grounder": "The grounding expert found nothing."}}
+{"qid": "khkvYrTt2t5MTJyJvBNiDR", "results": {"grounder": "The grounding expert found nothing."}}
+{"qid": "kkSpeDk4MgZ6g4KPcyS5Lc", "results": {"detector": "The object detector found 3 elephants (boxes [x1, y1, x2, y2], normalised: [0.05, 0.16, 0.56, 0.75]; [0.53, 0.13, 0.93, 0.74]; [0.48, 0.24, 0.69, 0.89])."}}
+{"qid": "m4BSqisXuHjv98qLTDT2NE", "results": {"grounder": "The grounding expert found nothing."}}
+{"qid": "m4HzZ8497MsdVCT3HWMJA2", "results": {"grounder": "The grounding expert found nothing."}}
+{"qid": "m8XZ5DnesmzfsjwMhMsbfe", "results": {"spatial": "1. The dough is rolled out and placed on a pizza pan.\n2. Tomato sauce is spread on top of the dough.\n3. Cheese is added on top of the sauce.\n4. The pizza is baked in an oven."}}
+{"qid": "mEmUcZuHB6GamJkfCAwtsD", "results": {"grounder": "The grounding expert found nothing."}}
+{"qid": "mTeNP8rQAWywyEL6BxJzMr", "results": {"grounder": "The grounding expert found a ##hel with score 0.31. "}}
+{"qid": "ma7Jzg4NKgXtp5cBVh4kFP", "results": {"grounder": "The grounding expert found nothing."}}
+{"qid": "mhLhbPavrBpfdknacMN7GL", "results": {"grounder": "The grounding expert found nothing."}}
+{"qid": "moDoPYYpw2bSfSdDnFnut9", "results": {"grounder": "The grounding expert found a roll with score 0.4. "}}
+{"qid": "n2aTnUjkSkZPZEWK8S6T9Q", "results": {"spatial": "1. Turn left: The bus should turn left to go back the way they came. This would involve the bus driver making a left turn at the intersection, following the traffic light signals, and navigating the streets in the opposite direction.\n\n2. Turn around: The bus should turn around to go back the way they came. This would involve the bus driver making a U-turn at the intersection, following the traffic light signals, and navigating the streets in the opposite direction.\n\nBoth options involve the bus driver following traffic light signals and navigating the streets in the opposite direction to return to their starting point. The difference lies in whether the bus should make a left turn or a U-turn at the intersection."}}
+{"qid": "nKwQobxEKFkMGtc8DcQ5Ju", "results": {"detector": "The object detector found 2 remotes (boxes [x1, y1, x2, y2], normalised: [0.8, 0.88, 0.92, 1.0]; [0.86, 0.88, 1.0, 1.0]), 1 person (boxes [x1, y1, x2, y2], normalised: [0.02, 0.02, 1.0, 1.0]), 1 cell phone (boxes [x1, y1, x2, y2], normalised: [0.7, 0.23, 0.72, 0.29])."}}
+{"qid": "nPhzzycXaUKH9UGFjCjsKQ", "results": {"detector": "The object detector found 4 persons (boxes [x1, y1, x2, y2], normalised: [0.61, 0.79, 0.63, 0.87]; [0.64, 0.78, 0.66, 0.87]; [0.45, 0.8, 0.47, 0.88]; [0.47, 0.8, 0.49, 0.87]), 1 clock (boxes [x1, y1, x2, y2], normalised: [0.33, 0.28, 0.37, 0.37])."}}
+{"qid": "npMJUgqcniPJuZPEh7mP3t", "results": {"grounder": "The grounding expert found nothing."}}
+{"qid": "nzNFFqRxL3q4gJf2iXRMtT", "results": {"grounder": "The grounding expert found nothing."}}
+{"qid": "oNbHrnMXrskfw3TXzZ2QUp", "results": {"grounder": "The grounding expert found nothing."}}
+{"qid": "DD4oNBRHkHMzFGGVpdmrJi", "results": {"grounder": "The grounding expert found nothing."}}
+{"qid": "NRg96YBDgRbc5zFqdhKCC4", "results": {"grounder": "The grounding expert found a person with score 0.32. "}}
+{"qid": "TCqWeX5SXeeUmMjqkWnbSz", "results": {"grounder": "The grounding expert found nothing."}}
+{"qid": "UY4enMq3yMvLG5oAXZQVQL", "results": {"grounder": "The grounding expert found nothing."}}
+{"qid": "kGn5XFpkwvtJNrUnPLSzwm", "results": {"grounder": "The grounding expert found a umbrella with score 0.31. "}}
+{"qid": "n3q6CBsJfobMm4vAqMGi38", "results": {"grounder": "The grounding expert found nothing."}}
+{"qid": "2UqDdmoKsLVD4Vt2qeMFds", "results": {"grounder": "The grounding expert found nothing."}}
+{"qid": "8a5uCKsjUC9vtK2i7Amh28", "results": {"spatial": "1. Labret piercing"}}
+{"qid": "9y2mxyvd3BxHofPfXKjG67", "results": {"grounder": "The grounding expert found nothing."}}
+{"qid": "A4pTVyj6FszUQtpyuwuEs2", "results": {"grounder": "The grounding expert found nothing."}}
+{"qid": "aqnbMDKEYEGFpVGpxuM6w4", "results": {"grounder": "The grounding expert found nothing."}}

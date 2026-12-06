@@ -52,7 +52,7 @@ docs/DEVIATIONS.md    every difference from the paper and the authors' code, and
 ## A. Re-analyze the shipped results (CPU, free)
 
 ```bash
-git clone https://github.com/YOUR-USERNAME/dart-replication && cd dart-replication
+git clone https://github.com/charitiemaritno/dart-replication && cd dart-replication
 pip install -r requirements-local.txt
 
 python analysis/report_numbers.py              # all tables -> analysis/report_numbers.md
